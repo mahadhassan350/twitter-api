@@ -1,0 +1,11 @@
+{
+  "accounts": [
+    {
+      "label": "account-1",
+      "username": "example_username",
+      "email": "example@example.com",
+      "password": "do-not-put-real-passwords-in-this-example",
+      "profileDir": "sessions/x-profiles/account-001"
+    }
+  ]
+}

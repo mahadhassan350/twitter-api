@@ -1,0 +1,629 @@
+{
+  "generated_at": "2026-07-28T21:03:26.608Z",
+  "host": "twitter-x-api8.p.rapidapi.com",
+  "mode": "fixed_rate_load",
+  "configured_requests_per_second": 2,
+  "configured_request_budget": 100,
+  "requests_sent": 5,
+  "quota_exhausted": true,
+  "endpoints_total": 55,
+  "endpoints_with_meaningful_response": 0,
+  "latency_ms": {
+    "count": 5,
+    "min": 139,
+    "p50": 942,
+    "p95": 1952,
+    "p99": 1952,
+    "max": 1952
+  },
+  "endpoint_summary": [
+    {
+      "path": "/user/info",
+      "requests": 1,
+      "meaningful": 0,
+      "errors": 1,
+      "p50_latency_ms": 1952,
+      "p95_latency_ms": 1952
+    },
+    {
+      "path": "/user/by-username",
+      "requests": 1,
+      "meaningful": 0,
+      "errors": 1,
+      "p50_latency_ms": 1057,
+      "p95_latency_ms": 1057
+    },
+    {
+      "path": "/user/about",
+      "requests": 1,
+      "meaningful": 0,
+      "errors": 1,
+      "p50_latency_ms": 942,
+      "p95_latency_ms": 942
+    },
+    {
+      "path": "/user/timeline",
+      "requests": 1,
+      "meaningful": 0,
+      "errors": 1,
+      "p50_latency_ms": 546,
+      "p95_latency_ms": 546
+    },
+    {
+      "path": "/user/tweets",
+      "requests": 1,
+      "meaningful": 0,
+      "errors": 1,
+      "p50_latency_ms": 139,
+      "p95_latency_ms": 139
+    }
+  ],
+  "counts": {
+    "quota_exhausted": 3,
+    "http_error": 2
+  },
+  "first_pass": [
+    {
+      "request_number": 1,
+      "method": "GET",
+      "path": "/user/info",
+      "summary": "Get user info",
+      "pass": 1,
+      "verdict": "quota_exhausted",
+      "http_status": 429,
+      "latency_ms": 1952,
+      "evidence": "RapidAPI rejected the request because the plan quota is exhausted.",
+      "quota": {
+        "limit": "100",
+        "remaining": "0",
+        "reset": "2592128"
+      }
+    },
+    {
+      "request_number": 2,
+      "method": "GET",
+      "path": "/user/by-username",
+      "summary": "Get user info by username",
+      "pass": 1,
+      "verdict": "http_error",
+      "http_status": 429,
+      "latency_ms": 1057,
+      "evidence": "Too many requests",
+      "quota": {
+        "limit": null,
+        "remaining": null,
+        "reset": null
+      }
+    },
+    {
+      "request_number": 3,
+      "method": "GET",
+      "path": "/user/about",
+      "summary": "Get user info about a username",
+      "pass": 1,
+      "verdict": "http_error",
+      "http_status": 429,
+      "latency_ms": 942,
+      "evidence": "Too many requests",
+      "quota": {
+        "limit": null,
+        "remaining": null,
+        "reset": null
+      }
+    },
+    {
+      "request_number": 4,
+      "method": "GET",
+      "path": "/user/timeline",
+      "summary": "Get a user's timeline",
+      "pass": 1,
+      "verdict": "quota_exhausted",
+      "http_status": 429,
+      "latency_ms": 546,
+      "evidence": "RapidAPI rejected the request because the plan quota is exhausted.",
+      "quota": {
+        "limit": "100",
+        "remaining": "0",
+        "reset": "2592128"
+      }
+    },
+    {
+      "request_number": 5,
+      "method": "GET",
+      "path": "/user/tweets",
+      "summary": "Get a user's tweets",
+      "pass": 1,
+      "verdict": "quota_exhausted",
+      "http_status": 429,
+      "latency_ms": 139,
+      "evidence": "RapidAPI rejected the request because the plan quota is exhausted.",
+      "quota": {
+        "limit": "100",
+        "remaining": "0",
+        "reset": "2592127"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/user/followers",
+      "summary": "Get user followers",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/user/verified-followers",
+      "summary": "Get verified followers",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/user/followers-ids",
+      "summary": "Get follower IDs",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/user/following",
+      "summary": "Get following list",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/user/followings",
+      "summary": "Get followings list",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/user/following-ids",
+      "summary": "Get following IDs",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/user/replies",
+      "summary": "Get user replies",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/user/replies-v2",
+      "summary": "Get user replies v2",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/user/media",
+      "summary": "Get user media",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/user/highlights",
+      "summary": "Get user highlights",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/tweet/info",
+      "summary": "Get tweet details",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/post/details-v2",
+      "summary": "Get tweet details v2",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/posts/details-by-ids",
+      "summary": "Get tweet details by IDs",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/posts/details-by-ids-v2",
+      "summary": "Get tweet details by IDs v2",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/tweet/thread",
+      "summary": "Get tweet thread",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/post/comments",
+      "summary": "Get post comments",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/post/comments-v2",
+      "summary": "Get post comments v2",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/post/quotes",
+      "summary": "Get post quotes",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/tweet/retweets",
+      "summary": "Get retweets",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/post/retweets",
+      "summary": "Get post retweets",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/tweet/media",
+      "summary": "Get Tweet Media",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/posts/media",
+      "summary": "Get Post Media",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/media/download",
+      "summary": "Redirect to an X media CDN download",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/search",
+      "summary": "Search",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/explore/search-twitter",
+      "summary": "Search Twitter",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/explore/search-twitter-v2",
+      "summary": "Search Twitter v2",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/explore/search-twitter-v3",
+      "summary": "Search Twitter v3",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/explore/autocomplete",
+      "summary": "Search autocomplete",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/trends",
+      "summary": "Get trends",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/trends/by-location",
+      "summary": "Get trends by location",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/trends/locations",
+      "summary": "Get trend locations",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/community/explore",
+      "summary": "Explore communities",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/community/popular",
+      "summary": "Popular communities",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/community/posts",
+      "summary": "Community posts",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/community/timeline",
+      "summary": "Community timeline",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/community/tweets",
+      "summary": "Community tweets",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/community/search",
+      "summary": "Search communities",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/community/about",
+      "summary": "Get Community About",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/community/details",
+      "summary": "Get Community Details",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/list/search",
+      "summary": "Search lists",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/list/details",
+      "summary": "Get list details",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/list/timeline",
+      "summary": "Get list timeline",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/list/members",
+      "summary": "Get list members",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/list/followers",
+      "summary": "Get list followers",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/explore/page",
+      "summary": "Explore page",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/timeline/home",
+      "summary": "Home timeline",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/jobs/locations",
+      "summary": "Search job locations",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/jobs/search",
+      "summary": "Search jobs",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/jobs/details",
+      "summary": "Get job details",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    },
+    {
+      "method": "GET",
+      "path": "/live/capabilities",
+      "summary": "List endpoint data-plane strategies",
+      "verdict": "not_run",
+      "http_status": null,
+      "evidence": "Request budget was exhausted before this endpoint ran."
+    }
+  ],
+  "requests": [
+    {
+      "request_number": 1,
+      "method": "GET",
+      "path": "/user/info",
+      "summary": "Get user info",
+      "pass": 1,
+      "verdict": "quota_exhausted",
+      "http_status": 429,
+      "latency_ms": 1952,
+      "evidence": "RapidAPI rejected the request because the plan quota is exhausted.",
+      "quota": {
+        "limit": "100",
+        "remaining": "0",
+        "reset": "2592128"
+      }
+    },
+    {
+      "request_number": 2,
+      "method": "GET",
+      "path": "/user/by-username",
+      "summary": "Get user info by username",
+      "pass": 1,
+      "verdict": "http_error",
+      "http_status": 429,
+      "latency_ms": 1057,
+      "evidence": "Too many requests",
+      "quota": {
+        "limit": null,
+        "remaining": null,
+        "reset": null
+      }
+    },
+    {
+      "request_number": 3,
+      "method": "GET",
+      "path": "/user/about",
+      "summary": "Get user info about a username",
+      "pass": 1,
+      "verdict": "http_error",
+      "http_status": 429,
+      "latency_ms": 942,
+      "evidence": "Too many requests",
+      "quota": {
+        "limit": null,
+        "remaining": null,
+        "reset": null
+      }
+    },
+    {
+      "request_number": 4,
+      "method": "GET",
+      "path": "/user/timeline",
+      "summary": "Get a user's timeline",
+      "pass": 1,
+      "verdict": "quota_exhausted",
+      "http_status": 429,
+      "latency_ms": 546,
+      "evidence": "RapidAPI rejected the request because the plan quota is exhausted.",
+      "quota": {
+        "limit": "100",
+        "remaining": "0",
+        "reset": "2592128"
+      }
+    },
+    {
+      "request_number": 5,
+      "method": "GET",
+      "path": "/user/tweets",
+      "summary": "Get a user's tweets",
+      "pass": 1,
+      "verdict": "quota_exhausted",
+      "http_status": 429,
+      "latency_ms": 139,
+      "evidence": "RapidAPI rejected the request because the plan quota is exhausted.",
+      "quota": {
+        "limit": "100",
+        "remaining": "0",
+        "reset": "2592127"
+      }
+    }
+  ]
+}

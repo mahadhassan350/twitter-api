@@ -1,0 +1,1626 @@
+{
+  "summary": {
+    "checkedAtUtc": "2026-09-24T23:06:31.4137393Z",
+    "apiId": "api_dd5c329f-aa81-4b89-bc63-8d0511e8c725",
+    "reportedThreadTotals": [
+      44,
+      44,
+      44
+    ],
+    "uniqueThreads": 44,
+    "replies": 53,
+    "threadsWithReplyCountMismatch": [],
+    "missingAuthorOccurrences": 0,
+    "uniqueAccounts": 48,
+    "verified": 48,
+    "followingAny": 8,
+    "followingNone": 40,
+    "unresolved": 0
+  },
+  "profiles": [
+    {
+      "username": "2799940140chen",
+      "discussionUserId": "8169744",
+      "profileId": "8169744",
+      "status": "verified",
+      "followCount": 1,
+      "followedApis": [
+        {
+          "id": "api_3979c786-3642-4924-a120-dba4f4b9d4bb",
+          "name": "Twitter api v1.1 Enterprise",
+          "slugifiedName": "twitter-api-v1-1-enterprise",
+          "owner": {
+            "slugifiedName": "huojiecs"
+          }
+        }
+      ],
+      "threadIds": [
+        142266,
+        144455
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "a.rachitskiy",
+      "discussionUserId": "4754553",
+      "profileId": "4754553",
+      "status": "verified",
+      "followCount": 1,
+      "followedApis": [
+        {
+          "id": "api_ac4debeb-c4e8-456b-9b85-b32576e79896",
+          "name": "Google Map Places",
+          "slugifiedName": "google-map-places",
+          "owner": {
+            "slugifiedName": "gmapplatform"
+          }
+        }
+      ],
+      "threadIds": [
+        139555,
+        140380
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "AdminPRO",
+      "discussionUserId": "10940654",
+      "profileId": "10940654",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        165405
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "Adpro",
+      "discussionUserId": "7028303",
+      "profileId": "7028303",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        114992
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "afytin",
+      "discussionUserId": "7134927",
+      "profileId": "7134927",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        162167
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "alanbestdeals",
+      "discussionUserId": "5721303",
+      "profileId": "5721303",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        113368
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "Arno98",
+      "discussionUserId": "10685790",
+      "profileId": "10685790",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        150950
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "beaniegrunkwitz3",
+      "discussionUserId": "8997927",
+      "profileId": "8997927",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        138446
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "benqiwang123",
+      "discussionUserId": "10654194",
+      "profileId": "10654194",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        166585,
+        166667
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "buzhi518",
+      "discussionUserId": "8183050",
+      "profileId": "8183050",
+      "status": "verified",
+      "followCount": 7,
+      "followedApis": [
+        {
+          "id": "api_d99001a4-5f20-4f0a-959a-9010eeec41f4",
+          "name": "TwttrAPI",
+          "slugifiedName": "twttrapi",
+          "owner": {
+            "slugifiedName": "twttrapi-twttrapi-default"
+          }
+        },
+        {
+          "id": "api_fa02c302-e9ca-4ae9-8bbd-af8f656246f4",
+          "name": "Twitter/X",
+          "slugifiedName": "twitter-x",
+          "owner": {
+            "slugifiedName": "datarise-datarise-default"
+          }
+        },
+        {
+          "id": "api_8cfd9301-a675-4419-bb0a-329dbf55123c",
+          "name": "Twitter-api",
+          "slugifiedName": "twitter-api49",
+          "owner": {
+            "slugifiedName": "zwjinchengwu"
+          }
+        },
+        {
+          "id": "api_69f2ad72-0a4c-4916-9c64-a6275f5bfc5f",
+          "name": "Twitter / X API",
+          "slugifiedName": "twitter-x-api",
+          "owner": {
+            "slugifiedName": "Lundehund"
+          }
+        },
+        {
+          "id": "api_0248225c-c4f6-4645-9a23-b507dbf22d95",
+          "name": "Twitter",
+          "slugifiedName": "twitter288",
+          "owner": {
+            "slugifiedName": "xtwitter"
+          }
+        },
+        {
+          "id": "api_6930ad7e-e3a1-4f5f-9975-4d44a2ec738f",
+          "name": "Twitter Api",
+          "slugifiedName": "twitter-api65",
+          "owner": {
+            "slugifiedName": "bubiapps-apis-bubiapps-apis-default"
+          }
+        },
+        {
+          "id": "api_dd5c329f-aa81-4b89-bc63-8d0511e8c725",
+          "name": "Twttr API",
+          "slugifiedName": "twitter241",
+          "owner": {
+            "slugifiedName": "davethebeast"
+          }
+        }
+      ],
+      "threadIds": [
+        138504
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "candidatelive",
+      "discussionUserId": "9451117",
+      "profileId": "9451117",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        141226,
+        141514,
+        144455,
+        145694,
+        147365
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "carsi",
+      "discussionUserId": "10558546",
+      "profileId": "10558546",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        150027
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "chetan-UoeFEadg-",
+      "discussionUserId": "10326581",
+      "profileId": "10326581",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        148246
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "christian-shoVDQiYQ",
+      "discussionUserId": "8983740",
+      "profileId": "8983740",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        137738
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "christiantomelius",
+      "discussionUserId": "9293791",
+      "profileId": "9293791",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        121913
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "cryptodiedo",
+      "discussionUserId": "10482476",
+      "profileId": "10482476",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        149932,
+        149972,
+        150295,
+        150313,
+        152108
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "davethebeast",
+      "discussionUserId": "7662604",
+      "profileId": "7662604",
+      "status": "verified",
+      "followCount": 1,
+      "followedApis": [
+        {
+          "id": "api_dd5c329f-aa81-4b89-bc63-8d0511e8c725",
+          "name": "Twttr API",
+          "slugifiedName": "twitter241",
+          "owner": {
+            "slugifiedName": "davethebeast"
+          }
+        }
+      ],
+      "threadIds": [
+        113368,
+        114992,
+        116165,
+        121913,
+        123734,
+        137521,
+        137738,
+        138446,
+        138504,
+        139555,
+        141226,
+        141514,
+        142266,
+        145694,
+        146086,
+        146108,
+        147365,
+        148246,
+        149280,
+        150313,
+        152108,
+        152184,
+        152939,
+        162267,
+        165405,
+        166585,
+        167170
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "diferstd",
+      "discussionUserId": "10054577",
+      "profileId": "10054577",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        146108
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "ewantomson1103",
+      "discussionUserId": "10842456",
+      "profileId": "10842456",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        152184
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "felixcoher",
+      "discussionUserId": "9541976",
+      "profileId": "9541976",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        142266
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "gannakorta",
+      "discussionUserId": "7688905",
+      "profileId": "7688905",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        137521
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "gokhanboyaci",
+      "discussionUserId": "10184559",
+      "profileId": "10184559",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        138504
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "hamzatarar207",
+      "discussionUserId": "10835244",
+      "profileId": "10835244",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        152108
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "hashilekky",
+      "discussionUserId": "4058769",
+      "profileId": "4058769",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        152939
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "hihwei",
+      "discussionUserId": "4881535",
+      "profileId": "4881535",
+      "status": "verified",
+      "followCount": 6,
+      "followedApis": [
+        {
+          "id": "api_dd5c329f-aa81-4b89-bc63-8d0511e8c725",
+          "name": "Twttr API",
+          "slugifiedName": "twitter241",
+          "owner": {
+            "slugifiedName": "davethebeast"
+          }
+        },
+        {
+          "id": "api_ec4375d9-b3ff-48cd-a01f-bd5f79d99980",
+          "name": "YouTube Audio Video Download",
+          "slugifiedName": "youtube-audio-video-download",
+          "owner": {
+            "slugifiedName": "hyoga"
+          }
+        },
+        {
+          "id": "api_03c5df4e-897c-4eb7-a876-b6f0064362b3",
+          "name": "YouTube Media Downloader",
+          "slugifiedName": "youtube-media-downloader",
+          "owner": {
+            "slugifiedName": "DataFanatic"
+          }
+        },
+        {
+          "id": "api_bd15bfcf-f96c-46ef-89d3-dcb276524601",
+          "name": "Tiktok video no watermark",
+          "slugifiedName": "tiktok-video-no-watermark2",
+          "owner": {
+            "slugifiedName": "yi005"
+          }
+        },
+        {
+          "id": "api_ca3f411e-b194-4973-83a6-d137b608593b",
+          "name": "YTStream - Download YouTube Videos",
+          "slugifiedName": "ytstream-download-youtube-videos",
+          "owner": {
+            "slugifiedName": "ytjar"
+          }
+        }
+      ],
+      "threadIds": [
+        166585
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 1
+    },
+    {
+      "username": "isaady92",
+      "discussionUserId": "10796585",
+      "profileId": "10796585",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        152939
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "itpurchasing-3NdonH6pi",
+      "discussionUserId": "6991863",
+      "profileId": "6991863",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        162267
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "johnny-W6xtj3ckU",
+      "discussionUserId": "9455346",
+      "profileId": "9455346",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        142162
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "Jordigp",
+      "discussionUserId": "8571714",
+      "profileId": "8571714",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        116165
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "kadirturkoglu858",
+      "discussionUserId": "10343836",
+      "profileId": "10343836",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        149280
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "keanen",
+      "discussionUserId": "10591317",
+      "profileId": "10591317",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        150296
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "KevinZiadeh",
+      "discussionUserId": "10366299",
+      "profileId": "10366299",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        149972
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "leftleaning20",
+      "discussionUserId": "8698671",
+      "profileId": "8698671",
+      "status": "verified",
+      "followCount": 2,
+      "followedApis": [
+        {
+          "id": "api_dd5c329f-aa81-4b89-bc63-8d0511e8c725",
+          "name": "Twttr API",
+          "slugifiedName": "twitter241",
+          "owner": {
+            "slugifiedName": "davethebeast"
+          }
+        },
+        {
+          "id": "api_201c7058-5beb-4fc1-abcb-92c7780ef40d",
+          "name": "Twitter",
+          "slugifiedName": "twitter135",
+          "owner": {
+            "slugifiedName": "Glavier"
+          }
+        }
+      ],
+      "threadIds": [
+        121913
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "linsihan2020-OAXQPbbC1kB",
+      "discussionUserId": "5494488",
+      "profileId": "5494488",
+      "status": "verified",
+      "followCount": 1,
+      "followedApis": [],
+      "threadIds": [
+        150167
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 1
+    },
+    {
+      "username": "mcunsal",
+      "discussionUserId": "11398118",
+      "profileId": "11398118",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        162167
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "mehmetkocak",
+      "discussionUserId": "10835162",
+      "profileId": "10835162",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        152108
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "mmosleh",
+      "discussionUserId": "3530883",
+      "profileId": "3530883",
+      "status": "verified",
+      "followCount": 2,
+      "followedApis": [
+        {
+          "id": "api_cc85883a-00e8-42eb-b64d-e6c3b78ca00a",
+          "name": "Tiktok Scraper",
+          "slugifiedName": "tiktok-scraper7",
+          "owner": {
+            "slugifiedName": "tikwm-tikwm-default"
+          }
+        }
+      ],
+      "threadIds": [
+        162167
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 1
+    },
+    {
+      "username": "Ninoambara",
+      "discussionUserId": "8150201",
+      "profileId": "8150201",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        152704
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "ocsonao263",
+      "discussionUserId": "10026129",
+      "profileId": "10026129",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        150748
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "oktaykalfa-hGS05WfrY",
+      "discussionUserId": "5444935",
+      "profileId": "5444935",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        167170
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "rapidapishun",
+      "discussionUserId": "8394424",
+      "profileId": "8394424",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        146086
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "raveenshenal",
+      "discussionUserId": "10039905",
+      "profileId": "10039905",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        148960
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "scarlettwhiiite7",
+      "discussionUserId": "12106750",
+      "profileId": "12106750",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        166585
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "sojinsamuel2001",
+      "discussionUserId": "6644904",
+      "profileId": "6644904",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        149932
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "sysumayuri",
+      "discussionUserId": "10460889",
+      "profileId": "10460889",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        150295
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "tapjeetsinghsahni",
+      "discussionUserId": "4417343",
+      "profileId": "4417343",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        118625
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "webbynft",
+      "discussionUserId": "9222197",
+      "profileId": "9222197",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        139276
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    },
+    {
+      "username": "yunu-e_wow6rsl",
+      "discussionUserId": "8740980",
+      "profileId": "8740980",
+      "status": "verified",
+      "followCount": 0,
+      "followedApis": [],
+      "threadIds": [
+        123734
+      ],
+      "error": "",
+      "unavailableApiDetailsCount": 0
+    }
+  ],
+  "discussions": [
+    {
+      "id": 113368,
+      "title": "POST REPLY TO TWITTER SEARCH QUERY",
+      "commentsCount": 1,
+      "user": {
+        "id": "5721303",
+        "username": "alanbestdeals"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        }
+      ]
+    },
+    {
+      "id": 114992,
+      "title": "How to search perfect matching query pattern?",
+      "commentsCount": 1,
+      "user": {
+        "id": "7028303",
+        "username": "Adpro"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        }
+      ]
+    },
+    {
+      "id": 116165,
+      "title": "Is possible to get the country from the profile?",
+      "commentsCount": 3,
+      "user": {
+        "id": "8571714",
+        "username": "Jordigp"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        },
+        {
+          "user": {
+            "id": "8571714",
+            "username": "Jordigp"
+          }
+        },
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        }
+      ]
+    },
+    {
+      "id": 118625,
+      "title": "Enterprise package requirement",
+      "commentsCount": 0,
+      "user": {
+        "id": "4417343",
+        "username": "tapjeetsinghsahni"
+      },
+      "comments": []
+    },
+    {
+      "id": 121913,
+      "title": "Search query parameters",
+      "commentsCount": 5,
+      "user": {
+        "id": "8698671",
+        "username": "leftleaning20"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "9293791",
+            "username": "christiantomelius"
+          }
+        },
+        {
+          "user": {
+            "id": "8698671",
+            "username": "leftleaning20"
+          }
+        },
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        },
+        {
+          "user": {
+            "id": "8698671",
+            "username": "leftleaning20"
+          }
+        },
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        }
+      ]
+    },
+    {
+      "id": 123734,
+      "title": "Not scraping all tweets",
+      "commentsCount": 1,
+      "user": {
+        "id": "8740980",
+        "username": "yunu-e_wow6rsl"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        }
+      ]
+    },
+    {
+      "id": 137521,
+      "title": "Cursor not returning result",
+      "commentsCount": 1,
+      "user": {
+        "id": "7688905",
+        "username": "gannakorta"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        }
+      ]
+    },
+    {
+      "id": 137738,
+      "title": "Followings Endpoint Limited Response",
+      "commentsCount": 2,
+      "user": {
+        "id": "8983740",
+        "username": "christian-shoVDQiYQ"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "8983740",
+            "username": "christian-shoVDQiYQ"
+          }
+        },
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        }
+      ]
+    },
+    {
+      "id": 138446,
+      "title": "How to get a tweet's all comments ?",
+      "commentsCount": 2,
+      "user": {
+        "id": "8997927",
+        "username": "beaniegrunkwitz3"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "8997927",
+            "username": "beaniegrunkwitz3"
+          }
+        },
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        }
+      ]
+    },
+    {
+      "id": 138504,
+      "title": "Does the api support real-time data acquisition",
+      "commentsCount": 3,
+      "user": {
+        "id": "8183050",
+        "username": "buzhi518"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        },
+        {
+          "user": {
+            "id": "10184559",
+            "username": "gokhanboyaci"
+          }
+        },
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        }
+      ]
+    },
+    {
+      "id": 139276,
+      "title": "Higher month requests limit",
+      "commentsCount": 0,
+      "user": {
+        "id": "9222197",
+        "username": "webbynft"
+      },
+      "comments": []
+    },
+    {
+      "id": 139555,
+      "title": "Different structure",
+      "commentsCount": 1,
+      "user": {
+        "id": "4754553",
+        "username": "a.rachitskiy"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        }
+      ]
+    },
+    {
+      "id": 140380,
+      "title": "Changes in the structure",
+      "commentsCount": 0,
+      "user": {
+        "id": "4754553",
+        "username": "a.rachitskiy"
+      },
+      "comments": []
+    },
+    {
+      "id": 141226,
+      "title": "How to get Latest  tweet based on  query currently it is returning only Top tweets?",
+      "commentsCount": 1,
+      "user": {
+        "id": "9451117",
+        "username": "candidatelive"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        }
+      ]
+    },
+    {
+      "id": 141514,
+      "title": "GET USER TWEETS limit",
+      "commentsCount": 1,
+      "user": {
+        "id": "9451117",
+        "username": "candidatelive"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        }
+      ]
+    },
+    {
+      "id": 142162,
+      "title": "can i get a stream of all tweets with a hashtag?",
+      "commentsCount": 0,
+      "user": {
+        "id": "9455346",
+        "username": "johnny-W6xtj3ckU"
+      },
+      "comments": []
+    },
+    {
+      "id": 142266,
+      "title": "Cursor not working",
+      "commentsCount": 2,
+      "user": {
+        "id": "9541976",
+        "username": "felixcoher"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        },
+        {
+          "user": {
+            "id": "8169744",
+            "username": "2799940140chen"
+          }
+        }
+      ]
+    },
+    {
+      "id": 144455,
+      "title": "Unable to get cursor for more tweets",
+      "commentsCount": 1,
+      "user": {
+        "id": "9451117",
+        "username": "candidatelive"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "8169744",
+            "username": "2799940140chen"
+          }
+        }
+      ]
+    },
+    {
+      "id": 145694,
+      "title": "Is there any way i can see how many requests are left on my account??",
+      "commentsCount": 1,
+      "user": {
+        "id": "9451117",
+        "username": "candidatelive"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        }
+      ]
+    },
+    {
+      "id": 146086,
+      "title": "Get user followers order?",
+      "commentsCount": 3,
+      "user": {
+        "id": "8394424",
+        "username": "rapidapishun"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        },
+        {
+          "user": {
+            "id": "8394424",
+            "username": "rapidapishun"
+          }
+        },
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        }
+      ]
+    },
+    {
+      "id": 146108,
+      "title": "posting tweets",
+      "commentsCount": 1,
+      "user": {
+        "id": "10054577",
+        "username": "diferstd"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        }
+      ]
+    },
+    {
+      "id": 147365,
+      "title": "Billing issue",
+      "commentsCount": 1,
+      "user": {
+        "id": "9451117",
+        "username": "candidatelive"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        }
+      ]
+    },
+    {
+      "id": 148246,
+      "title": "API data fetch missed some days",
+      "commentsCount": 1,
+      "user": {
+        "id": "10326581",
+        "username": "chetan-UoeFEadg-"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        }
+      ]
+    },
+    {
+      "id": 148960,
+      "title": "Any plans on bringing back Get Post likes?",
+      "commentsCount": 0,
+      "user": {
+        "id": "10039905",
+        "username": "raveenshenal"
+      },
+      "comments": []
+    },
+    {
+      "id": 149280,
+      "title": "20 Users.",
+      "commentsCount": 1,
+      "user": {
+        "id": "10343836",
+        "username": "kadirturkoglu858"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        }
+      ]
+    },
+    {
+      "id": 149932,
+      "title": "Comments ",
+      "commentsCount": 1,
+      "user": {
+        "id": "10482476",
+        "username": "cryptodiedo"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "6644904",
+            "username": "sojinsamuel2001"
+          }
+        }
+      ]
+    },
+    {
+      "id": 149972,
+      "title": "Tweet Threads",
+      "commentsCount": 1,
+      "user": {
+        "id": "10366299",
+        "username": "KevinZiadeh"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "10482476",
+            "username": "cryptodiedo"
+          }
+        }
+      ]
+    },
+    {
+      "id": 150027,
+      "title": "Count parameter is ignored on the /follower endpoint",
+      "commentsCount": 0,
+      "user": {
+        "id": "10558546",
+        "username": "carsi"
+      },
+      "comments": []
+    },
+    {
+      "id": 150167,
+      "title": "search error",
+      "commentsCount": 0,
+      "user": {
+        "id": "5494488",
+        "username": "linsihan2020-OAXQPbbC1kB"
+      },
+      "comments": []
+    },
+    {
+      "id": 150295,
+      "title": "Protected tweets",
+      "commentsCount": 1,
+      "user": {
+        "id": "10460889",
+        "username": "sysumayuri"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "10482476",
+            "username": "cryptodiedo"
+          }
+        }
+      ]
+    },
+    {
+      "id": 150296,
+      "title": "Verified not working in Get Users By IDs V2",
+      "commentsCount": 0,
+      "user": {
+        "id": "10591317",
+        "username": "keanen"
+      },
+      "comments": []
+    },
+    {
+      "id": 150313,
+      "title": "Recency Ranking Mode",
+      "commentsCount": 1,
+      "user": {
+        "id": "10482476",
+        "username": "cryptodiedo"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        }
+      ]
+    },
+    {
+      "id": 150748,
+      "title": "Community member issue",
+      "commentsCount": 0,
+      "user": {
+        "id": "10026129",
+        "username": "ocsonao263"
+      },
+      "comments": []
+    },
+    {
+      "id": 150950,
+      "title": "Basic Plan",
+      "commentsCount": 0,
+      "user": {
+        "id": "10685790",
+        "username": "Arno98"
+      },
+      "comments": []
+    },
+    {
+      "id": 152108,
+      "title": "Authentication failed",
+      "commentsCount": 4,
+      "user": {
+        "id": "10835244",
+        "username": "hamzatarar207"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        },
+        {
+          "user": {
+            "id": "10835162",
+            "username": "mehmetkocak"
+          }
+        },
+        {
+          "user": {
+            "id": "10482476",
+            "username": "cryptodiedo"
+          }
+        },
+        {
+          "user": {
+            "id": "10835162",
+            "username": "mehmetkocak"
+          }
+        }
+      ]
+    },
+    {
+      "id": 152184,
+      "title": "Twitter community members",
+      "commentsCount": 1,
+      "user": {
+        "id": "10842456",
+        "username": "ewantomson1103"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        }
+      ]
+    },
+    {
+      "id": 152704,
+      "title": "ghost ban , shadow ban",
+      "commentsCount": 0,
+      "user": {
+        "id": "8150201",
+        "username": "Ninoambara"
+      },
+      "comments": []
+    },
+    {
+      "id": 152939,
+      "title": "Fetch User Tweets Inaccurate",
+      "commentsCount": 2,
+      "user": {
+        "id": "4058769",
+        "username": "hashilekky"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        },
+        {
+          "user": {
+            "id": "10796585",
+            "username": "isaady92"
+          }
+        }
+      ]
+    },
+    {
+      "id": 162167,
+      "title": "location transparancy",
+      "commentsCount": 2,
+      "user": {
+        "id": "3530883",
+        "username": "mmosleh"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "11398118",
+            "username": "mcunsal"
+          }
+        },
+        {
+          "user": {
+            "id": "7134927",
+            "username": "afytin"
+          }
+        }
+      ]
+    },
+    {
+      "id": 162267,
+      "title": "problem subcribe",
+      "commentsCount": 2,
+      "user": {
+        "id": "6991863",
+        "username": "itpurchasing-3NdonH6pi"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        },
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        }
+      ]
+    },
+    {
+      "id": 165405,
+      "title": "I cant use this API. Subscription & usage list dose not show",
+      "commentsCount": 1,
+      "user": {
+        "id": "10940654",
+        "username": "AdminPRO"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        }
+      ]
+    },
+    {
+      "id": 166585,
+      "title": "All endpoints return \"request access disabled\" error",
+      "commentsCount": 3,
+      "user": {
+        "id": "4881535",
+        "username": "hihwei"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "10654194",
+            "username": "benqiwang123"
+          }
+        },
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        },
+        {
+          "user": {
+            "id": "12106750",
+            "username": "scarlettwhiiite7"
+          }
+        }
+      ]
+    },
+    {
+      "id": 166667,
+      "title": "api bug & cancel subscription",
+      "commentsCount": 0,
+      "user": {
+        "id": "10654194",
+        "username": "benqiwang123"
+      },
+      "comments": []
+    },
+    {
+      "id": 167170,
+      "title": "Incorrect Character Encoding",
+      "commentsCount": 1,
+      "user": {
+        "id": "5444935",
+        "username": "oktaykalfa-hGS05WfrY"
+      },
+      "comments": [
+        {
+          "user": {
+            "id": "7662604",
+            "username": "davethebeast"
+          }
+        }
+      ]
+    }
+  ]
+}

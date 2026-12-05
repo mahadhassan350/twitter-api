@@ -1,0 +1,31 @@
+services:
+  api:
+    build: .
+    command: npm run start:local:x
+    env_file:
+      - .env
+    ports:
+      - "3000:3000"
+    environment:
+      API_KEY_HASH_SALT: dev-only-change-me
+      UPSTREAM_PROVIDER: x_graphql
+      API_AUTH_ENABLED: "false"
+      ACCOUNT_STORE_PATH: sessions/accounts.json
+      OPERATION_STORE_PATH: sessions/x-operations.json
+    volumes:
+      - .:/app
+      - /app/node_modules
+
+  worker:
+    build: .
+    command: npm run worker
+    env_file:
+      - .env
+    environment:
+      API_KEY_HASH_SALT: dev-only-change-me
+      UPSTREAM_PROVIDER: x_graphql
+      ACCOUNT_STORE_PATH: sessions/accounts.json
+      OPERATION_STORE_PATH: sessions/x-operations.json
+    volumes:
+      - .:/app
+      - /app/node_modules

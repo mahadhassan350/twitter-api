@@ -1,0 +1,26 @@
+{
+  "files": [
+    {
+      "matches_local": true,
+      "file": "src/services/xGraphqlProvider.js"
+    },
+    {
+      "matches_local": true,
+      "file": "src/services/normalizer.js"
+    },
+    {
+      "matches_local": true,
+      "file": "src/api/readThrough.js"
+    },
+    {
+      "matches_local": true,
+      "file": "src/services/liveData.js"
+    }
+  ],
+  "release": "endpoint-reliability-20261029-204842",
+  "health": "healthy",
+  "image": "sha256:da89fc0aa6a0561a54e7036cba7ca6874ba6882c1ba21654dc92b0c7588d3f13",
+  "verified_at": "2026-10-29T20:56:59.2524093Z",
+  "readiness": 200,
+  "protected_source_hashes_matched": true
+}

@@ -1,0 +1,22 @@
+{
+  "date": "2026-10-16",
+  "production_accounts_before": 14,
+  "production_accounts_after": 16,
+  "accounts": [
+    {"username": "MunaHas30988267", "added": true, "production_upstream_check": {"status": 200, "graphql_errors": 0, "real_search_items": 19}},
+    {"username": "mayaqomb", "added": true, "production_upstream_check": {"status": 200, "graphql_errors": 0, "real_search_items": 20}}
+  ],
+  "post_restart": {
+    "readiness_status": 200,
+    "runtime_accounts_loaded": 16,
+    "new_accounts_present": true,
+    "new_accounts_cooling": 0,
+    "search_status": 200,
+    "search_real_items": 20,
+    "autocomplete_status": 200,
+    "autocomplete_items": 10
+  },
+  "existing_accounts_preserved": true,
+  "production_backup_created": true,
+  "passwords_saved_to_credential_file": false
+}

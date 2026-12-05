@@ -1,0 +1,11 @@
+Priority,Surface,Audience,Contribution first,Promotion angle,Frequency
+1,RapidAPI Tutorials,RapidAPI developers,Publish complete implementation guide,Profile and search quickstarts,Weekly
+1,RapidAPI Spotlights,Marketplace buyers,Share a concrete product use case,55-endpoint coverage and examples,At launch and major releases
+1,DEV Community,JavaScript and Python developers,Publish tutorial with runnable code,Build a social monitoring feature,Every 2 weeks
+1,Hashnode,Backend developers,Publish architecture tutorial,Caching and normalized responses,Every 2 weeks
+2,Reddit r/webdev,Web developers,Answer relevant integration questions,Small demo and request for feedback,Only relevant threads
+2,Reddit r/SaaS,SaaS founders,Share build metrics and lessons,API-as-a-product launch,One launch plus updates
+2,Indie Hackers,Independent founders,Post transparent launch progress,Pricing and customer discovery,Weekly progress
+2,LinkedIn,Product and data engineers,Technical carousel or short demo,Use cases and tutorial links,2 posts per week
+2,X,Developer audience,Short video and implementation threads,Endpoint demonstrations,3 posts per week
+3,Product Hunt,Early adopters,Prepare a focused launch page,Developer productivity,One coordinated launch

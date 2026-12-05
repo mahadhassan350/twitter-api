@@ -1,0 +1,2441 @@
+{
+  "generated_at": "2026-07-28T21:20:56.973Z",
+  "host": "twitter-x-api8.p.rapidapi.com",
+  "mode": "single_pass",
+  "configured_requests_per_second": null,
+  "configured_request_budget": 100,
+  "requests_sent": 55,
+  "quota_exhausted": false,
+  "endpoints_total": 55,
+  "endpoints_with_meaningful_response": 54,
+  "latency_ms": {
+    "count": 55,
+    "min": 105,
+    "p50": 786,
+    "p95": 2789,
+    "p99": 3779,
+    "max": 3779
+  },
+  "endpoint_summary": [
+    {
+      "path": "/user/info",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 1526,
+      "p95_latency_ms": 1526
+    },
+    {
+      "path": "/user/by-username",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 189,
+      "p95_latency_ms": 189
+    },
+    {
+      "path": "/user/about",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 181,
+      "p95_latency_ms": 181
+    },
+    {
+      "path": "/user/timeline",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 1671,
+      "p95_latency_ms": 1671
+    },
+    {
+      "path": "/user/tweets",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 241,
+      "p95_latency_ms": 241
+    },
+    {
+      "path": "/user/followers",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 1077,
+      "p95_latency_ms": 1077
+    },
+    {
+      "path": "/user/verified-followers",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 725,
+      "p95_latency_ms": 725
+    },
+    {
+      "path": "/user/followers-ids",
+      "requests": 1,
+      "meaningful": 0,
+      "errors": 1,
+      "p50_latency_ms": 313,
+      "p95_latency_ms": 313
+    },
+    {
+      "path": "/user/following",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 1294,
+      "p95_latency_ms": 1294
+    },
+    {
+      "path": "/user/followings",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 1090,
+      "p95_latency_ms": 1090
+    },
+    {
+      "path": "/user/following-ids",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 1232,
+      "p95_latency_ms": 1232
+    },
+    {
+      "path": "/user/replies",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 2096,
+      "p95_latency_ms": 2096
+    },
+    {
+      "path": "/user/replies-v2",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 374,
+      "p95_latency_ms": 374
+    },
+    {
+      "path": "/user/media",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 1732,
+      "p95_latency_ms": 1732
+    },
+    {
+      "path": "/user/highlights",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 1465,
+      "p95_latency_ms": 1465
+    },
+    {
+      "path": "/tweet/info",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 3779,
+      "p95_latency_ms": 3779
+    },
+    {
+      "path": "/post/details-v2",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 356,
+      "p95_latency_ms": 356
+    },
+    {
+      "path": "/posts/details-by-ids",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 564,
+      "p95_latency_ms": 564
+    },
+    {
+      "path": "/posts/details-by-ids-v2",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 444,
+      "p95_latency_ms": 444
+    },
+    {
+      "path": "/tweet/thread",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 2337,
+      "p95_latency_ms": 2337
+    },
+    {
+      "path": "/post/comments",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 665,
+      "p95_latency_ms": 665
+    },
+    {
+      "path": "/post/comments-v2",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 366,
+      "p95_latency_ms": 366
+    },
+    {
+      "path": "/post/quotes",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 2022,
+      "p95_latency_ms": 2022
+    },
+    {
+      "path": "/tweet/retweets",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 1284,
+      "p95_latency_ms": 1284
+    },
+    {
+      "path": "/post/retweets",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 310,
+      "p95_latency_ms": 310
+    },
+    {
+      "path": "/tweet/media",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 2095,
+      "p95_latency_ms": 2095
+    },
+    {
+      "path": "/posts/media",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 232,
+      "p95_latency_ms": 232
+    },
+    {
+      "path": "/media/download",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 245,
+      "p95_latency_ms": 245
+    },
+    {
+      "path": "/search",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 2235,
+      "p95_latency_ms": 2235
+    },
+    {
+      "path": "/explore/search-twitter",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 279,
+      "p95_latency_ms": 279
+    },
+    {
+      "path": "/explore/search-twitter-v2",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 1276,
+      "p95_latency_ms": 1276
+    },
+    {
+      "path": "/explore/search-twitter-v3",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 841,
+      "p95_latency_ms": 841
+    },
+    {
+      "path": "/explore/autocomplete",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 548,
+      "p95_latency_ms": 548
+    },
+    {
+      "path": "/trends",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 1181,
+      "p95_latency_ms": 1181
+    },
+    {
+      "path": "/trends/by-location",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 1014,
+      "p95_latency_ms": 1014
+    },
+    {
+      "path": "/trends/locations",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 603,
+      "p95_latency_ms": 603
+    },
+    {
+      "path": "/community/explore",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 1097,
+      "p95_latency_ms": 1097
+    },
+    {
+      "path": "/community/popular",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 200,
+      "p95_latency_ms": 200
+    },
+    {
+      "path": "/community/posts",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 1610,
+      "p95_latency_ms": 1610
+    },
+    {
+      "path": "/community/timeline",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 180,
+      "p95_latency_ms": 180
+    },
+    {
+      "path": "/community/tweets",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 186,
+      "p95_latency_ms": 186
+    },
+    {
+      "path": "/community/search",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 1634,
+      "p95_latency_ms": 1634
+    },
+    {
+      "path": "/community/about",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 405,
+      "p95_latency_ms": 405
+    },
+    {
+      "path": "/community/details",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 105,
+      "p95_latency_ms": 105
+    },
+    {
+      "path": "/list/search",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 1942,
+      "p95_latency_ms": 1942
+    },
+    {
+      "path": "/list/details",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 529,
+      "p95_latency_ms": 529
+    },
+    {
+      "path": "/list/timeline",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 3524,
+      "p95_latency_ms": 3524
+    },
+    {
+      "path": "/list/members",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 964,
+      "p95_latency_ms": 964
+    },
+    {
+      "path": "/list/followers",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 441,
+      "p95_latency_ms": 441
+    },
+    {
+      "path": "/explore/page",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 1507,
+      "p95_latency_ms": 1507
+    },
+    {
+      "path": "/timeline/home",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 2789,
+      "p95_latency_ms": 2789
+    },
+    {
+      "path": "/jobs/locations",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 786,
+      "p95_latency_ms": 786
+    },
+    {
+      "path": "/jobs/search",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 607,
+      "p95_latency_ms": 607
+    },
+    {
+      "path": "/jobs/details",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 397,
+      "p95_latency_ms": 397
+    },
+    {
+      "path": "/live/capabilities",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 155,
+      "p95_latency_ms": 155
+    }
+  ],
+  "counts": {
+    "meaningful": 54,
+    "http_error": 1
+  },
+  "first_pass": [
+    {
+      "request_number": 1,
+      "method": "GET",
+      "path": "/user/info",
+      "summary": "Get user info",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1526,
+      "evidence": "14 substantive value(s); shape object(user,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99877",
+        "reset": "2677553"
+      },
+      "payload_shape": "object(user,source)",
+      "payload_bytes": 634
+    },
+    {
+      "request_number": 2,
+      "method": "GET",
+      "path": "/user/by-username",
+      "summary": "Get user info by username",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 189,
+      "evidence": "14 substantive value(s); shape object(user,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99876",
+        "reset": "2677552"
+      },
+      "payload_shape": "object(user,source)",
+      "payload_bytes": 615
+    },
+    {
+      "request_number": 3,
+      "method": "GET",
+      "path": "/user/about",
+      "summary": "Get user info about a username",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 181,
+      "evidence": "14 substantive value(s); shape object(user,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99875",
+        "reset": "2677552"
+      },
+      "payload_shape": "object(user,source)",
+      "payload_bytes": 615
+    },
+    {
+      "request_number": 4,
+      "method": "GET",
+      "path": "/user/timeline",
+      "summary": "Get a user's timeline",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1671,
+      "evidence": "120 substantive value(s); shape object(items,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99874",
+        "reset": "2677550"
+      },
+      "payload_shape": "object(items,source)",
+      "payload_bytes": 55008
+    },
+    {
+      "request_number": 5,
+      "method": "GET",
+      "path": "/user/tweets",
+      "summary": "Get a user's tweets",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 241,
+      "evidence": "120 substantive value(s); shape object(items,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99873",
+        "reset": "2677549"
+      },
+      "payload_shape": "object(items,source)",
+      "payload_bytes": 54991
+    },
+    {
+      "request_number": 6,
+      "method": "GET",
+      "path": "/user/followers",
+      "summary": "Get user followers",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1077,
+      "evidence": "186 substantive value(s); shape object(users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99872",
+        "reset": "2677548"
+      },
+      "payload_shape": "object(users,source)",
+      "payload_bytes": 31830
+    },
+    {
+      "request_number": 7,
+      "method": "GET",
+      "path": "/user/verified-followers",
+      "summary": "Get verified followers",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 725,
+      "evidence": "154 substantive value(s); shape object(users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99871",
+        "reset": "2677547"
+      },
+      "payload_shape": "object(users,source)",
+      "payload_bytes": 9659
+    },
+    {
+      "request_number": 8,
+      "method": "GET",
+      "path": "/user/followers-ids",
+      "summary": "Get follower IDs",
+      "pass": 1,
+      "verdict": "http_error",
+      "http_status": 404,
+      "latency_ms": 313,
+      "evidence": "X upstream failed with HTTP 404",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99870",
+        "reset": "2677546"
+      }
+    },
+    {
+      "request_number": 9,
+      "method": "GET",
+      "path": "/user/following",
+      "summary": "Get following list",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1294,
+      "evidence": "186 substantive value(s); shape object(users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99869",
+        "reset": "2677545"
+      },
+      "payload_shape": "object(users,source)",
+      "payload_bytes": 42901
+    },
+    {
+      "request_number": 10,
+      "method": "GET",
+      "path": "/user/followings",
+      "summary": "Get followings list",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1090,
+      "evidence": "186 substantive value(s); shape object(users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99868",
+        "reset": "2677544"
+      },
+      "payload_shape": "object(users,source)",
+      "payload_bytes": 42882
+    },
+    {
+      "request_number": 11,
+      "method": "GET",
+      "path": "/user/following-ids",
+      "summary": "Get following IDs",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1232,
+      "evidence": "177 substantive value(s); shape object(ids,users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99867",
+        "reset": "2677542"
+      },
+      "payload_shape": "object(ids,users,source)",
+      "payload_bytes": 44000
+    },
+    {
+      "request_number": 12,
+      "method": "GET",
+      "path": "/user/replies",
+      "summary": "Get user replies",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 2096,
+      "evidence": "115 substantive value(s); shape object(items,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99866",
+        "reset": "2677540"
+      },
+      "payload_shape": "object(items,source)",
+      "payload_bytes": 62069
+    },
+    {
+      "request_number": 13,
+      "method": "GET",
+      "path": "/user/replies-v2",
+      "summary": "Get user replies v2",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 374,
+      "evidence": "115 substantive value(s); shape object(items,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99865",
+        "reset": "2677539"
+      },
+      "payload_shape": "object(items,source)",
+      "payload_bytes": 62052
+    },
+    {
+      "request_number": 14,
+      "method": "GET",
+      "path": "/user/media",
+      "summary": "Get user media",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1732,
+      "evidence": "109 substantive value(s); shape object(items,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99864",
+        "reset": "2677537"
+      },
+      "payload_shape": "object(items,source)",
+      "payload_bytes": 10606
+    },
+    {
+      "request_number": 15,
+      "method": "GET",
+      "path": "/user/highlights",
+      "summary": "Get user highlights",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1465,
+      "evidence": "122 substantive value(s); shape object(items,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99863",
+        "reset": "2677536"
+      },
+      "payload_shape": "object(items,source)",
+      "payload_bytes": 38174
+    },
+    {
+      "request_number": 16,
+      "method": "GET",
+      "path": "/tweet/info",
+      "summary": "Get tweet details",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 3779,
+      "evidence": "24 substantive value(s); shape object(tweet,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99862",
+        "reset": "2677532"
+      },
+      "payload_shape": "object(tweet,source)",
+      "payload_bytes": 1101
+    },
+    {
+      "request_number": 17,
+      "method": "GET",
+      "path": "/post/details-v2",
+      "summary": "Get tweet details v2",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 356,
+      "evidence": "24 substantive value(s); shape object(tweet,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99861",
+        "reset": "2677531"
+      },
+      "payload_shape": "object(tweet,source)",
+      "payload_bytes": 1082
+    },
+    {
+      "request_number": 18,
+      "method": "GET",
+      "path": "/posts/details-by-ids",
+      "summary": "Get tweet details by IDs",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 564,
+      "evidence": "51 substantive value(s); shape object(tweets,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99860",
+        "reset": "2677530"
+      },
+      "payload_shape": "object(tweets,source)",
+      "payload_bytes": 2584
+    },
+    {
+      "request_number": 19,
+      "method": "GET",
+      "path": "/posts/details-by-ids-v2",
+      "summary": "Get tweet details by IDs v2",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 444,
+      "evidence": "51 substantive value(s); shape object(tweets,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99859",
+        "reset": "2677529"
+      },
+      "payload_shape": "object(tweets,source)",
+      "payload_bytes": 2565
+    },
+    {
+      "request_number": 20,
+      "method": "GET",
+      "path": "/tweet/thread",
+      "summary": "Get tweet thread",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 2337,
+      "evidence": "116 substantive value(s); shape object(tweet,thread,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99858",
+        "reset": "2677527"
+      },
+      "payload_shape": "object(tweet,thread,source)",
+      "payload_bytes": 51890
+    },
+    {
+      "request_number": 21,
+      "method": "GET",
+      "path": "/post/comments",
+      "summary": "Get post comments",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 665,
+      "evidence": "116 substantive value(s); shape object(tweet,thread,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99857",
+        "reset": "2677526"
+      },
+      "payload_shape": "object(tweet,thread,source)",
+      "payload_bytes": 51871
+    },
+    {
+      "request_number": 22,
+      "method": "GET",
+      "path": "/post/comments-v2",
+      "summary": "Get post comments v2",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 366,
+      "evidence": "116 substantive value(s); shape object(tweet,thread,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99856",
+        "reset": "2677525"
+      },
+      "payload_shape": "object(tweet,thread,source)",
+      "payload_bytes": 51871
+    },
+    {
+      "request_number": 23,
+      "method": "GET",
+      "path": "/post/quotes",
+      "summary": "Get post quotes",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 2022,
+      "evidence": "159 substantive value(s); shape object(quotes,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99855",
+        "reset": "2677523"
+      },
+      "payload_shape": "object(quotes,source)",
+      "payload_bytes": 27428
+    },
+    {
+      "request_number": 24,
+      "method": "GET",
+      "path": "/tweet/retweets",
+      "summary": "Get retweets",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1284,
+      "evidence": "186 substantive value(s); shape object(users,count,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99854",
+        "reset": "2677521"
+      },
+      "payload_shape": "object(users,count,source)",
+      "payload_bytes": 12171
+    },
+    {
+      "request_number": 25,
+      "method": "GET",
+      "path": "/post/retweets",
+      "summary": "Get post retweets",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 310,
+      "evidence": "186 substantive value(s); shape object(users,count,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99853",
+        "reset": "2677521"
+      },
+      "payload_shape": "object(users,count,source)",
+      "payload_bytes": 12152
+    },
+    {
+      "request_number": 26,
+      "method": "GET",
+      "path": "/tweet/media",
+      "summary": "Get Tweet Media",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 2095,
+      "evidence": "19 substantive value(s); shape object(tweet_id,media).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99852",
+        "reset": "2677518"
+      },
+      "payload_shape": "object(tweet_id,media)",
+      "payload_bytes": 1295
+    },
+    {
+      "request_number": 27,
+      "method": "GET",
+      "path": "/posts/media",
+      "summary": "Get Post Media",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 232,
+      "evidence": "19 substantive value(s); shape object(tweet_id,media).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99851",
+        "reset": "2677518"
+      },
+      "payload_shape": "object(tweet_id,media)",
+      "payload_bytes": 1276
+    },
+    {
+      "request_number": 28,
+      "method": "GET",
+      "path": "/media/download",
+      "summary": "Redirect to an X media CDN download",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 302,
+      "latency_ms": 245,
+      "evidence": "Redirect contains a media destination (https://video.twimg.com).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99850",
+        "reset": "2677517"
+      }
+    },
+    {
+      "request_number": 29,
+      "method": "GET",
+      "path": "/search",
+      "summary": "Search",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 2235,
+      "evidence": "132 substantive value(s); shape object(items,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99849",
+        "reset": "2677515"
+      },
+      "payload_shape": "object(items,source)",
+      "payload_bytes": 54749
+    },
+    {
+      "request_number": 30,
+      "method": "GET",
+      "path": "/explore/search-twitter",
+      "summary": "Search Twitter",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 279,
+      "evidence": "132 substantive value(s); shape object(items,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99848",
+        "reset": "2677514"
+      },
+      "payload_shape": "object(items,source)",
+      "payload_bytes": 54732
+    },
+    {
+      "request_number": 31,
+      "method": "GET",
+      "path": "/explore/search-twitter-v2",
+      "summary": "Search Twitter v2",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1276,
+      "evidence": "107 substantive value(s); shape object(items,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99847",
+        "reset": "2677513"
+      },
+      "payload_shape": "object(items,source)",
+      "payload_bytes": 41983
+    },
+    {
+      "request_number": 32,
+      "method": "GET",
+      "path": "/explore/search-twitter-v3",
+      "summary": "Search Twitter v3",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 841,
+      "evidence": "172 substantive value(s); shape object(items,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99846",
+        "reset": "2677512"
+      },
+      "payload_shape": "object(items,source)",
+      "payload_bytes": 12813
+    },
+    {
+      "request_number": 33,
+      "method": "GET",
+      "path": "/explore/autocomplete",
+      "summary": "Search autocomplete",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 548,
+      "evidence": "33 substantive value(s); shape object(items,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99845",
+        "reset": "2677511"
+      },
+      "payload_shape": "object(items,source)",
+      "payload_bytes": 1945
+    },
+    {
+      "request_number": 34,
+      "method": "GET",
+      "path": "/trends",
+      "summary": "Get trends",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1181,
+      "evidence": "19 substantive value(s); shape object(trends,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99844",
+        "reset": "2677509"
+      },
+      "payload_shape": "object(trends,source)",
+      "payload_bytes": 1999
+    },
+    {
+      "request_number": 35,
+      "method": "GET",
+      "path": "/trends/by-location",
+      "summary": "Get trends by location",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1014,
+      "evidence": "21 substantive value(s); shape object(trends,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99843",
+        "reset": "2677508"
+      },
+      "payload_shape": "object(trends,source)",
+      "payload_bytes": 2188
+    },
+    {
+      "request_number": 36,
+      "method": "GET",
+      "path": "/trends/locations",
+      "summary": "Get trend locations",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 603,
+      "evidence": "39 substantive value(s); shape object(locations,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99842",
+        "reset": "2677507"
+      },
+      "payload_shape": "object(locations,source)",
+      "payload_bytes": 26301
+    },
+    {
+      "request_number": 37,
+      "method": "GET",
+      "path": "/community/explore",
+      "summary": "Explore communities",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1097,
+      "evidence": "159 substantive value(s); shape object(items,users,communities,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99841",
+        "reset": "2677506"
+      },
+      "payload_shape": "object(items,users,communities,source)",
+      "payload_bytes": 42625
+    },
+    {
+      "request_number": 38,
+      "method": "GET",
+      "path": "/community/popular",
+      "summary": "Popular communities",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 200,
+      "evidence": "159 substantive value(s); shape object(items,users,communities,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99840",
+        "reset": "2677505"
+      },
+      "payload_shape": "object(items,users,communities,source)",
+      "payload_bytes": 42607
+    },
+    {
+      "request_number": 39,
+      "method": "GET",
+      "path": "/community/posts",
+      "summary": "Community posts",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1610,
+      "evidence": "119 substantive value(s); shape object(items,users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99839",
+        "reset": "2677503"
+      },
+      "payload_shape": "object(items,users,source)",
+      "payload_bytes": 62703
+    },
+    {
+      "request_number": 40,
+      "method": "GET",
+      "path": "/community/timeline",
+      "summary": "Community timeline",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 180,
+      "evidence": "119 substantive value(s); shape object(items,users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99838",
+        "reset": "2677503"
+      },
+      "payload_shape": "object(items,users,source)",
+      "payload_bytes": 62686
+    },
+    {
+      "request_number": 41,
+      "method": "GET",
+      "path": "/community/tweets",
+      "summary": "Community tweets",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 186,
+      "evidence": "119 substantive value(s); shape object(items,users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99837",
+        "reset": "2677503"
+      },
+      "payload_shape": "object(items,users,source)",
+      "payload_bytes": 62686
+    },
+    {
+      "request_number": 42,
+      "method": "GET",
+      "path": "/community/search",
+      "summary": "Search communities",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1634,
+      "evidence": "155 substantive value(s); shape object(items,users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99836",
+        "reset": "2677501"
+      },
+      "payload_shape": "object(items,users,source)",
+      "payload_bytes": 66433
+    },
+    {
+      "request_number": 43,
+      "method": "GET",
+      "path": "/community/about",
+      "summary": "Get Community About",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 405,
+      "evidence": "14 substantive value(s); shape object(items,communities,community,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99835",
+        "reset": "2677500"
+      },
+      "payload_shape": "object(items,communities,community,source)",
+      "payload_bytes": 2153
+    },
+    {
+      "request_number": 44,
+      "method": "GET",
+      "path": "/community/details",
+      "summary": "Get Community Details",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 105,
+      "evidence": "14 substantive value(s); shape object(items,communities,community,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99834",
+        "reset": "2677500"
+      },
+      "payload_shape": "object(items,communities,community,source)",
+      "payload_bytes": 2134
+    },
+    {
+      "request_number": 45,
+      "method": "GET",
+      "path": "/list/search",
+      "summary": "Search lists",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1942,
+      "evidence": "169 substantive value(s); shape object(items,users,lists,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99833",
+        "reset": "2677498"
+      },
+      "payload_shape": "object(items,users,lists,source)",
+      "payload_bytes": 44962
+    },
+    {
+      "request_number": 46,
+      "method": "GET",
+      "path": "/list/details",
+      "summary": "Get list details",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 529,
+      "evidence": "18 substantive value(s); shape object(items,users,lists,list,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99832",
+        "reset": "2677497"
+      },
+      "payload_shape": "object(items,users,lists,list,source)",
+      "payload_bytes": 2924
+    },
+    {
+      "request_number": 47,
+      "method": "GET",
+      "path": "/list/timeline",
+      "summary": "Get list timeline",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 3524,
+      "evidence": "123 substantive value(s); shape object(items,users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99831",
+        "reset": "2677493"
+      },
+      "payload_shape": "object(items,users,source)",
+      "payload_bytes": 212229
+    },
+    {
+      "request_number": 48,
+      "method": "GET",
+      "path": "/list/members",
+      "summary": "Get list members",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 964,
+      "evidence": "168 substantive value(s); shape object(items,users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99830",
+        "reset": "2677492"
+      },
+      "payload_shape": "object(items,users,source)",
+      "payload_bytes": 24456
+    },
+    {
+      "request_number": 49,
+      "method": "GET",
+      "path": "/list/followers",
+      "summary": "Get list followers",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 441,
+      "evidence": "24 substantive value(s); shape object(items,users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99829",
+        "reset": "2677491"
+      },
+      "payload_shape": "object(items,users,source)",
+      "payload_bytes": 2513
+    },
+    {
+      "request_number": 50,
+      "method": "GET",
+      "path": "/explore/page",
+      "summary": "Explore page",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1507,
+      "evidence": "164 substantive value(s); shape object(items,users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99828",
+        "reset": "2677489"
+      },
+      "payload_shape": "object(items,users,source)",
+      "payload_bytes": 23900
+    },
+    {
+      "request_number": 51,
+      "method": "GET",
+      "path": "/timeline/home",
+      "summary": "Home timeline",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 2789,
+      "evidence": "128 substantive value(s); shape object(items,users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99827",
+        "reset": "2677486"
+      },
+      "payload_shape": "object(items,users,source)",
+      "payload_bytes": 116206
+    },
+    {
+      "request_number": 52,
+      "method": "GET",
+      "path": "/jobs/locations",
+      "summary": "Search job locations",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 786,
+      "evidence": "111 substantive value(s); shape object(locations,jobs,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99826",
+        "reset": "2677485"
+      },
+      "payload_shape": "object(locations,jobs,source)",
+      "payload_bytes": 15017
+    },
+    {
+      "request_number": 53,
+      "method": "GET",
+      "path": "/jobs/search",
+      "summary": "Search jobs",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 607,
+      "evidence": "122 substantive value(s); shape object(jobs,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99825",
+        "reset": "2677484"
+      },
+      "payload_shape": "object(jobs,source)",
+      "payload_bytes": 9657
+    },
+    {
+      "request_number": 54,
+      "method": "GET",
+      "path": "/jobs/details",
+      "summary": "Get job details",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 397,
+      "evidence": "7 substantive value(s); shape object(job,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99824",
+        "reset": "2677484"
+      },
+      "payload_shape": "object(job,source)",
+      "payload_bytes": 513
+    },
+    {
+      "request_number": 55,
+      "method": "GET",
+      "path": "/live/capabilities",
+      "summary": "List endpoint data-plane strategies",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 155,
+      "evidence": "24 substantive value(s); shape object(endpoints,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99823",
+        "reset": "2677483"
+      },
+      "payload_shape": "object(endpoints,source)",
+      "payload_bytes": 2798
+    }
+  ],
+  "requests": [
+    {
+      "request_number": 1,
+      "method": "GET",
+      "path": "/user/info",
+      "summary": "Get user info",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1526,
+      "evidence": "14 substantive value(s); shape object(user,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99877",
+        "reset": "2677553"
+      },
+      "payload_shape": "object(user,source)",
+      "payload_bytes": 634
+    },
+    {
+      "request_number": 2,
+      "method": "GET",
+      "path": "/user/by-username",
+      "summary": "Get user info by username",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 189,
+      "evidence": "14 substantive value(s); shape object(user,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99876",
+        "reset": "2677552"
+      },
+      "payload_shape": "object(user,source)",
+      "payload_bytes": 615
+    },
+    {
+      "request_number": 3,
+      "method": "GET",
+      "path": "/user/about",
+      "summary": "Get user info about a username",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 181,
+      "evidence": "14 substantive value(s); shape object(user,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99875",
+        "reset": "2677552"
+      },
+      "payload_shape": "object(user,source)",
+      "payload_bytes": 615
+    },
+    {
+      "request_number": 4,
+      "method": "GET",
+      "path": "/user/timeline",
+      "summary": "Get a user's timeline",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1671,
+      "evidence": "120 substantive value(s); shape object(items,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99874",
+        "reset": "2677550"
+      },
+      "payload_shape": "object(items,source)",
+      "payload_bytes": 55008
+    },
+    {
+      "request_number": 5,
+      "method": "GET",
+      "path": "/user/tweets",
+      "summary": "Get a user's tweets",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 241,
+      "evidence": "120 substantive value(s); shape object(items,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99873",
+        "reset": "2677549"
+      },
+      "payload_shape": "object(items,source)",
+      "payload_bytes": 54991
+    },
+    {
+      "request_number": 6,
+      "method": "GET",
+      "path": "/user/followers",
+      "summary": "Get user followers",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1077,
+      "evidence": "186 substantive value(s); shape object(users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99872",
+        "reset": "2677548"
+      },
+      "payload_shape": "object(users,source)",
+      "payload_bytes": 31830
+    },
+    {
+      "request_number": 7,
+      "method": "GET",
+      "path": "/user/verified-followers",
+      "summary": "Get verified followers",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 725,
+      "evidence": "154 substantive value(s); shape object(users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99871",
+        "reset": "2677547"
+      },
+      "payload_shape": "object(users,source)",
+      "payload_bytes": 9659
+    },
+    {
+      "request_number": 8,
+      "method": "GET",
+      "path": "/user/followers-ids",
+      "summary": "Get follower IDs",
+      "pass": 1,
+      "verdict": "http_error",
+      "http_status": 404,
+      "latency_ms": 313,
+      "evidence": "X upstream failed with HTTP 404",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99870",
+        "reset": "2677546"
+      }
+    },
+    {
+      "request_number": 9,
+      "method": "GET",
+      "path": "/user/following",
+      "summary": "Get following list",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1294,
+      "evidence": "186 substantive value(s); shape object(users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99869",
+        "reset": "2677545"
+      },
+      "payload_shape": "object(users,source)",
+      "payload_bytes": 42901
+    },
+    {
+      "request_number": 10,
+      "method": "GET",
+      "path": "/user/followings",
+      "summary": "Get followings list",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1090,
+      "evidence": "186 substantive value(s); shape object(users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99868",
+        "reset": "2677544"
+      },
+      "payload_shape": "object(users,source)",
+      "payload_bytes": 42882
+    },
+    {
+      "request_number": 11,
+      "method": "GET",
+      "path": "/user/following-ids",
+      "summary": "Get following IDs",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1232,
+      "evidence": "177 substantive value(s); shape object(ids,users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99867",
+        "reset": "2677542"
+      },
+      "payload_shape": "object(ids,users,source)",
+      "payload_bytes": 44000
+    },
+    {
+      "request_number": 12,
+      "method": "GET",
+      "path": "/user/replies",
+      "summary": "Get user replies",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 2096,
+      "evidence": "115 substantive value(s); shape object(items,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99866",
+        "reset": "2677540"
+      },
+      "payload_shape": "object(items,source)",
+      "payload_bytes": 62069
+    },
+    {
+      "request_number": 13,
+      "method": "GET",
+      "path": "/user/replies-v2",
+      "summary": "Get user replies v2",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 374,
+      "evidence": "115 substantive value(s); shape object(items,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99865",
+        "reset": "2677539"
+      },
+      "payload_shape": "object(items,source)",
+      "payload_bytes": 62052
+    },
+    {
+      "request_number": 14,
+      "method": "GET",
+      "path": "/user/media",
+      "summary": "Get user media",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1732,
+      "evidence": "109 substantive value(s); shape object(items,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99864",
+        "reset": "2677537"
+      },
+      "payload_shape": "object(items,source)",
+      "payload_bytes": 10606
+    },
+    {
+      "request_number": 15,
+      "method": "GET",
+      "path": "/user/highlights",
+      "summary": "Get user highlights",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1465,
+      "evidence": "122 substantive value(s); shape object(items,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99863",
+        "reset": "2677536"
+      },
+      "payload_shape": "object(items,source)",
+      "payload_bytes": 38174
+    },
+    {
+      "request_number": 16,
+      "method": "GET",
+      "path": "/tweet/info",
+      "summary": "Get tweet details",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 3779,
+      "evidence": "24 substantive value(s); shape object(tweet,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99862",
+        "reset": "2677532"
+      },
+      "payload_shape": "object(tweet,source)",
+      "payload_bytes": 1101
+    },
+    {
+      "request_number": 17,
+      "method": "GET",
+      "path": "/post/details-v2",
+      "summary": "Get tweet details v2",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 356,
+      "evidence": "24 substantive value(s); shape object(tweet,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99861",
+        "reset": "2677531"
+      },
+      "payload_shape": "object(tweet,source)",
+      "payload_bytes": 1082
+    },
+    {
+      "request_number": 18,
+      "method": "GET",
+      "path": "/posts/details-by-ids",
+      "summary": "Get tweet details by IDs",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 564,
+      "evidence": "51 substantive value(s); shape object(tweets,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99860",
+        "reset": "2677530"
+      },
+      "payload_shape": "object(tweets,source)",
+      "payload_bytes": 2584
+    },
+    {
+      "request_number": 19,
+      "method": "GET",
+      "path": "/posts/details-by-ids-v2",
+      "summary": "Get tweet details by IDs v2",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 444,
+      "evidence": "51 substantive value(s); shape object(tweets,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99859",
+        "reset": "2677529"
+      },
+      "payload_shape": "object(tweets,source)",
+      "payload_bytes": 2565
+    },
+    {
+      "request_number": 20,
+      "method": "GET",
+      "path": "/tweet/thread",
+      "summary": "Get tweet thread",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 2337,
+      "evidence": "116 substantive value(s); shape object(tweet,thread,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99858",
+        "reset": "2677527"
+      },
+      "payload_shape": "object(tweet,thread,source)",
+      "payload_bytes": 51890
+    },
+    {
+      "request_number": 21,
+      "method": "GET",
+      "path": "/post/comments",
+      "summary": "Get post comments",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 665,
+      "evidence": "116 substantive value(s); shape object(tweet,thread,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99857",
+        "reset": "2677526"
+      },
+      "payload_shape": "object(tweet,thread,source)",
+      "payload_bytes": 51871
+    },
+    {
+      "request_number": 22,
+      "method": "GET",
+      "path": "/post/comments-v2",
+      "summary": "Get post comments v2",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 366,
+      "evidence": "116 substantive value(s); shape object(tweet,thread,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99856",
+        "reset": "2677525"
+      },
+      "payload_shape": "object(tweet,thread,source)",
+      "payload_bytes": 51871
+    },
+    {
+      "request_number": 23,
+      "method": "GET",
+      "path": "/post/quotes",
+      "summary": "Get post quotes",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 2022,
+      "evidence": "159 substantive value(s); shape object(quotes,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99855",
+        "reset": "2677523"
+      },
+      "payload_shape": "object(quotes,source)",
+      "payload_bytes": 27428
+    },
+    {
+      "request_number": 24,
+      "method": "GET",
+      "path": "/tweet/retweets",
+      "summary": "Get retweets",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1284,
+      "evidence": "186 substantive value(s); shape object(users,count,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99854",
+        "reset": "2677521"
+      },
+      "payload_shape": "object(users,count,source)",
+      "payload_bytes": 12171
+    },
+    {
+      "request_number": 25,
+      "method": "GET",
+      "path": "/post/retweets",
+      "summary": "Get post retweets",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 310,
+      "evidence": "186 substantive value(s); shape object(users,count,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99853",
+        "reset": "2677521"
+      },
+      "payload_shape": "object(users,count,source)",
+      "payload_bytes": 12152
+    },
+    {
+      "request_number": 26,
+      "method": "GET",
+      "path": "/tweet/media",
+      "summary": "Get Tweet Media",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 2095,
+      "evidence": "19 substantive value(s); shape object(tweet_id,media).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99852",
+        "reset": "2677518"
+      },
+      "payload_shape": "object(tweet_id,media)",
+      "payload_bytes": 1295
+    },
+    {
+      "request_number": 27,
+      "method": "GET",
+      "path": "/posts/media",
+      "summary": "Get Post Media",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 232,
+      "evidence": "19 substantive value(s); shape object(tweet_id,media).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99851",
+        "reset": "2677518"
+      },
+      "payload_shape": "object(tweet_id,media)",
+      "payload_bytes": 1276
+    },
+    {
+      "request_number": 28,
+      "method": "GET",
+      "path": "/media/download",
+      "summary": "Redirect to an X media CDN download",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 302,
+      "latency_ms": 245,
+      "evidence": "Redirect contains a media destination (https://video.twimg.com).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99850",
+        "reset": "2677517"
+      }
+    },
+    {
+      "request_number": 29,
+      "method": "GET",
+      "path": "/search",
+      "summary": "Search",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 2235,
+      "evidence": "132 substantive value(s); shape object(items,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99849",
+        "reset": "2677515"
+      },
+      "payload_shape": "object(items,source)",
+      "payload_bytes": 54749
+    },
+    {
+      "request_number": 30,
+      "method": "GET",
+      "path": "/explore/search-twitter",
+      "summary": "Search Twitter",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 279,
+      "evidence": "132 substantive value(s); shape object(items,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99848",
+        "reset": "2677514"
+      },
+      "payload_shape": "object(items,source)",
+      "payload_bytes": 54732
+    },
+    {
+      "request_number": 31,
+      "method": "GET",
+      "path": "/explore/search-twitter-v2",
+      "summary": "Search Twitter v2",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1276,
+      "evidence": "107 substantive value(s); shape object(items,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99847",
+        "reset": "2677513"
+      },
+      "payload_shape": "object(items,source)",
+      "payload_bytes": 41983
+    },
+    {
+      "request_number": 32,
+      "method": "GET",
+      "path": "/explore/search-twitter-v3",
+      "summary": "Search Twitter v3",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 841,
+      "evidence": "172 substantive value(s); shape object(items,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99846",
+        "reset": "2677512"
+      },
+      "payload_shape": "object(items,source)",
+      "payload_bytes": 12813
+    },
+    {
+      "request_number": 33,
+      "method": "GET",
+      "path": "/explore/autocomplete",
+      "summary": "Search autocomplete",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 548,
+      "evidence": "33 substantive value(s); shape object(items,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99845",
+        "reset": "2677511"
+      },
+      "payload_shape": "object(items,source)",
+      "payload_bytes": 1945
+    },
+    {
+      "request_number": 34,
+      "method": "GET",
+      "path": "/trends",
+      "summary": "Get trends",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1181,
+      "evidence": "19 substantive value(s); shape object(trends,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99844",
+        "reset": "2677509"
+      },
+      "payload_shape": "object(trends,source)",
+      "payload_bytes": 1999
+    },
+    {
+      "request_number": 35,
+      "method": "GET",
+      "path": "/trends/by-location",
+      "summary": "Get trends by location",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1014,
+      "evidence": "21 substantive value(s); shape object(trends,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99843",
+        "reset": "2677508"
+      },
+      "payload_shape": "object(trends,source)",
+      "payload_bytes": 2188
+    },
+    {
+      "request_number": 36,
+      "method": "GET",
+      "path": "/trends/locations",
+      "summary": "Get trend locations",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 603,
+      "evidence": "39 substantive value(s); shape object(locations,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99842",
+        "reset": "2677507"
+      },
+      "payload_shape": "object(locations,source)",
+      "payload_bytes": 26301
+    },
+    {
+      "request_number": 37,
+      "method": "GET",
+      "path": "/community/explore",
+      "summary": "Explore communities",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1097,
+      "evidence": "159 substantive value(s); shape object(items,users,communities,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99841",
+        "reset": "2677506"
+      },
+      "payload_shape": "object(items,users,communities,source)",
+      "payload_bytes": 42625
+    },
+    {
+      "request_number": 38,
+      "method": "GET",
+      "path": "/community/popular",
+      "summary": "Popular communities",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 200,
+      "evidence": "159 substantive value(s); shape object(items,users,communities,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99840",
+        "reset": "2677505"
+      },
+      "payload_shape": "object(items,users,communities,source)",
+      "payload_bytes": 42607
+    },
+    {
+      "request_number": 39,
+      "method": "GET",
+      "path": "/community/posts",
+      "summary": "Community posts",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1610,
+      "evidence": "119 substantive value(s); shape object(items,users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99839",
+        "reset": "2677503"
+      },
+      "payload_shape": "object(items,users,source)",
+      "payload_bytes": 62703
+    },
+    {
+      "request_number": 40,
+      "method": "GET",
+      "path": "/community/timeline",
+      "summary": "Community timeline",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 180,
+      "evidence": "119 substantive value(s); shape object(items,users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99838",
+        "reset": "2677503"
+      },
+      "payload_shape": "object(items,users,source)",
+      "payload_bytes": 62686
+    },
+    {
+      "request_number": 41,
+      "method": "GET",
+      "path": "/community/tweets",
+      "summary": "Community tweets",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 186,
+      "evidence": "119 substantive value(s); shape object(items,users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99837",
+        "reset": "2677503"
+      },
+      "payload_shape": "object(items,users,source)",
+      "payload_bytes": 62686
+    },
+    {
+      "request_number": 42,
+      "method": "GET",
+      "path": "/community/search",
+      "summary": "Search communities",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1634,
+      "evidence": "155 substantive value(s); shape object(items,users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99836",
+        "reset": "2677501"
+      },
+      "payload_shape": "object(items,users,source)",
+      "payload_bytes": 66433
+    },
+    {
+      "request_number": 43,
+      "method": "GET",
+      "path": "/community/about",
+      "summary": "Get Community About",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 405,
+      "evidence": "14 substantive value(s); shape object(items,communities,community,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99835",
+        "reset": "2677500"
+      },
+      "payload_shape": "object(items,communities,community,source)",
+      "payload_bytes": 2153
+    },
+    {
+      "request_number": 44,
+      "method": "GET",
+      "path": "/community/details",
+      "summary": "Get Community Details",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 105,
+      "evidence": "14 substantive value(s); shape object(items,communities,community,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99834",
+        "reset": "2677500"
+      },
+      "payload_shape": "object(items,communities,community,source)",
+      "payload_bytes": 2134
+    },
+    {
+      "request_number": 45,
+      "method": "GET",
+      "path": "/list/search",
+      "summary": "Search lists",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1942,
+      "evidence": "169 substantive value(s); shape object(items,users,lists,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99833",
+        "reset": "2677498"
+      },
+      "payload_shape": "object(items,users,lists,source)",
+      "payload_bytes": 44962
+    },
+    {
+      "request_number": 46,
+      "method": "GET",
+      "path": "/list/details",
+      "summary": "Get list details",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 529,
+      "evidence": "18 substantive value(s); shape object(items,users,lists,list,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99832",
+        "reset": "2677497"
+      },
+      "payload_shape": "object(items,users,lists,list,source)",
+      "payload_bytes": 2924
+    },
+    {
+      "request_number": 47,
+      "method": "GET",
+      "path": "/list/timeline",
+      "summary": "Get list timeline",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 3524,
+      "evidence": "123 substantive value(s); shape object(items,users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99831",
+        "reset": "2677493"
+      },
+      "payload_shape": "object(items,users,source)",
+      "payload_bytes": 212229
+    },
+    {
+      "request_number": 48,
+      "method": "GET",
+      "path": "/list/members",
+      "summary": "Get list members",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 964,
+      "evidence": "168 substantive value(s); shape object(items,users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99830",
+        "reset": "2677492"
+      },
+      "payload_shape": "object(items,users,source)",
+      "payload_bytes": 24456
+    },
+    {
+      "request_number": 49,
+      "method": "GET",
+      "path": "/list/followers",
+      "summary": "Get list followers",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 441,
+      "evidence": "24 substantive value(s); shape object(items,users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99829",
+        "reset": "2677491"
+      },
+      "payload_shape": "object(items,users,source)",
+      "payload_bytes": 2513
+    },
+    {
+      "request_number": 50,
+      "method": "GET",
+      "path": "/explore/page",
+      "summary": "Explore page",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1507,
+      "evidence": "164 substantive value(s); shape object(items,users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99828",
+        "reset": "2677489"
+      },
+      "payload_shape": "object(items,users,source)",
+      "payload_bytes": 23900
+    },
+    {
+      "request_number": 51,
+      "method": "GET",
+      "path": "/timeline/home",
+      "summary": "Home timeline",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 2789,
+      "evidence": "128 substantive value(s); shape object(items,users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99827",
+        "reset": "2677486"
+      },
+      "payload_shape": "object(items,users,source)",
+      "payload_bytes": 116206
+    },
+    {
+      "request_number": 52,
+      "method": "GET",
+      "path": "/jobs/locations",
+      "summary": "Search job locations",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 786,
+      "evidence": "111 substantive value(s); shape object(locations,jobs,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99826",
+        "reset": "2677485"
+      },
+      "payload_shape": "object(locations,jobs,source)",
+      "payload_bytes": 15017
+    },
+    {
+      "request_number": 53,
+      "method": "GET",
+      "path": "/jobs/search",
+      "summary": "Search jobs",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 607,
+      "evidence": "122 substantive value(s); shape object(jobs,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99825",
+        "reset": "2677484"
+      },
+      "payload_shape": "object(jobs,source)",
+      "payload_bytes": 9657
+    },
+    {
+      "request_number": 54,
+      "method": "GET",
+      "path": "/jobs/details",
+      "summary": "Get job details",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 397,
+      "evidence": "7 substantive value(s); shape object(job,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99824",
+        "reset": "2677484"
+      },
+      "payload_shape": "object(job,source)",
+      "payload_bytes": 513
+    },
+    {
+      "request_number": 55,
+      "method": "GET",
+      "path": "/live/capabilities",
+      "summary": "List endpoint data-plane strategies",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 155,
+      "evidence": "24 substantive value(s); shape object(endpoints,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99823",
+        "reset": "2677483"
+      },
+      "payload_shape": "object(endpoints,source)",
+      "payload_bytes": 2798
+    }
+  ]
+}

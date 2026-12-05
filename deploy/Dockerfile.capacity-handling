@@ -1,0 +1,4 @@
+ARG BASE_IMAGE
+FROM ${BASE_IMAGE}
+COPY --chown=node:node src/services/accountPool.js /app/src/services/accountPool.js
+COPY --chown=node:node src/api/server.js /app/src/api/server.js

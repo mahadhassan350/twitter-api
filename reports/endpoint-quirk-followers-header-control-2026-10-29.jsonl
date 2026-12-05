@@ -1,0 +1,4 @@
+{"header_mode":"captured","status":200,"instructions":true}
+{"header_mode":"fresh","status":200,"instructions":true}
+{"header_mode":"captured","status":404,"instructions":false}
+{"header_mode":"fresh","status":200,"instructions":true}

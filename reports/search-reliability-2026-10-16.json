@@ -1,0 +1,216 @@
+{
+  "generated_at": "2026-10-16T18:04:50.790Z",
+  "base": "https://159-69-123-113.sslip.io",
+  "total": 14,
+  "passed": 14,
+  "results": [
+    {
+      "path": "/search",
+      "fixture": "common",
+      "status": 200,
+      "count": 20,
+      "cache": "bypass",
+      "no_store": true,
+      "elapsed_ms": 1606,
+      "passed": true
+    },
+    {
+      "path": "/explore/search-twitter",
+      "fixture": "common",
+      "status": 200,
+      "count": 20,
+      "cache": "bypass",
+      "no_store": true,
+      "elapsed_ms": 1481,
+      "passed": true
+    },
+    {
+      "path": "/explore/search-twitter-v2",
+      "fixture": "common",
+      "status": 200,
+      "count": 20,
+      "cache": "bypass",
+      "no_store": true,
+      "elapsed_ms": 756,
+      "passed": true
+    },
+    {
+      "path": "/explore/search-twitter-v3",
+      "fixture": "common",
+      "status": 200,
+      "count": 20,
+      "cache": "bypass",
+      "no_store": true,
+      "elapsed_ms": 332,
+      "passed": true
+    },
+    {
+      "path": "/explore/autocomplete",
+      "fixture": "common",
+      "status": 200,
+      "count": 10,
+      "cache": "bypass",
+      "no_store": true,
+      "elapsed_ms": 241,
+      "passed": true
+    },
+    {
+      "path": "/search",
+      "fixture": "no_match",
+      "status": 404,
+      "count": 0,
+      "no_store": true,
+      "error": "no_search_results",
+      "elapsed_ms": 781,
+      "passed": true
+    },
+    {
+      "path": "/explore/search-twitter",
+      "fixture": "no_match",
+      "status": 404,
+      "count": 0,
+      "no_store": true,
+      "error": "no_search_results",
+      "elapsed_ms": 753,
+      "passed": true
+    },
+    {
+      "path": "/explore/search-twitter-v2",
+      "fixture": "no_match",
+      "status": 404,
+      "count": 0,
+      "no_store": true,
+      "error": "no_search_results",
+      "elapsed_ms": 662,
+      "passed": true
+    },
+    {
+      "path": "/explore/search-twitter-v3",
+      "fixture": "no_match",
+      "status": 404,
+      "count": 0,
+      "no_store": true,
+      "error": "no_search_results",
+      "elapsed_ms": 488,
+      "passed": true
+    },
+    {
+      "path": "/explore/autocomplete",
+      "fixture": "no_match",
+      "status": 404,
+      "count": 0,
+      "no_store": true,
+      "error": "no_search_results",
+      "elapsed_ms": 443,
+      "passed": true
+    },
+    {
+      "path": "/search",
+      "fixture": "concurrent_distinct_query",
+      "status": 200,
+      "count": 20,
+      "cache": "bypass",
+      "no_store": true,
+      "elapsed_ms": 1298,
+      "passed": true
+    },
+    {
+      "path": "/search",
+      "fixture": "concurrent_distinct_query",
+      "status": 200,
+      "count": 18,
+      "cache": "bypass",
+      "no_store": true,
+      "elapsed_ms": 1220,
+      "passed": true
+    },
+    {
+      "path": "/search",
+      "fixture": "concurrent_distinct_query",
+      "status": 200,
+      "count": 20,
+      "cache": "bypass",
+      "no_store": true,
+      "elapsed_ms": 860,
+      "passed": true
+    },
+    {
+      "path": "/search",
+      "fixture": "missing_query",
+      "status": 400,
+      "count": 0,
+      "no_store": true,
+      "error": "bad_request",
+      "elapsed_ms": 4,
+      "passed": true
+    }
+  ],
+  "phases": {
+    "search_phase_duration_ms{endpoint=search,phase=account_wait}": {
+      "count": 70,
+      "avg_ms": 8,
+      "p95_ms": 19
+    },
+    "search_phase_duration_ms{endpoint=search,phase=transaction_header}": {
+      "count": 70,
+      "avg_ms": 6,
+      "p95_ms": 2
+    },
+    "search_phase_duration_ms{endpoint=search,phase=upstream_http}": {
+      "count": 69,
+      "avg_ms": 706,
+      "p95_ms": 1274
+    },
+    "search_phase_duration_ms{endpoint=search,phase=normalize}": {
+      "count": 66,
+      "avg_ms": 3,
+      "p95_ms": 12
+    },
+    "search_phase_duration_ms{endpoint=autocomplete,phase=account_wait}": {
+      "count": 6,
+      "avg_ms": 7,
+      "p95_ms": 7
+    },
+    "search_phase_duration_ms{endpoint=autocomplete,phase=upstream_http}": {
+      "count": 6,
+      "avg_ms": 233,
+      "p95_ms": 341
+    },
+    "search_phase_duration_ms{endpoint=autocomplete,phase=normalize}": {
+      "count": 6,
+      "avg_ms": 0,
+      "p95_ms": 1
+    }
+  },
+  "accounts": {
+    "loaded": 13,
+    "cooling": 6,
+    "preserved_cooldowns_skipped": 3
+  },
+  "transaction_generation": [
+    {
+      "operation": "SearchTimeline",
+      "local_successes": 70,
+      "local_failures": 0,
+      "browser_failures": 0
+    },
+    {
+      "operation": "UserTweetsAndReplies",
+      "local_successes": 70,
+      "local_failures": 0,
+      "browser_failures": 0
+    }
+  ],
+  "verification_scope": "External production origin. RapidAPI marketplace gateway was not independently tested in this audit.",
+  "credential_integrity": {
+    "distinct_upstream_users": 13,
+    "distinct_auth_sessions": 13,
+    "csrf_cookie_mismatches": 0
+  },
+  "phase_note": "Phase metrics include concurrent customer traffic since this deployment.",
+  "before_deployment": {
+    "observed_rate_limited_accounts": 4,
+    "observed_browser_prefetch_failures": 390,
+    "local_transaction_generation_failures": 0
+  }
+}

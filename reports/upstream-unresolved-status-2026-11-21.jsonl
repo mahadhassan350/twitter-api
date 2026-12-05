@@ -1,0 +1,8 @@
+{"slot":5,"httpStatus":200,"type":"UserUnavailable","reason":null,"errors":[],"classification":"inconclusive"}
+{"slot":12,"httpStatus":200,"type":"UserUnavailable","reason":null,"errors":[],"classification":"inconclusive"}
+{"slot":13,"httpStatus":200,"type":"UserUnavailable","reason":null,"errors":[],"classification":"inconclusive"}
+{"slot":15,"httpStatus":200,"type":"UserUnavailable","reason":null,"errors":[],"classification":"inconclusive"}
+{"slot":19,"httpStatus":200,"type":"UserUnavailable","reason":null,"errors":[],"classification":"inconclusive"}
+{"slot":20,"httpStatus":200,"type":"UserUnavailable","reason":null,"errors":[],"classification":"inconclusive"}
+{"slot":22,"httpStatus":200,"type":"UserUnavailable","reason":null,"errors":[],"classification":"inconclusive"}
+{"type":"summary","checkedAt":"2026-11-21T19:05:19.178Z","classifications":{"inconclusive":7}}

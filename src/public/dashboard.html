@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Social Data Plane Console</title>
+    <link rel="stylesheet" href="/dashboard/app.css">
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="mark">S</div>
+          <div>
+            <h1>Data Plane Console</h1>
+            <p>Endpoint delivery and source health</p>
+          </div>
+        </div>
+
+        <label class="field">
+          <span>Base URL</span>
+          <input id="baseUrl" value="" spellcheck="false">
+        </label>
+        <button id="refreshData" class="wide">Refresh console</button>
+
+        <section class="sourcePanel" aria-label="Source status">
+          <div class="sectionLabel">Live source</div>
+          <div class="sourceRow">
+            <span id="sourceDot" class="dot idle"></span>
+            <strong id="sourceState">Loading</strong>
+          </div>
+          <p id="sourceDetail">Checking the data-plane heartbeat.</p>
+        </section>
+
+        <section class="sidebarNote">
+          Delivery mode is a product strategy. Source state reports whether an event source is currently connected; it does not label an endpoint unavailable.
+        </section>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <h2>Endpoint Delivery</h2>
+            <p id="statusLine">Loading the endpoint strategy catalog.</p>
+          </div>
+          <div class="topbarMeta">
+            <span id="upstreamBadge" class="statusBadge neutral">Upstream: checking</span>
+            <span id="readinessBadge" class="statusBadge neutral">Readiness: checking</span>
+            <span id="lastRefresh">Not refreshed</span>
+          </div>
+        </header>
+
+        <section class="summary" aria-label="Data plane summary">
+          <div><span>Strategies</span><strong id="strategyCount">-</strong></div>
+          <div><span>Stream</span><strong id="streamCount">-</strong></div>
+          <div><span>Snapshot</span><strong id="snapshotCount">-</strong></div>
+          <div><span>Refresh</span><strong id="refreshCount">-</strong></div>
+          <div><span>Personal</span><strong id="personalCount">-</strong></div>
+        </section>
+
+        <section class="controlBar">
+          <div id="modeFilters" class="modeFilters" aria-label="Delivery mode filters"></div>
+          <label class="searchField">
+            <span class="srOnly">Search endpoints</span>
+            <input id="endpointSearch" placeholder="Search route or endpoint" spellcheck="false">
+          </label>
+        </section>
+
+        <section class="workspace">
+          <section class="endpointPanel" aria-label="Endpoint catalog">
+            <div class="panelHeader">
+              <strong id="listTitle">Endpoints</strong>
+              <span id="visibleCount">0 visible</span>
+            </div>
+            <div id="endpointList" class="endpointList"></div>
+          </section>
+
+          <section class="detailPanel" aria-label="Selected endpoint">
+            <header class="detailHeader">
+              <div>
+                <div id="selectedGroup" class="eyebrow">Endpoint</div>
+                <h3 id="selectedName">Select an endpoint</h3>
+                <p id="selectedPath"></p>
+              </div>
+              <span id="deliveryBadge" class="modeBadge refresh">Refresh</span>
+            </header>
+
+            <section class="strategyInfo">
+              <div><span>Delivery mode</span><strong id="deliveryMode">-</strong></div>
+              <div><span>Freshness policy</span><strong id="freshnessPolicy">-</strong></div>
+              <div><span>Source state</span><strong id="endpointSourceState">-</strong></div>
+            </section>
+
+            <div id="params" class="params"></div>
+
+            <div class="actionRow">
+              <button id="runSelected">Run request</button>
+              <button id="openStream" class="secondary">Open live stream</button>
+              <button id="closeStream" class="ghost hidden">Close stream</button>
+              <span id="requestMeta">No request yet</span>
+            </div>
+
+            <div class="tabs" role="tablist">
+              <button class="tab active" data-tab="response" role="tab">Response</button>
+              <button class="tab" data-tab="activity" role="tab">Activity</button>
+              <button class="tab" data-tab="curl" role="tab">cURL</button>
+            </div>
+
+            <pre id="responseBox" class="output">Select an endpoint to inspect its delivery strategy.</pre>
+            <div id="activityBox" class="activity hidden"></div>
+            <pre id="curlBox" class="output hidden"></pre>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <script src="/dashboard/app.js"></script>
+  </body>
+</html>

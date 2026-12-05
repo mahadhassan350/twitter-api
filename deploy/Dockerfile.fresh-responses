@@ -1,0 +1,7 @@
+ARG BASE_IMAGE
+FROM ${BASE_IMAGE}
+COPY --chown=node:node src/api/server.js /app/src/api/server.js
+COPY --chown=node:node src/api/readThrough.js /app/src/api/readThrough.js
+COPY --chown=node:node src/services/responseCachePolicy.js /app/src/services/responseCachePolicy.js
+COPY --chown=node:node src/services/batchWebX.js /app/src/services/batchWebX.js
+COPY --chown=node:node src/workers/fetchWorker.js /app/src/workers/fetchWorker.js

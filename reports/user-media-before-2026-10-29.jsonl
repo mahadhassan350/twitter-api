@@ -1,0 +1,4 @@
+{"label":"default_fixture","status":200,"cache":"miss","records":32,"media_records":32}
+{"label":"independent_control","status":200,"cache":"miss","records":21,"media_records":19}
+{"path":"/user/media","status":200,"cache":"miss","records":0,"identity_verified":false}
+{"path":"/batch/users-by-ids","status":200,"cache":"miss","identity_verified":true,"media_count":8512,"protected":false}

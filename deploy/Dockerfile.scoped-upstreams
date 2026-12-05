@@ -1,0 +1,6 @@
+ARG BASE_IMAGE
+FROM ${BASE_IMAGE}
+COPY --chown=node:node src/services/accountPool.js /app/src/services/accountPool.js
+COPY --chown=node:node src/services/accountStore.js /app/src/services/accountStore.js
+COPY --chown=node:node scripts/verifyScopedUpstreamRuntime.js /app/scripts/verifyScopedUpstreamRuntime.js
+COPY --chown=node:node scripts/verifyScopedUpstreamStore.js /app/scripts/verifyScopedUpstreamStore.js

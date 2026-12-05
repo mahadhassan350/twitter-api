@@ -1,0 +1,72 @@
+{
+  "generated_at": "2026-07-28T21:39:26.206Z",
+  "host": "twitter-x-api8.p.rapidapi.com",
+  "mode": "single_pass",
+  "configured_requests_per_second": null,
+  "configured_request_budget": 100,
+  "requests_sent": 1,
+  "quota_exhausted": false,
+  "endpoints_total": 1,
+  "endpoints_with_meaningful_response": 1,
+  "latency_ms": {
+    "count": 1,
+    "min": 981,
+    "p50": 981,
+    "p95": 981,
+    "p99": 981,
+    "max": 981
+  },
+  "endpoint_summary": [
+    {
+      "path": "/jobs/search",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 981,
+      "p95_latency_ms": 981
+    }
+  ],
+  "counts": {
+    "meaningful": 1
+  },
+  "first_pass": [
+    {
+      "request_number": 1,
+      "method": "GET",
+      "path": "/jobs/search",
+      "summary": "Search jobs",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 981,
+      "evidence": "122 substantive value(s); shape object(jobs,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99200",
+        "reset": "2676374"
+      },
+      "payload_shape": "object(jobs,source)",
+      "payload_bytes": 9616
+    }
+  ],
+  "requests": [
+    {
+      "request_number": 1,
+      "method": "GET",
+      "path": "/jobs/search",
+      "summary": "Search jobs",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 981,
+      "evidence": "122 substantive value(s); shape object(jobs,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99200",
+        "reset": "2676374"
+      },
+      "payload_shape": "object(jobs,source)",
+      "payload_bytes": 9616
+    }
+  ]
+}

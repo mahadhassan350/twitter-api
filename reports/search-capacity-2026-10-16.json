@@ -1,0 +1,376 @@
+{
+  "date": "2026-10-16",
+  "verification_scope": "Public production origin; RapidAPI marketplace gateway was not tested.",
+  "rate_test": {
+    "generated_at": "2026-10-16T18:16:48.648Z",
+    "scope": "public origin; 30-second sample during existing customer traffic",
+    "scheduled_rps": 1,
+    "requests": 30,
+    "elapsed_ms": 29937,
+    "successes": 30,
+    "statuses": {
+      "200": 30
+    },
+    "latency_ms": {
+      "average": 1364,
+      "p50": 1206,
+      "p95": 2172,
+      "max": 2591
+    },
+    "quotas": {
+      "observed_accounts": 10,
+      "limits": [
+        50
+      ],
+      "observed_windows_seconds": [
+        899,
+        898
+      ],
+      "remaining_snapshot": [
+        46,
+        19,
+        47,
+        6,
+        13,
+        47,
+        15,
+        14,
+        19,
+        18
+      ]
+    },
+    "results": [
+      {
+        "status": 200,
+        "count": 19,
+        "cache": "bypass",
+        "ms": 1963
+      },
+      {
+        "status": 200,
+        "count": 18,
+        "cache": "bypass",
+        "ms": 1431
+      },
+      {
+        "status": 200,
+        "count": 20,
+        "cache": "bypass",
+        "ms": 1285
+      },
+      {
+        "status": 200,
+        "count": 20,
+        "cache": "bypass",
+        "ms": 808
+      },
+      {
+        "status": 200,
+        "count": 18,
+        "cache": "bypass",
+        "ms": 1244
+      },
+      {
+        "status": 200,
+        "count": 20,
+        "cache": "bypass",
+        "ms": 2019
+      },
+      {
+        "status": 200,
+        "count": 18,
+        "cache": "bypass",
+        "ms": 1089
+      },
+      {
+        "status": 200,
+        "count": 20,
+        "cache": "bypass",
+        "ms": 1506
+      },
+      {
+        "status": 200,
+        "count": 20,
+        "cache": "bypass",
+        "ms": 922
+      },
+      {
+        "status": 200,
+        "count": 18,
+        "cache": "bypass",
+        "ms": 2172
+      },
+      {
+        "status": 200,
+        "count": 20,
+        "cache": "bypass",
+        "ms": 1853
+      },
+      {
+        "status": 200,
+        "count": 18,
+        "cache": "bypass",
+        "ms": 1232
+      },
+      {
+        "status": 200,
+        "count": 20,
+        "cache": "bypass",
+        "ms": 1181
+      },
+      {
+        "status": 200,
+        "count": 20,
+        "cache": "bypass",
+        "ms": 907
+      },
+      {
+        "status": 200,
+        "count": 17,
+        "cache": "bypass",
+        "ms": 990
+      },
+      {
+        "status": 200,
+        "count": 20,
+        "cache": "bypass",
+        "ms": 1166
+      },
+      {
+        "status": 200,
+        "count": 18,
+        "cache": "bypass",
+        "ms": 1964
+      },
+      {
+        "status": 200,
+        "count": 20,
+        "cache": "bypass",
+        "ms": 1187
+      },
+      {
+        "status": 200,
+        "count": 20,
+        "cache": "bypass",
+        "ms": 1813
+      },
+      {
+        "status": 200,
+        "count": 18,
+        "cache": "bypass",
+        "ms": 836
+      },
+      {
+        "status": 200,
+        "count": 20,
+        "cache": "bypass",
+        "ms": 1982
+      },
+      {
+        "status": 200,
+        "count": 18,
+        "cache": "bypass",
+        "ms": 1174
+      },
+      {
+        "status": 200,
+        "count": 19,
+        "cache": "bypass",
+        "ms": 1250
+      },
+      {
+        "status": 200,
+        "count": 20,
+        "cache": "bypass",
+        "ms": 938
+      },
+      {
+        "status": 200,
+        "count": 16,
+        "cache": "bypass",
+        "ms": 2591
+      },
+      {
+        "status": 200,
+        "count": 20,
+        "cache": "bypass",
+        "ms": 1206
+      },
+      {
+        "status": 200,
+        "count": 18,
+        "cache": "bypass",
+        "ms": 1123
+      },
+      {
+        "status": 200,
+        "count": 20,
+        "cache": "bypass",
+        "ms": 1402
+      },
+      {
+        "status": 200,
+        "count": 20,
+        "cache": "bypass",
+        "ms": 757
+      },
+      {
+        "status": 200,
+        "count": 17,
+        "cache": "bypass",
+        "ms": 933
+      }
+    ]
+  },
+  "capacity": {
+    "observed_search_limit_per_account": 50,
+    "observed_window_seconds": 900,
+    "desired_customer_searches_per_second": 1,
+    "window_customer_searches": 900,
+    "theoretical_minimum_accounts": 18,
+    "planning_assumptions": {
+      "upstream_attempts_per_customer_search": 1.2,
+      "usable_quota_fraction": 0.8
+    },
+    "calculated_planning_minimum": 27,
+    "rounded_planning_target": 30,
+    "no_match_dominated_target_with_two_attempts_and_20_percent_reserve": 45,
+    "current_accounts": 13,
+    "current_theoretical_maximum_searches_per_second": 0.7222222222222222,
+    "note": "Planning estimates assume quotas remain the same and accounts are active, distinct, and not consuming that quota elsewhere. The 30-second test does not establish continuous 15-minute or daily capacity."
+  },
+  "regression": {
+    "finding": "The preceding shared cooldown was account-wide. A search-limited account could still perform user lookup; confirmed SearchTimeline HTTP 429 and UserByScreenName HTTP 200.",
+    "correction": "Rate-limit cooldowns are now scoped by upstream operation; repeated HTTP 429 does not prune an otherwise valid account.",
+    "raw_probe": {
+      "at": "2026-10-16T18:11:05.635Z",
+      "results": [
+        {
+          "slot": 4,
+          "limited_before_probe": false,
+          "operation": "SearchTimeline",
+          "status": 200,
+          "graphql_errors": 0,
+          "elapsed_ms": 1130,
+          "limit": 50,
+          "remaining": 36,
+          "reset_at_epoch_seconds": 1792175031,
+          "server_date": "Fri, 16 Oct 2026 18:11:03 GMT"
+        },
+        {
+          "slot": 6,
+          "limited_before_probe": false,
+          "operation": "SearchTimeline",
+          "status": 200,
+          "graphql_errors": 0,
+          "elapsed_ms": 1747,
+          "limit": 50,
+          "remaining": 10,
+          "reset_at_epoch_seconds": 1792174781,
+          "server_date": "Fri, 16 Oct 2026 18:11:05 GMT"
+        },
+        {
+          "slot": 0,
+          "limited_before_probe": true,
+          "operation": "SearchTimeline",
+          "status": 429,
+          "graphql_errors": null,
+          "elapsed_ms": 132,
+          "limit": 50,
+          "remaining": 0,
+          "reset_at_epoch_seconds": 1792174657,
+          "server_date": "Fri, 16 Oct 2026 18:11:05 GMT"
+        },
+        {
+          "slot": 0,
+          "limited_before_probe": true,
+          "operation": "UserByScreenName",
+          "status": 200,
+          "graphql_errors": 0,
+          "elapsed_ms": 227,
+          "limit": 150,
+          "remaining": 149,
+          "reset_at_epoch_seconds": 1792175165,
+          "server_date": "Fri, 16 Oct 2026 18:11:05 GMT"
+        }
+      ]
+    },
+    "nonsearch_live_smoke": [
+      {
+        "path": "/user/info",
+        "status": 200,
+        "hasUser": true,
+        "cache": "miss",
+        "ms": 323
+      },
+      {
+        "path": "/user/timeline",
+        "status": 200,
+        "hasUser": false,
+        "count": 41,
+        "cache": "miss",
+        "ms": 820
+      },
+      {
+        "path": "/list/search",
+        "status": 200,
+        "hasUser": false,
+        "count": 32,
+        "cache": "miss",
+        "ms": 801
+      },
+      {
+        "path": "/community/explore",
+        "status": 200,
+        "hasUser": false,
+        "count": 39,
+        "cache": "miss",
+        "ms": 880
+      },
+      {
+        "path": "/jobs/locations",
+        "status": 200,
+        "hasUser": false,
+        "count": 25,
+        "cache": "miss",
+        "ms": 458
+      },
+      {
+        "path": "/trends",
+        "status": 200,
+        "hasUser": false,
+        "count": 9,
+        "cache": "miss",
+        "ms": 677
+      }
+    ],
+    "search_audit": {
+      "total": 14,
+      "passed": 14
+    },
+    "automated_tests": {
+      "passed": 89,
+      "failed": 0
+    },
+    "final_status": {
+      "ready": 200,
+      "accounts": 13,
+      "observedSearchLimits": [
+        50
+      ],
+      "observedWindowSeconds": [
+        899,
+        900,
+        898
+      ],
+      "mainSearchRequests": 37,
+      "nonAuditMainSearchRequests": 1,
+      "globalCooldownAccounts": 0,
+      "searchCooldownAccounts": 0
+    }
+  },
+  "reference": {
+    "url": "https://docs.x.com/x-api/fundamentals/rate-limits",
+    "use": "Explains limit/remaining/reset response headers. Its published X API v2 quota table is not used as the quota for this service's X web GraphQL operations; quota values above came from live response headers."
+  }
+}

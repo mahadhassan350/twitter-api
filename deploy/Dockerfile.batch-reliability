@@ -1,0 +1,6 @@
+ARG BASE_IMAGE
+FROM ${BASE_IMAGE}
+COPY --chown=node:node src/api/routes/batchX.js /app/src/api/routes/batchX.js
+COPY --chown=node:node src/services/batchWebX.js /app/src/services/batchWebX.js
+COPY --chown=node:node src/services/batchThrottle.js /app/src/services/batchThrottle.js
+COPY --chown=node:node src/services/batchStateStore.js /app/src/services/batchStateStore.js

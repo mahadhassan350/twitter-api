@@ -1,0 +1,148 @@
+{
+  "release": "batch-reliability-20261028-151000",
+  "image": "sha256:520cc8185831157b7dc2a35e4bbecea013a389f8adc5ec7f3823f469cb3c0be1",
+  "production_started_at": "2026-10-28T15:09:03.330717879Z",
+  "health": "healthy",
+  "regression_tests_passed": 132,
+  "original_server_and_8_route_modules_unchanged": true,
+  "worker_restarted": false,
+  "staging_full_collections": {
+    "type": "summary",
+    "completed_at": "2026-10-28T15:07:06.621Z",
+    "layer": "deployed_HTTP",
+    "gateway_verified": false,
+    "verified_accounts": [
+      "NASA",
+      "github",
+      "OpenAI"
+    ],
+    "rows": [
+      {
+        "username": "NASA",
+        "user_id": "11348282",
+        "attempt": 1,
+        "resumed": false,
+        "status": 200,
+        "duration_ms": 106482,
+        "count": 5000,
+        "exact_ids_verified": true,
+        "upstream_requests": 107,
+        "billing_units": 107,
+        "billing_header": "107",
+        "cache_control": "no-store, max-age=0",
+        "error_code": null,
+        "progress_saved": false,
+        "collected_count": null,
+        "resume_cursor_present": false,
+        "retry_after_seconds": null
+      },
+      {
+        "username": "github",
+        "user_id": "13334762",
+        "attempt": 1,
+        "resumed": false,
+        "status": 200,
+        "duration_ms": 100998,
+        "count": 5000,
+        "exact_ids_verified": true,
+        "upstream_requests": 101,
+        "billing_units": 101,
+        "billing_header": "101",
+        "cache_control": "no-store, max-age=0",
+        "error_code": null,
+        "progress_saved": false,
+        "collected_count": null,
+        "resume_cursor_present": false,
+        "retry_after_seconds": null
+      },
+      {
+        "username": "OpenAI",
+        "user_id": "4398626122",
+        "attempt": 1,
+        "resumed": false,
+        "status": 200,
+        "duration_ms": 100034,
+        "count": 5000,
+        "exact_ids_verified": true,
+        "upstream_requests": 100,
+        "billing_units": 100,
+        "billing_header": "100",
+        "cache_control": "no-store, max-age=0",
+        "error_code": null,
+        "progress_saved": false,
+        "collected_count": null,
+        "resume_cursor_present": false,
+        "retry_after_seconds": null
+      }
+    ]
+  },
+  "production_https_full_collection": {
+    "type": "summary",
+    "completed_at": "2026-10-28T15:12:16.134Z",
+    "layer": "deployed_origin_HTTPS",
+    "gateway_verified": false,
+    "verified_accounts": [
+      "OpenAI"
+    ],
+    "rows": [
+      {
+        "username": "OpenAI",
+        "user_id": "4398626122",
+        "attempt": 1,
+        "resumed": false,
+        "status": 200,
+        "duration_ms": 99426,
+        "count": 5000,
+        "exact_ids_verified": true,
+        "upstream_requests": 100,
+        "billing_units": 100,
+        "billing_header": "100",
+        "cache_control": "no-store, max-age=0",
+        "error_code": null,
+        "progress_saved": false,
+        "collected_count": null,
+        "resume_cursor_present": false,
+        "retry_after_seconds": null
+      }
+    ]
+  },
+  "production_https_small_collections": [
+    {
+      "username": "NASA",
+      "count": 100,
+      "status": 200,
+      "upstream_requests": 2,
+      "duration_ms": 1429
+    },
+    {
+      "username": "github",
+      "count": 100,
+      "status": 200,
+      "upstream_requests": 2,
+      "duration_ms": 1717
+    },
+    {
+      "username": "OpenAI",
+      "count": 100,
+      "status": 200,
+      "upstream_requests": 2,
+      "duration_ms": 1713
+    }
+  ],
+  "cursor_persistence": {
+    "issued_before_activation": true,
+    "resumed_after_activation": true,
+    "status": 200,
+    "count": 1,
+    "upstream_requests": 0,
+    "billing_units": 1
+  },
+  "andrew_exact_recheck": {
+    "user_id": "987654321",
+    "status": 502,
+    "error_code": "x_collection_unverified",
+    "duration_ms": 395
+  },
+  "gateway_verified": false,
+  "cache_allowance_restored": false
+}

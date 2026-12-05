@@ -1,0 +1,38 @@
+[
+  {
+    "path": "/list/timeline",
+    "method": "GET",
+    "phase": "original_fixture_retest",
+    "http_status": 200,
+    "latency_ms": 2262,
+    "verdict": "verified",
+    "records": 260,
+    "response_cache": "miss",
+    "quota_remaining": "199448"
+  },
+  {
+    "path": "/batch/users-by-ids",
+    "method": "POST",
+    "phase": "cold_profile_lookup",
+    "http_status": 200,
+    "latency_ms": 534,
+    "verdict": "verified",
+    "records": 2,
+    "upstream_requests": 2,
+    "billing_units": 2,
+    "response_cache": "miss",
+    "quota_remaining": "199446"
+  },
+  {
+    "path": "/batch/follow-ids",
+    "method": "POST",
+    "phase": "following_variant",
+    "http_status": 200,
+    "latency_ms": 866,
+    "verdict": "verified",
+    "records": 100,
+    "upstream_requests": 2,
+    "billing_units": 2,
+    "quota_remaining": "199444"
+  }
+]

@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+!.env.production.example
+*.local
+*.local.json
+X_ACCOUNTS.local.json
+sessions/
+production-data/
+captures/
+tmp/
+node_modules/
+.git/
+*.har
+*.sqlite3
+curl*.txt
+npm-debug.log*

@@ -1,0 +1,2 @@
+{"label":"missing_requested_post","path":"/posts/details-by-ids","status":502,"partial_success_rejected":true,"returned_post_count":null}
+{"label":"verified_no_community_match","path":"/community/search","status":404,"error_code":"no_community_search_results","error_message":"X community search completed but returned no matching communities.","partial_success_rejected":true,"returned_post_count":null}

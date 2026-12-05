@@ -1,0 +1,12 @@
+{"phase":"identity_or_relationship_rejected","status":404,"x_error_codes":[34],"duration_ms":167}
+{"phase":"summary","completed_at":"2026-10-28T22:19:43.208Z","upstream_session_round_trip_verified":false,"customer_oauth_endpoint_verified":false,"write_attempted":false,"original_state_restored":null,"failure_status":404,"failure_reason":"X rejected the probe request."}
+{"phase":"identity_or_relationship_rejected","status":404,"x_error_codes":[34],"duration_ms":170}
+{"phase":"identity_or_relationship_rejected","status":404,"x_error_codes":[34],"duration_ms":143}
+{"phase":"summary","completed_at":"2026-10-28T22:20:06.002Z","upstream_session_round_trip_verified":false,"customer_oauth_endpoint_verified":false,"write_attempted":false,"original_state_restored":null,"failure_status":404,"failure_reason":"X rejected the probe request."}
+{"phase":"actor_verified","status":200,"identity_method":"authenticated_home_state","owned_source_verified":true,"owned_public_targets_available":4}
+{"phase":"before","following":false,"owned_target_verified":true}
+{"phase":"follow_request","status":200,"target_identity_verified":true,"duration_ms":204}
+{"phase":"follow_verified","following":true}
+{"phase":"unfollow_request","status":200,"target_identity_verified":true,"duration_ms":173}
+{"phase":"unfollow_verified","following":false,"original_state_restored":true}
+{"phase":"summary","completed_at":"2026-10-28T22:23:43.461Z","upstream_session_round_trip_verified":true,"customer_oauth_endpoint_verified":false,"original_state_restored":true,"account_identities_or_credentials_printed":false}

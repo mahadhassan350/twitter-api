@@ -1,0 +1,12 @@
+{
+  "path": "/account/follow-action",
+  "method": "POST",
+  "phase": "authorization_guard",
+  "http_status": 409,
+  "error_code": "x_account_not_connected",
+  "latency_ms": 546,
+  "verdict": "blocked",
+  "guard_passed": true,
+  "reason": "Production customer-X authorization configuration was independently confirmed absent immediately before this check. No customer-authorized write action tested.",
+  "quota_remaining": "199450"
+}

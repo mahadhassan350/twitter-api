@@ -1,0 +1,22 @@
+{
+  "date": "2026-10-16",
+  "production_provider": "x_graphql",
+  "loaded_accounts": 16,
+  "pool_limit": null,
+  "pool_offset": null,
+  "selection": "shared operation-aware round robin",
+  "search_verification": {
+    "requests": 16,
+    "successful_real_data_responses": 16,
+    "new_accounts_selected": 2,
+    "temporarily_skipped_accounts": 3,
+    "skip_reason": "SearchTimeline-specific cooldown"
+  },
+  "cross_operation_verification": {
+    "operation": "UserByScreenName",
+    "requests": 16,
+    "successful_responses": 16,
+    "all_accounts_selected_exactly_once": true
+  },
+  "conclusion": "All X-backed endpoint families use the same 16-account pool. Per-operation cooldowns temporarily exclude only an account-operation pair."
+}

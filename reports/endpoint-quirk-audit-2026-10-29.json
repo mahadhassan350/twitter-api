@@ -1,0 +1,3309 @@
+{
+  "created_at": "2026-10-29T21:00:37.433Z",
+  "audit_started_on": "2026-10-29",
+  "completed_local_date": "2026-10-30",
+  "timezone": "Europe/Istanbul",
+  "scope": "59 published operations: 58 read operations plus customer-authorized follow action",
+  "production_read_samples_verified": true,
+  "all_endpoints_all_inputs_verified": false,
+  "regression_tests_passed": 176,
+  "runs": {
+    "baseline": {
+      "complete": true,
+      "counts": {
+        "sampled_pass": 56,
+        "mixed_results": 0,
+        "not_verified": 2,
+        "action_unverified": 1
+      },
+      "layer": "production_origin_https",
+      "completed_at": "2026-10-29T20:20:10.809Z",
+      "positive_checks": 58,
+      "cache_states": {
+        "miss": 29,
+        "hit": 16,
+        "bypass": 7
+      },
+      "failures": [
+        {
+          "path": "/list/timeline",
+          "phase": "positive_sample_1",
+          "status": 404,
+          "verdict": "http_failure",
+          "error_code": "bad_request"
+        },
+        {
+          "path": "/jobs/search",
+          "phase": "positive_sample_1",
+          "status": 200,
+          "verdict": "empty_unverified"
+        }
+      ],
+      "endpoints": [
+        {
+          "path": "/user/info",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/user/by-username",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/user/about",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/user/timeline",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 44
+            }
+          ]
+        },
+        {
+          "path": "/user/tweets",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 44
+            }
+          ]
+        },
+        {
+          "path": "/user/followers",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 70
+            }
+          ]
+        },
+        {
+          "path": "/user/verified-followers",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/user/followers-ids",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/user/following",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 70
+            }
+          ]
+        },
+        {
+          "path": "/user/followings",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 70
+            }
+          ]
+        },
+        {
+          "path": "/user/following-ids",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/user/replies",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 45
+            }
+          ]
+        },
+        {
+          "path": "/user/replies-v2",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 45
+            }
+          ]
+        },
+        {
+          "path": "/user/media",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 23
+            }
+          ]
+        },
+        {
+          "path": "/user/highlights",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 25
+            }
+          ]
+        },
+        {
+          "path": "/tweet/info",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/post/details-v2",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/posts/details-by-ids",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 2
+            }
+          ]
+        },
+        {
+          "path": "/posts/details-by-ids-v2",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 2
+            }
+          ]
+        },
+        {
+          "path": "/tweet/thread",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/post/comments",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/post/comments-v2",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/post/quotes",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 27
+            }
+          ]
+        },
+        {
+          "path": "/tweet/retweets",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/post/retweets",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/tweet/media",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/posts/media",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/media/download",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 302,
+              "verdict": "redirect_verified"
+            }
+          ]
+        },
+        {
+          "path": "/search",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/explore/search-twitter",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/explore/search-twitter-v2",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/explore/search-twitter-v3",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/explore/autocomplete",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 9
+            }
+          ]
+        },
+        {
+          "path": "/trends",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 9
+            }
+          ]
+        },
+        {
+          "path": "/trends/by-location",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 9
+            }
+          ]
+        },
+        {
+          "path": "/trends/locations",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 471
+            }
+          ]
+        },
+        {
+          "path": "/community/explore",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 3
+            }
+          ]
+        },
+        {
+          "path": "/community/popular",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 3
+            }
+          ]
+        },
+        {
+          "path": "/community/posts",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 49
+            }
+          ]
+        },
+        {
+          "path": "/community/timeline",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 49
+            }
+          ]
+        },
+        {
+          "path": "/community/tweets",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 49
+            }
+          ]
+        },
+        {
+          "path": "/community/search",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 10
+            }
+          ]
+        },
+        {
+          "path": "/community/about",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/community/details",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/list/search",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 16
+            }
+          ]
+        },
+        {
+          "path": "/list/details",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/list/timeline",
+          "outcome": "not_verified",
+          "samples": [
+            {
+              "status": 404,
+              "verdict": "http_failure"
+            }
+          ]
+        },
+        {
+          "path": "/list/members",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/list/followers",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 19
+            }
+          ]
+        },
+        {
+          "path": "/explore/page",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 12
+            }
+          ]
+        },
+        {
+          "path": "/timeline/home",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 84
+            }
+          ]
+        },
+        {
+          "path": "/jobs/locations",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 25
+            }
+          ]
+        },
+        {
+          "path": "/jobs/search",
+          "outcome": "not_verified",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "empty_unverified",
+              "records": 0
+            }
+          ]
+        },
+        {
+          "path": "/jobs/details",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/live/capabilities",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "verdict": "catalog_verified",
+              "records": 41
+            }
+          ]
+        },
+        {
+          "path": "/batch/follow-ids",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "verdict": "data_verified",
+              "records": 2548
+            }
+          ]
+        },
+        {
+          "path": "/batch/users-by-ids",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "verdict": "data_verified",
+              "records": 100
+            }
+          ]
+        },
+        {
+          "path": "/batch/relationships",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "verdict": "data_verified",
+              "records": 100
+            }
+          ]
+        },
+        {
+          "path": "/account/follow-action",
+          "outcome": "action_unverified",
+          "samples": []
+        }
+      ]
+    },
+    "staging": {
+      "complete": true,
+      "counts": {
+        "sampled_pass": 58,
+        "mixed_results": 0,
+        "not_verified": 0,
+        "action_unverified": 1
+      },
+      "layer": "staging_final_candidate",
+      "completed_at": "2026-10-29T20:35:15.255Z",
+      "positive_checks": 116,
+      "cache_states": {
+        "miss": 56,
+        "hit": 36,
+        "bypass": 14
+      },
+      "failures": [],
+      "endpoints": [
+        {
+          "path": "/user/info",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/user/by-username",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 1
+            },
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/user/about",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 1
+            },
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/user/timeline",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 21
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 17
+            }
+          ]
+        },
+        {
+          "path": "/user/tweets",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 21
+            },
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 17
+            }
+          ]
+        },
+        {
+          "path": "/user/followers",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 70
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 70
+            }
+          ]
+        },
+        {
+          "path": "/user/verified-followers",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/user/followers-ids",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 20
+            },
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/user/following",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 70
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 67
+            }
+          ]
+        },
+        {
+          "path": "/user/followings",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 70
+            },
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 67
+            }
+          ]
+        },
+        {
+          "path": "/user/following-ids",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/user/replies",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 27
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 19
+            }
+          ]
+        },
+        {
+          "path": "/user/replies-v2",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 27
+            },
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 19
+            }
+          ]
+        },
+        {
+          "path": "/user/media",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 16
+            },
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 22
+            }
+          ]
+        },
+        {
+          "path": "/user/highlights",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/tweet/info",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/post/details-v2",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 1
+            },
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/posts/details-by-ids",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 2
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 2
+            }
+          ]
+        },
+        {
+          "path": "/posts/details-by-ids-v2",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 2
+            },
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 2
+            }
+          ]
+        },
+        {
+          "path": "/tweet/thread",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/post/comments",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 1
+            },
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/post/comments-v2",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 1
+            },
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/post/quotes",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 21
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 10
+            }
+          ]
+        },
+        {
+          "path": "/tweet/retweets",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 19
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 19
+            }
+          ]
+        },
+        {
+          "path": "/post/retweets",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 19
+            },
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 19
+            }
+          ]
+        },
+        {
+          "path": "/tweet/media",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            },
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/posts/media",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 1
+            },
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/media/download",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 302,
+              "verdict": "redirect_verified"
+            },
+            {
+              "status": 302,
+              "verdict": "redirect_verified"
+            }
+          ]
+        },
+        {
+          "path": "/search",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 20
+            },
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 19
+            }
+          ]
+        },
+        {
+          "path": "/explore/search-twitter",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 11
+            },
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/explore/search-twitter-v2",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 20
+            },
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/explore/search-twitter-v3",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 20
+            },
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/explore/autocomplete",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 9
+            },
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 10
+            }
+          ]
+        },
+        {
+          "path": "/trends",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 9
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 9
+            }
+          ]
+        },
+        {
+          "path": "/trends/by-location",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 16
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 9
+            }
+          ]
+        },
+        {
+          "path": "/trends/locations",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 471
+            },
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 471
+            }
+          ]
+        },
+        {
+          "path": "/community/explore",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 3
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 3
+            }
+          ]
+        },
+        {
+          "path": "/community/popular",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 3
+            },
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 3
+            }
+          ]
+        },
+        {
+          "path": "/community/posts",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 49
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 41
+            }
+          ]
+        },
+        {
+          "path": "/community/timeline",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 49
+            },
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 41
+            }
+          ]
+        },
+        {
+          "path": "/community/tweets",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 49
+            },
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 41
+            }
+          ]
+        },
+        {
+          "path": "/community/search",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 10
+            },
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 10
+            }
+          ]
+        },
+        {
+          "path": "/community/about",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/community/details",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 1
+            },
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/list/search",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 18
+            },
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 18
+            }
+          ]
+        },
+        {
+          "path": "/list/details",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/list/timeline",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 187
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 263
+            }
+          ]
+        },
+        {
+          "path": "/list/members",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/list/followers",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 19
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/explore/page",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 22
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 22
+            }
+          ]
+        },
+        {
+          "path": "/timeline/home",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 80
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 74
+            }
+          ]
+        },
+        {
+          "path": "/jobs/locations",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 25
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 25
+            }
+          ]
+        },
+        {
+          "path": "/jobs/search",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 21
+            },
+            {
+              "status": 200,
+              "cache": "hit",
+              "verdict": "data_verified",
+              "records": 21
+            }
+          ]
+        },
+        {
+          "path": "/jobs/details",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/live/capabilities",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "verdict": "catalog_verified",
+              "records": 41
+            },
+            {
+              "status": 200,
+              "verdict": "catalog_verified",
+              "records": 41
+            }
+          ]
+        },
+        {
+          "path": "/batch/follow-ids",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "verdict": "data_verified",
+              "records": 2548
+            },
+            {
+              "status": 200,
+              "verdict": "data_verified",
+              "records": 5000
+            }
+          ]
+        },
+        {
+          "path": "/batch/users-by-ids",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "verdict": "data_verified",
+              "records": 100
+            },
+            {
+              "status": 200,
+              "verdict": "data_verified",
+              "records": 100
+            }
+          ]
+        },
+        {
+          "path": "/batch/relationships",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "verdict": "data_verified",
+              "records": 100
+            },
+            {
+              "status": 200,
+              "verdict": "data_verified",
+              "records": 100
+            }
+          ]
+        },
+        {
+          "path": "/account/follow-action",
+          "outcome": "action_unverified",
+          "samples": []
+        }
+      ]
+    },
+    "gatewayFirst": {
+      "complete": true,
+      "counts": {
+        "sampled_pass": 57,
+        "mixed_results": 0,
+        "not_verified": 1,
+        "action_unverified": 1
+      },
+      "layer": "rapidapi_gateway",
+      "completed_at": "2026-10-29T20:47:52.124Z",
+      "positive_checks": 58,
+      "cache_states": {
+        "miss": 45,
+        "bypass": 7
+      },
+      "failures": [
+        {
+          "path": "/user/followers-ids",
+          "phase": "positive_sample_1",
+          "status": 404,
+          "verdict": "http_failure",
+          "error_code": "bad_request"
+        }
+      ],
+      "endpoints": [
+        {
+          "path": "/user/info",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/user/by-username",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/user/about",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/user/timeline",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 21
+            }
+          ]
+        },
+        {
+          "path": "/user/tweets",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 21
+            }
+          ]
+        },
+        {
+          "path": "/user/followers",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 70
+            }
+          ]
+        },
+        {
+          "path": "/user/verified-followers",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/user/followers-ids",
+          "outcome": "not_verified",
+          "samples": [
+            {
+              "status": 404,
+              "verdict": "http_failure"
+            }
+          ]
+        },
+        {
+          "path": "/user/following",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 70
+            }
+          ]
+        },
+        {
+          "path": "/user/followings",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 70
+            }
+          ]
+        },
+        {
+          "path": "/user/following-ids",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/user/replies",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 27
+            }
+          ]
+        },
+        {
+          "path": "/user/replies-v2",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 27
+            }
+          ]
+        },
+        {
+          "path": "/user/media",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 22
+            }
+          ]
+        },
+        {
+          "path": "/user/highlights",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/tweet/info",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/post/details-v2",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/posts/details-by-ids",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 2
+            }
+          ]
+        },
+        {
+          "path": "/posts/details-by-ids-v2",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 2
+            }
+          ]
+        },
+        {
+          "path": "/tweet/thread",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/post/comments",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/post/comments-v2",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/post/quotes",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 23
+            }
+          ]
+        },
+        {
+          "path": "/tweet/retweets",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 19
+            }
+          ]
+        },
+        {
+          "path": "/post/retweets",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 19
+            }
+          ]
+        },
+        {
+          "path": "/tweet/media",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/posts/media",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/media/download",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 302,
+              "verdict": "redirect_verified"
+            }
+          ]
+        },
+        {
+          "path": "/search",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/explore/search-twitter",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 17
+            }
+          ]
+        },
+        {
+          "path": "/explore/search-twitter-v2",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/explore/search-twitter-v3",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/explore/autocomplete",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 9
+            }
+          ]
+        },
+        {
+          "path": "/trends",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 9
+            }
+          ]
+        },
+        {
+          "path": "/trends/by-location",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 9
+            }
+          ]
+        },
+        {
+          "path": "/trends/locations",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 471
+            }
+          ]
+        },
+        {
+          "path": "/community/explore",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 3
+            }
+          ]
+        },
+        {
+          "path": "/community/popular",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 3
+            }
+          ]
+        },
+        {
+          "path": "/community/posts",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 49
+            }
+          ]
+        },
+        {
+          "path": "/community/timeline",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 49
+            }
+          ]
+        },
+        {
+          "path": "/community/tweets",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 49
+            }
+          ]
+        },
+        {
+          "path": "/community/search",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 10
+            }
+          ]
+        },
+        {
+          "path": "/community/about",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/community/details",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/list/search",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 18
+            }
+          ]
+        },
+        {
+          "path": "/list/details",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/list/timeline",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 185
+            }
+          ]
+        },
+        {
+          "path": "/list/members",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/list/followers",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 19
+            }
+          ]
+        },
+        {
+          "path": "/explore/page",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 12
+            }
+          ]
+        },
+        {
+          "path": "/timeline/home",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 80
+            }
+          ]
+        },
+        {
+          "path": "/jobs/locations",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 25
+            }
+          ]
+        },
+        {
+          "path": "/jobs/search",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 22
+            }
+          ]
+        },
+        {
+          "path": "/jobs/details",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/live/capabilities",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "verdict": "catalog_verified",
+              "records": 41
+            }
+          ]
+        },
+        {
+          "path": "/batch/follow-ids",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "verdict": "data_verified",
+              "records": 2548
+            }
+          ]
+        },
+        {
+          "path": "/batch/users-by-ids",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "verdict": "data_verified",
+              "records": 100
+            }
+          ]
+        },
+        {
+          "path": "/batch/relationships",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "verdict": "data_verified",
+              "records": 100
+            }
+          ]
+        },
+        {
+          "path": "/account/follow-action",
+          "outcome": "action_unverified",
+          "samples": []
+        }
+      ]
+    },
+    "followersStaging": {
+      "complete": true,
+      "counts": {
+        "sampled_pass": 3,
+        "mixed_results": 0,
+        "not_verified": 0,
+        "action_unverified": 0
+      },
+      "layer": "staging_fresh_followers",
+      "completed_at": "2026-10-29T20:55:37.560Z",
+      "positive_checks": 6,
+      "cache_states": {
+        "miss": 6
+      },
+      "failures": [],
+      "endpoints": [
+        {
+          "path": "/user/followers",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 70
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 70
+            }
+          ]
+        },
+        {
+          "path": "/user/followers-ids",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/user/following-ids",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            },
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        }
+      ]
+    },
+    "gateway": {
+      "complete": true,
+      "counts": {
+        "sampled_pass": 58,
+        "mixed_results": 0,
+        "not_verified": 0,
+        "action_unverified": 1
+      },
+      "layer": "rapidapi_gateway",
+      "completed_at": "2026-10-29T20:59:24.485Z",
+      "positive_checks": 58,
+      "cache_states": {
+        "miss": 46,
+        "bypass": 7
+      },
+      "failures": [],
+      "endpoints": [
+        {
+          "path": "/user/info",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/user/by-username",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/user/about",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/user/timeline",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 21
+            }
+          ]
+        },
+        {
+          "path": "/user/tweets",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 21
+            }
+          ]
+        },
+        {
+          "path": "/user/followers",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 70
+            }
+          ]
+        },
+        {
+          "path": "/user/verified-followers",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/user/followers-ids",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/user/following",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 70
+            }
+          ]
+        },
+        {
+          "path": "/user/followings",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 70
+            }
+          ]
+        },
+        {
+          "path": "/user/following-ids",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/user/replies",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 27
+            }
+          ]
+        },
+        {
+          "path": "/user/replies-v2",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 27
+            }
+          ]
+        },
+        {
+          "path": "/user/media",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 16
+            }
+          ]
+        },
+        {
+          "path": "/user/highlights",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/tweet/info",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/post/details-v2",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/posts/details-by-ids",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 2
+            }
+          ]
+        },
+        {
+          "path": "/posts/details-by-ids-v2",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 2
+            }
+          ]
+        },
+        {
+          "path": "/tweet/thread",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/post/comments",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/post/comments-v2",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/post/quotes",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 23
+            }
+          ]
+        },
+        {
+          "path": "/tweet/retweets",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 19
+            }
+          ]
+        },
+        {
+          "path": "/post/retweets",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 19
+            }
+          ]
+        },
+        {
+          "path": "/tweet/media",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/posts/media",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/media/download",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 302,
+              "verdict": "redirect_verified"
+            }
+          ]
+        },
+        {
+          "path": "/search",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 19
+            }
+          ]
+        },
+        {
+          "path": "/explore/search-twitter",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 17
+            }
+          ]
+        },
+        {
+          "path": "/explore/search-twitter-v2",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/explore/search-twitter-v3",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/explore/autocomplete",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 9
+            }
+          ]
+        },
+        {
+          "path": "/trends",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 9
+            }
+          ]
+        },
+        {
+          "path": "/trends/by-location",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 9
+            }
+          ]
+        },
+        {
+          "path": "/trends/locations",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 471
+            }
+          ]
+        },
+        {
+          "path": "/community/explore",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 3
+            }
+          ]
+        },
+        {
+          "path": "/community/popular",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 3
+            }
+          ]
+        },
+        {
+          "path": "/community/posts",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 49
+            }
+          ]
+        },
+        {
+          "path": "/community/timeline",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 49
+            }
+          ]
+        },
+        {
+          "path": "/community/tweets",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 49
+            }
+          ]
+        },
+        {
+          "path": "/community/search",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "bypass",
+              "verdict": "data_verified",
+              "records": 10
+            }
+          ]
+        },
+        {
+          "path": "/community/about",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/community/details",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/list/search",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 18
+            }
+          ]
+        },
+        {
+          "path": "/list/details",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/list/timeline",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 184
+            }
+          ]
+        },
+        {
+          "path": "/list/members",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 20
+            }
+          ]
+        },
+        {
+          "path": "/list/followers",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 19
+            }
+          ]
+        },
+        {
+          "path": "/explore/page",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 22
+            }
+          ]
+        },
+        {
+          "path": "/timeline/home",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 86
+            }
+          ]
+        },
+        {
+          "path": "/jobs/locations",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 25
+            }
+          ]
+        },
+        {
+          "path": "/jobs/search",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 22
+            }
+          ]
+        },
+        {
+          "path": "/jobs/details",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "cache": "miss",
+              "verdict": "data_verified",
+              "records": 1
+            }
+          ]
+        },
+        {
+          "path": "/live/capabilities",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "verdict": "catalog_verified",
+              "records": 41
+            }
+          ]
+        },
+        {
+          "path": "/batch/follow-ids",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "verdict": "data_verified",
+              "records": 2548
+            }
+          ]
+        },
+        {
+          "path": "/batch/users-by-ids",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "verdict": "data_verified",
+              "records": 100
+            }
+          ]
+        },
+        {
+          "path": "/batch/relationships",
+          "outcome": "sampled_pass",
+          "samples": [
+            {
+              "status": 200,
+              "verdict": "data_verified",
+              "records": 100
+            }
+          ]
+        },
+        {
+          "path": "/account/follow-action",
+          "outcome": "action_unverified",
+          "samples": []
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Positive fixture coverage does not prove every account, filter, pagination position or future request.",
+    "No new live follow/unfollow action was performed; customer authorization still requires its own integration check.",
+    "No controlled latency comparison or sustained load test was performed in this audit.",
+    "X job search intermittently returned a server Operational/DependencyError. One bounded retry was added; persistent failures return an explicit 503 and remain possible.",
+    "A standalone Redis connection reported its 500000-request allowance exhausted; API readiness and running HTTP requests still worked. Capacity remains unresolved."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "date": "2026-10-24",
+  "enabled_in_production": true,
+  "deployment": "nginx graceful reload; no application restart",
+  "configuration": {
+    "encoding": "gzip",
+    "mime_type": "application/json",
+    "minimum_bytes": 1024,
+    "compression_level": 2,
+    "vary_accept_encoding": true,
+    "proxied_requests_supported": true,
+    "original_config_backed_up": true
+  },
+  "content_preservation": {
+    "baseline_endpoint": "/plans",
+    "original_bytes": 1490,
+    "compressed_bytes": 338,
+    "decoded_bytes": 1490,
+    "before_and_after_sha256": "b9cc9ced8a8b73d98fae61102616f6a0a877b8961831e4121f97c5d2342b189f",
+    "byte_identical": true,
+    "checked_variants": ["identity", "gzip", "gzip with Via header", "gzip;q=0", "br only", "no Accept-Encoding header"],
+    "all_variants_passed": true
+  },
+  "fresh_search": {
+    "status": 200,
+    "encoding": "gzip",
+    "compressed_bytes": 9142,
+    "decoded_bytes": 29671,
+    "transfer_reduction_percent": 69,
+    "items": 20,
+    "cache": "bypass",
+    "cache_control_no_store_preserved": true
+  },
+  "validation_error": {"status": 400, "code": "bad_request", "unchanged": true},
+  "application_response_schema_changed": false,
+  "response_text_truncated": false,
+  "additional_normalization_applied": false,
+  "customers_without_compression_receive_original_json": true,
+  "latency_improvement_not_benchmarked": true
+}

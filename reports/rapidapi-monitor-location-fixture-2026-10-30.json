@@ -1,0 +1,42 @@
+{
+  "test": "Daily production check B (28 endpoints)",
+  "rerun_status": "success",
+  "timezone": "Europe/Istanbul",
+  "live_controls": [
+    {
+      "error_code": "no_job_locations",
+      "status": 404,
+      "label": "original fixture"
+    },
+    {
+      "response_cache": "bypass",
+      "location_records": 25,
+      "status": 200,
+      "label": "London location control"
+    }
+  ],
+  "scope": "RapidAPI Test runner calls the protected origin directly. This group contains 28 cases, not all 59 published operations.",
+  "date": "2026-10-30",
+  "saved_change": {
+    "from": "/jobs/locations?q=software+engineer",
+    "only_this_query_changed": true,
+    "to": "/jobs/locations?q=London",
+    "success_assertions_preserved": true
+  },
+  "expected_negative_check": "/media/download?tweet_id=2045317075783020756&media_index=999",
+  "original_result": {
+    "failed_checks": 1,
+    "passed_checks": 27,
+    "failure_code": "no_job_locations",
+    "failed_path": "/jobs/locations?q=software+engineer"
+  },
+  "original_execution_id": "testexecution_d107840e-f52f-4356-bfc1-a2a67b1a7e67",
+  "rerun_execution_id": "testexecution_a792d9f1-bc1e-457a-a119-d481d8811d12",
+  "rerun_duration_ms": 37545,
+  "rerun_checks_passed": 28,
+  "schedule": "Every 1440 minutes (unchanged)",
+  "screenshot": "reports/rapidapi-monitor-B-success-2026-10-30.png",
+  "rerun_corrected_request_verified": true,
+  "rerun_location_request": "/jobs/locations?q=London",
+  "rerun_location_status": 200
+}

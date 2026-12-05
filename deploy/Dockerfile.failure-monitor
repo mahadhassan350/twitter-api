@@ -1,0 +1,5 @@
+ARG BASE_IMAGE
+FROM ${BASE_IMAGE}
+COPY src/services/failureIncidentMonitor.js /app/src/services/failureIncidentMonitor.js
+COPY src/api/plugins/businessControls.js /app/src/api/plugins/businessControls.js
+COPY scripts/productionFailureIncidentSnapshot.js /app/scripts/productionFailureIncidentSnapshot.js

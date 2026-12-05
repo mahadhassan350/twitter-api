@@ -1,0 +1,27 @@
+.env
+*.local
+*.local.json
+X_ACCOUNTS.local.json
+curl '*'
+curl*.txt
+captures/
+sessions/
+*.har
+*.sqlite3
+node_modules/
+
+# growth agent
+growth-agent/.env
+growth-agent/out/
+growth-agent/HALT
+
+# kept out of the GitHub repo (scratch, logs, cookies, build output, nested repo)
+tmp/
+*.log
+*.tar.gz
+*.sqlite
+*.bak
+.pytest_cache/
+.deploy-artifacts/
+marketing-site/
+.claude/settings.local.json

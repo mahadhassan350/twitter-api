@@ -1,0 +1,3 @@
+{"path":"/user/timeline","layer":"rapidapi_gateway","status":200,"cache":"bypass","no_store":true,"retry_after":null,"verdict":"data_verified","records":3}
+{"path":"/user/info","layer":"rapidapi_gateway","status":200,"cache":"bypass","no_store":true,"retry_after":null,"verdict":"data_verified","records":1}
+{"type":"summary","completed_at":"2026-10-31T16:53:17.564Z","passed":true,"checks":2,"scope":"Two low-volume fresh gateway reads; not a sustained-capacity test."}

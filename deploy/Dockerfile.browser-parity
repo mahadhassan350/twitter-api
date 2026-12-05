@@ -1,0 +1,43 @@
+ARG BASE_IMAGE
+FROM ${BASE_IMAGE}
+USER root
+# impit: Chrome-fingerprinted HTTP client (native, linux-x64-gnu). Installed beside the app and copied in, so the
+# base image's dependency tree is left exactly as it is.
+RUN mkdir /tmp/impit && cd /tmp/impit && npm init -y >/dev/null && npm install --omit=dev --no-audit --no-fund impit@0.14.9 \
+ && cp -r node_modules/impit node_modules/impit-linux-x64-gnu /app/node_modules/ && rm -rf /tmp/impit /root/.npm \
+ && node -e "new (require('/app/node_modules/impit').Impit)({ browser: 'chrome151' })"
+COPY --chown=node:node src/services/xGraphqlProvider.js /app/src/services/xGraphqlProvider.js
+COPY --chown=node:node src/services/xOperationRefresh.js /app/src/services/xOperationRefresh.js
+COPY --chown=node:node src/services/operationStore.js /app/src/services/operationStore.js
+COPY --chown=node:node src/services/accountEgress.js /app/src/services/accountEgress.js
+COPY --chown=node:node src/services/accountPool.js /app/src/services/accountPool.js
+COPY --chown=node:node src/services/readiness.js /app/src/services/readiness.js
+COPY --chown=node:node src/api/plugins/businessControls.js /app/src/api/plugins/businessControls.js
+COPY --chown=node:node scripts/applyVerifiedOperations.js /app/scripts/applyVerifiedOperations.js
+COPY --chown=node:node scripts/mergeStagedUpstreamAccounts.js /app/scripts/mergeStagedUpstreamAccounts.js
+COPY --chown=node:node scripts/auditSessionIsolation.js /app/scripts/auditSessionIsolation.js
+COPY --chown=node:node scripts/backfillAccountProfiles.js /app/scripts/backfillAccountProfiles.js
+COPY --chown=node:node scripts/probeOperationWithTransaction.js /app/scripts/probeOperationWithTransaction.js
+COPY --chown=node:node src/services/xFeatureDefaults.js /app/src/services/xFeatureDefaults.js
+COPY --chown=node:node src/services/xFeatureDefaults.data.js /app/src/services/xFeatureDefaults.data.js
+COPY --chown=node:node scripts/setAccountProtectionTiers.js /app/scripts/setAccountProtectionTiers.js
+COPY --chown=node:node src/services/responseCachePolicy.js /app/src/services/responseCachePolicy.js
+COPY --chown=node:node src/api/readThrough.js /app/src/api/readThrough.js
+COPY --chown=node:node src/workers/fetchWorker.js /app/src/workers/fetchWorker.js
+COPY --chown=node:node src/services/batchWebX.js /app/src/services/batchWebX.js
+COPY --chown=node:node src/services/browserHeaders.js /app/src/services/browserHeaders.js
+COPY --chown=node:node src/services/accountStore.js /app/src/services/accountStore.js
+COPY --chown=node:node src/browser/transactionHeaderPool.js /app/src/browser/transactionHeaderPool.js
+COPY --chown=node:node src/services/accountAdmission.js /app/src/services/accountAdmission.js
+COPY --chown=node:node scripts/auditAccountSuspensions.js /app/scripts/auditAccountSuspensions.js
+COPY --chown=node:node scripts/captureAttachedXSession.js /app/scripts/captureAttachedXSession.js
+COPY --chown=node:node src/services/normalizer.js /app/src/services/normalizer.js
+COPY --chown=node:node src/services/tweetBatchLookup.js /app/src/services/tweetBatchLookup.js
+COPY --chown=node:node src/api/routes/tweet.js /app/src/api/routes/tweet.js
+COPY --chown=node:node src/api/server.js /app/src/api/server.js
+COPY --chown=node:node src/services/searchCircuit.js /app/src/services/searchCircuit.js
+COPY --chown=node:node src/services/browserClient.js /app/src/services/browserClient.js
+COPY --chown=node:node src/services/accountCookies.js /app/src/services/accountCookies.js
+COPY --chown=node:node src/services/accountBrowserSession.js /app/src/services/accountBrowserSession.js
+COPY --chown=node:node src/services/xWebBundle.js /app/src/services/xWebBundle.js
+USER node

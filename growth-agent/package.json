@@ -1,0 +1,22 @@
+{
+  "name": "growth-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Autonomous developer-distribution agent for the Social Data API.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "once": "node src/index.js --once",
+    "start": "node src/index.js",
+    "doctor": "node src/doctor.js",
+    "db:init": "node src/memory/init.js",
+    "sdk:generate": "node src/adapters/sdkgen.js",
+    "auth:telegram": "node src/adapters/telegram.js --auth",
+    "test": "node --test test/guardrails.test.js"
+  },
+  "optionalDependencies": {
+    "pg": "^8.13.0"
+  }
+}

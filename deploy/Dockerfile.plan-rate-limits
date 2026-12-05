@@ -1,0 +1,4 @@
+ARG BASE_IMAGE
+FROM ${BASE_IMAGE}
+COPY --chown=node:node src/services/plans.js /app/src/services/plans.js
+COPY --chown=node:node src/api/plugins/businessControls.js /app/src/api/plugins/businessControls.js

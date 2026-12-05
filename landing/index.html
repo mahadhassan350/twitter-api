@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Pulse API — Twitter / X Data API for Developers</title>
+<meta name="description" content="55 REST endpoints for public Twitter / X data: profiles, posts, search, timelines, followers and media — plus X Jobs, Communities and Trends by location. Normalized JSON, one RapidAPI key.">
+<link rel="canonical" href="https://example.com/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Social Pulse API — Twitter / X Data API for Developers">
+<meta property="og:description" content="55 REST endpoints for public Twitter / X data. Profiles, posts, search, trends, communities and jobs. Normalized JSON, one RapidAPI key.">
+<meta property="og:url" content="https://example.com/">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%234da3ff'/><path d='M26 30h10l14 20 14-20h10L56 56v18h-12V56z' fill='%23041220'/></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+
+<script src="assets/config.js"></script>
+<script src="assets/tag.js"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebAPI",
+  "name": "Social Pulse API",
+  "alternateName": "Twitter / X Data API",
+  "description": "REST API for public Twitter / X data: profiles, posts, search, timelines, followers, media, trends, communities, lists and jobs. Returns normalized JSON.",
+  "documentation": "https://rapidapi.com/mahadxasan0013/api/twitter-x-api8",
+  "provider": { "@type": "Organization", "name": "Social Pulse API" },
+  "offers": [
+    { "@type": "Offer", "name": "Basic", "price": "1.00", "priceCurrency": "USD" },
+    { "@type": "Offer", "name": "Pro",   "price": "19.00", "priceCurrency": "USD" },
+    { "@type": "Offer", "name": "Ultra", "price": "49.00", "priceCurrency": "USD" },
+    { "@type": "Offer", "name": "Mega",  "price": "99.00", "priceCurrency": "USD" }
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="bg-fx" aria-hidden="true">
+  <div class="glow glow-1"></div>
+  <div class="glow glow-2"></div>
+</div>
+
+<!-- ============================= NAV ============================= -->
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" class="brand" aria-label="Social Pulse API home">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M3 5h4l5 7 5-7h4l-7 9.5V21h-4v-6.5z" fill="#041220"/>
+        </svg>
+      </span>
+      Social Pulse API
+    </a>
+
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-links" id="nav-links">
+      <a href="#endpoints">Endpoints</a>
+      <a href="#quickstart">Quickstart</a>
+      <a href="#use-cases">Use cases</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-primary btn-sm nav-cta"
+         href="https://rapidapi.com/mahadxasan0013/api/twitter-x-api8"
+         data-cta="nav">
+        Subscribe on RapidAPI
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============================= HERO ============================= -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="badge-row">
+        <span class="badge"><span class="dot pulse"></span> 99% service level</span>
+        <span class="badge">★ <strong>4.0</strong> from 12 reviews on RapidAPI</span>
+        <span class="badge">9.9 popularity</span>
+      </div>
+
+      <h1>The Twitter&nbsp;/&nbsp;X API built for <span class="gradient-text">developers who ship</span></h1>
+
+      <p class="lede">
+        <strong data-endpoint-count>55</strong> REST endpoints for public X data — profiles, posts,
+        replies, search, timelines, followers and media — plus <strong>X&nbsp;Jobs</strong>,
+        <strong>Communities</strong> and <strong>Trends by location</strong> that most Twitter APIs
+        never expose. Normalized JSON, one key, no scraping stack to maintain.
+      </p>
+
+      <div class="hero-cta">
+        <a class="btn btn-primary btn-lg"
+           href="https://rapidapi.com/mahadxasan0013/api/twitter-x-api8/pricing"
+           data-cta="hero_primary">
+          Subscribe on RapidAPI
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+        <a class="btn btn-ghost btn-lg" href="#endpoints">Browse all endpoints</a>
+      </div>
+
+      <p class="hero-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>
+        <span>Plans from $1/month · Test every endpoint in the RapidAPI playground before you integrate</span>
+      </p>
+    </div>
+
+    <!-- Hero code card -->
+    <div class="code-card" data-codeblock="hero">
+      <div class="code-head">
+        <span class="traffic" aria-hidden="true"><i></i><i></i><i></i></span>
+        <div class="code-tabs" role="tablist" aria-label="Request examples">
+          <button class="code-tab" role="tab" data-lang="curl" aria-selected="true">cURL</button>
+          <button class="code-tab" role="tab" data-lang="node" aria-selected="false">Node.js</button>
+          <button class="code-tab" role="tab" data-lang="python" aria-selected="false">Python</button>
+        </div>
+      </div>
+
+      <div class="code-body">
+        <button class="copy-btn" type="button">Copy</button>
+        <pre><code data-code-out></code></pre>
+      </div>
+
+      <div class="code-foot">
+        <span><b>200 OK</b></span>
+        <span>~1.1 s avg latency</span>
+        <span>application/json</span>
+      </div>
+
+      <script type="text/plain" data-lang="curl" data-hl="bash">
+curl --get 'https://twitter-x-api8.p.rapidapi.com/user/by-username' \
+  --data-urlencode 'username=elonmusk' \
+  --header 'x-rapidapi-host: twitter-x-api8.p.rapidapi.com' \
+  --header "x-rapidapi-key: $RAPIDAPI_KEY"
+      </script>
+
+      <script type="text/plain" data-lang="node" data-hl="js">
+const host = "twitter-x-api8.p.rapidapi.com";
+
+const res = await fetch(
+  `https://${host}/user/by-username?username=elonmusk`,
+  { headers: {
+      "x-rapidapi-host": host,
+      "x-rapidapi-key": process.env.RAPIDAPI_KEY
+  }}
+);
+
+const { user } = await res.json();
+console.log(user.metrics.followers);
+      </script>
+
+      <script type="text/plain" data-lang="python" data-hl="py">
+import os, requests
+
+HOST = "twitter-x-api8.p.rapidapi.com"
+
+res = requests.get(
+    f"https://{HOST}/user/by-username",
+    params={"username": "elonmusk"},
+    headers={
+        "x-rapidapi-host": HOST,
+        "x-rapidapi-key": os.environ["RAPIDAPI_KEY"],
+    },
+    timeout=30,
+)
+
+print(res.json()["user"]["metrics"]["followers"])
+      </script>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= STATS ============================= -->
+<section class="stats">
+  <div class="wrap">
+    <div class="stats-grid">
+      <div class="stat"><div class="stat-v" data-endpoint-count>55</div><div class="stat-l">REST endpoints</div></div>
+      <div class="stat"><div class="stat-v">10</div><div class="stat-l">Endpoint groups</div></div>
+      <div class="stat"><div class="stat-v">99%</div><div class="stat-l">Service level</div></div>
+      <div class="stat"><div class="stat-v">~1.1s</div><div class="stat-l">Average latency</div></div>
+      <div class="stat"><div class="stat-v">3M</div><div class="stat-l">Requests / mo max</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= DIFFERENTIATORS ============================= -->
+<section class="section-pad">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Beyond the basics</p>
+      <h2 class="h2">Data the other Twitter APIs<br>simply don't return</h2>
+      <p class="lede">
+        Every provider sells you tweets and profiles. These four groups are where integrations
+        stop being interchangeable — and they're included on every plan.
+      </p>
+    </div>
+
+    <div class="card-grid">
+      <article class="card reveal">
+        <span class="card-tag">Rare</span>
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+        </div>
+        <h3>X Jobs</h3>
+        <p>
+          Search job listings posted on X, resolve locations, and pull full job details.
+          Powers recruiting tools, job aggregators and hiring-market research that no other
+          Twitter API can feed.
+        </p>
+      </article>
+
+      <article class="card reveal">
+        <span class="card-tag">Rare</span>
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h3>X Communities</h3>
+        <p>
+          Search communities, read their timelines and posts, and pull community metadata.
+          The fastest way to find where a niche audience actually talks instead of guessing
+          from hashtags.
+        </p>
+      </article>
+
+      <article class="card reveal">
+        <span class="card-tag">Rare</span>
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <h3>Trends by location</h3>
+        <p>
+          Retrieve trending topics scoped to a WOEID, plus the full list of available trend
+          locations. Built for regional news monitoring and market-by-market content planning.
+        </p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5M12 15V3"/></svg>
+        </div>
+        <h3>Redirect-based media</h3>
+        <p>
+          Media endpoints resolve image and video variants, and the download route answers with
+          an HTTP redirect — so large files never pass through the API and never eat your
+          bandwidth allowance.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= ENDPOINTS ============================= -->
+<section class="section-pad" id="endpoints" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Endpoint reference</p>
+      <h2 class="h2"><span data-endpoint-count>55</span> endpoints, 10 groups,<br>one consistent shape</h2>
+      <p class="lede">
+        Every route is a <code style="font-family:var(--mono);font-size:.9em;color:var(--accent-2)">GET</code>
+        with query parameters and a normalized JSON body. Required parameters are highlighted;
+        the rest are optional.
+      </p>
+    </div>
+
+    <div class="explorer reveal">
+      <div class="ex-side" id="ex-side" role="tablist" aria-label="Endpoint groups"></div>
+      <div class="ex-main" id="ex-main"></div>
+    </div>
+
+    <p class="price-note">
+      Every endpoint ships with a working example value, so you can hit
+      <strong>Test Endpoint</strong> in the playground before writing a line of code.
+    </p>
+  </div>
+</section>
+
+<!-- ============================= QUICKSTART ============================= -->
+<section class="section-pad" id="quickstart" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Quickstart</p>
+      <h2 class="h2">Four steps to your first response</h2>
+      <p class="lede">
+        RapidAPI handles the key, the billing and the rate limits. There is no second account
+        to create and no provider API key to manage.
+      </p>
+    </div>
+
+    <div class="hero-grid">
+      <div class="reveal">
+        <div class="rel-grid" style="grid-template-columns:1fr">
+          <div class="rel">
+            <div class="rel-ic"><strong style="font-family:var(--mono);font-size:13px">1</strong></div>
+            <div><h4>Subscribe to a plan</h4><p>Pick a tier on RapidAPI. Your key is issued instantly.</p></div>
+          </div>
+          <div class="rel">
+            <div class="rel-ic"><strong style="font-family:var(--mono);font-size:13px">2</strong></div>
+            <div><h4>Open any endpoint in the playground</h4><p>Required parameters are pre-filled with values that work.</p></div>
+          </div>
+          <div class="rel">
+            <div class="rel-ic"><strong style="font-family:var(--mono);font-size:13px">3</strong></div>
+            <div><h4>Send the two headers</h4><p><code style="font-family:var(--mono);font-size:12.5px">x-rapidapi-key</code> and <code style="font-family:var(--mono);font-size:12.5px">x-rapidapi-host</code>. That's the whole auth story.</p></div>
+          </div>
+          <div class="rel">
+            <div class="rel-ic"><strong style="font-family:var(--mono);font-size:13px">4</strong></div>
+            <div><h4>Copy the generated snippet</h4><p>RapidAPI emits ready-to-paste code for your language of choice.</p></div>
+          </div>
+        </div>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary"
+             href="https://rapidapi.com/mahadxasan0013/api/twitter-x-api8"
+             data-cta="quickstart">
+            Open the playground
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="code-card reveal" data-codeblock="response">
+        <div class="code-head">
+          <span class="traffic" aria-hidden="true"><i></i><i></i><i></i></span>
+          <div class="code-tabs" role="tablist" aria-label="Response examples">
+            <button class="code-tab" role="tab" data-lang="profile" aria-selected="true">Profile</button>
+            <button class="code-tab" role="tab" data-lang="search" aria-selected="false">Search</button>
+            <button class="code-tab" role="tab" data-lang="trends" aria-selected="false">Trends</button>
+          </div>
+        </div>
+
+        <div class="code-body">
+          <button class="copy-btn" type="button">Copy</button>
+          <pre><code data-code-out></code></pre>
+        </div>
+
+        <div class="code-foot">
+          <span><b>200 OK</b></span>
+          <span>x-ratelimit-remaining</span>
+          <span>x-ratelimit-reset</span>
+        </div>
+
+        <script type="text/plain" data-lang="profile" data-hl="json">
+GET /user/by-username?username=elonmusk
+
+{
+  "user": {
+    "id": "44196397",
+    "username": "elonmusk",
+    "name": "Elon Musk",
+    "description": "Public profile description",
+    "verified": true,
+    "metrics": {
+      "followers": 180000000,
+      "following": 500
+    }
+  }
+}
+        </script>
+
+        <script type="text/plain" data-lang="search" data-hl="json">
+GET /explore/search-twitter-v2?q=from:elonmusk
+
+{
+  "results": [
+    {
+      "tweet_id": "1864821259746091371",
+      "text": "Normalized post text",
+      "created_at": "2025-09-14T11:02:44Z",
+      "metrics": {
+        "likes": 128400,
+        "retweets": 14920,
+        "replies": 9310
+      }
+    }
+  ],
+  "next_cursor": "DAABCgABGf..."
+}
+        </script>
+
+        <script type="text/plain" data-lang="trends" data-hl="json">
+GET /trends/by-location?woeid=1
+
+{
+  "location": { "woeid": 1, "name": "Worldwide" },
+  "trends": [
+    { "name": "#OpenAI", "rank": 1, "tweet_volume": 412000 },
+    { "name": "Premier League", "rank": 2, "tweet_volume": 288500 }
+  ]
+}
+        </script>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= USE CASES ============================= -->
+<section class="section-pad" id="use-cases" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <p class="eyebrow">In production</p>
+      <h2 class="h2">What people build with it</h2>
+    </div>
+
+    <div class="uses">
+      <div class="use reveal"><h4>Social listening dashboards</h4><p>Track brand mentions, sentiment and share of voice across public conversation.</p></div>
+      <div class="use reveal"><h4>Crypto &amp; equities signals</h4><p>Turn search volume, replies and trend movement into tradeable sentiment features.</p></div>
+      <div class="use reveal"><h4>Creator &amp; competitor analytics</h4><p>Benchmark follower growth, posting cadence and engagement against any public account.</p></div>
+      <div class="use reveal"><h4>Recruiting &amp; lead generation</h4><p>Mine X Jobs and community membership for candidates and buyers already in-market.</p></div>
+      <div class="use reveal"><h4>Academic research datasets</h4><p>Collect reproducible, normalized samples of public posts, replies and timelines.</p></div>
+      <div class="use reveal"><h4>Real-time context for AI &amp; RAG</h4><p>Ground LLM answers in what was actually posted in the last hour, not last year.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= RELIABILITY ============================= -->
+<section class="section-pad" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Under the hood</p>
+      <h2 class="h2">The plumbing you'd otherwise<br>have to build yourself</h2>
+      <p class="lede">
+        The hard part of X data isn't the first request — it's staying up when the platform
+        changes underneath you. That work is already done.
+      </p>
+    </div>
+
+    <div class="rel-grid">
+      <div class="rel reveal">
+        <div class="rel-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5M3 12c0 1.7 4 3 9 3s9-1.3 9-3"/></svg></div>
+        <div><h4>Shared caching</h4><p>Redis-backed responses cut repeat latency and smooth out upstream spikes.</p></div>
+      </div>
+      <div class="rel reveal">
+        <div class="rel-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3m0 8v3a2 2 0 0 0 2 2h3m8-18h3a2 2 0 0 1 2 2v3m0 8v3a2 2 0 0 1-2 2h-3"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <div><h4>Request coalescing</h4><p>Identical concurrent calls collapse into one upstream fetch instead of a stampede.</p></div>
+      </div>
+      <div class="rel reveal">
+        <div class="rel-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.6-6.4M21 3v6h-6"/></svg></div>
+        <div><h4>Retries &amp; stale-if-error</h4><p>Transient upstream failures are retried, and a recent cached body is served rather than an error.</p></div>
+      </div>
+      <div class="rel reveal">
+        <div class="rel-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.4 9.4 8 10 4.6-.6 8-5 8-10V6Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <div><h4>Rotating access pool</h4><p>Upstream sessions rotate automatically, so a single blocked session doesn't take you down.</p></div>
+      </div>
+      <div class="rel reveal">
+        <div class="rel-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></div>
+        <div><h4>Rate-limit headers</h4><p><code style="font-family:var(--mono);font-size:12.5px">x-ratelimit-remaining</code> and <code style="font-family:var(--mono);font-size:12.5px">-reset</code> come back on every call, so you can back off precisely.</p></div>
+      </div>
+      <div class="rel reveal">
+        <div class="rel-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></div>
+        <div><h4>Normalized JSON</h4><p>One response shape across every group — no per-endpoint parsing branches in your client.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= PRICING ============================= -->
+<section class="section-pad" id="pricing" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <p class="eyebrow">Pricing</p>
+      <h2 class="h2">Billed by RapidAPI. Cancel anytime.</h2>
+      <p class="lede">
+        Every plan includes all <span data-endpoint-count>55</span> endpoints — tiers differ only
+        by monthly request volume. Hard limits, so you can never be surprised by an overage bill.
+      </p>
+    </div>
+
+    <div class="price-grid">
+      <!-- BASIC -->
+      <div class="plan reveal">
+        <div class="plan-name">Basic</div>
+        <div class="plan-price"><b>$1</b><span>/mo</span></div>
+        <div class="plan-sub">Evaluate and prototype</div>
+        <div class="plan-quota">
+          <b>5,000</b>
+          <span>requests / month</span>
+        </div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg> All <span data-endpoint-count>55</span> endpoints</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg> Hard limit — no overage</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg> 10 GB bandwidth</li>
+        </ul>
+        <a class="btn btn-ghost btn-block"
+           href="https://rapidapi.com/mahadxasan0013/api/twitter-x-api8/pricing"
+           data-cta="pricing" data-plan="basic">Get started</a>
+      </div>
+
+      <!-- PRO -->
+      <div class="plan featured reveal">
+        <span class="plan-flag">Most popular</span>
+        <div class="plan-name">Pro</div>
+        <div class="plan-price"><b>$19</b><span>/mo</span></div>
+        <div class="plan-sub">Ship a real product</div>
+        <div class="plan-quota">
+          <b>500,000</b>
+          <span>requests / month</span>
+        </div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg> 100× the Basic volume</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg> All <span data-endpoint-count>55</span> endpoints</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg> Hard limit — no overage</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg> 10 GB bandwidth</li>
+        </ul>
+        <a class="btn btn-primary btn-block"
+           href="https://rapidapi.com/mahadxasan0013/api/twitter-x-api8/pricing"
+           data-cta="pricing" data-plan="pro">Subscribe to Pro</a>
+      </div>
+
+      <!-- ULTRA -->
+      <div class="plan reveal">
+        <div class="plan-name">Ultra</div>
+        <div class="plan-price"><b>$49</b><span>/mo</span></div>
+        <div class="plan-sub">Scale a data pipeline</div>
+        <div class="plan-quota">
+          <b>2,000,000</b>
+          <span>requests / month</span>
+        </div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg> 4× the Pro volume</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg> All <span data-endpoint-count>55</span> endpoints</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg> Hard limit — no overage</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg> 10 GB bandwidth</li>
+        </ul>
+        <a class="btn btn-ghost btn-block"
+           href="https://rapidapi.com/mahadxasan0013/api/twitter-x-api8/pricing"
+           data-cta="pricing" data-plan="ultra">Choose Ultra</a>
+      </div>
+
+      <!-- MEGA -->
+      <div class="plan reveal">
+        <div class="plan-name">Mega</div>
+        <div class="plan-price"><b>$99</b><span>/mo</span></div>
+        <div class="plan-sub">High-volume ingestion</div>
+        <div class="plan-quota">
+          <b>3,000,000</b>
+          <span>requests / month</span>
+        </div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg> Highest published tier</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg> All <span data-endpoint-count>55</span> endpoints</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg> Hard limit — no overage</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg> 10 GB bandwidth</li>
+        </ul>
+        <a class="btn btn-ghost btn-block"
+           href="https://rapidapi.com/mahadxasan0013/api/twitter-x-api8/pricing"
+           data-cta="pricing" data-plan="mega">Choose Mega</a>
+      </div>
+    </div>
+
+    <p class="price-note">
+      All tiers include 10,240 MB of monthly bandwidth; RapidAPI charges $0.001 per additional MB.
+      Subscriptions, invoices and cancellation are handled entirely by RapidAPI.
+    </p>
+  </div>
+</section>
+
+<!-- ============================= FAQ ============================= -->
+<section class="section-pad" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <p class="eyebrow">FAQ</p>
+      <h2 class="h2">Questions developers actually ask</h2>
+    </div>
+
+    <div class="faq reveal">
+      <details>
+        <summary>Do I need my own X / Twitter developer account?</summary>
+        <div class="faq-a">
+          <p>No. Subscribe on RapidAPI and send the <code>x-rapidapi-key</code> and
+          <code>x-rapidapi-host</code> headers that RapidAPI generates for you. There is no
+          separate provider key, no OAuth dance, and no X developer application to get approved.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Can this API post tweets, follow accounts or send DMs?</summary>
+        <div class="faq-a">
+          <p>No. Every endpoint is read-only. The reply and comment endpoints
+          (<code>/post/comments</code>, <code>/tweet/thread</code>) <em>read</em> a conversation —
+          they never publish. If you need write access, you need X's official API.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>How fresh is the data?</summary>
+        <div class="faq-a">
+          <p>Most requests hit live upstream data. Responses may be served from a shared cache to
+          keep latency down, and under upstream pressure a recent cached body can be returned
+          instead of an error. Freshness and completeness ultimately depend on the upstream
+          platform and the specific resource you request.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>What happens if I hit my monthly limit?</summary>
+        <div class="faq-a">
+          <p>Every plan uses a hard limit, so requests are rejected rather than billed as overage.
+          You can upgrade at any time from the RapidAPI dashboard and the new quota applies
+          immediately. Watch <code>x-ratelimit-remaining</code> to back off before you get there.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>How should I handle errors?</summary>
+        <div class="faq-a">
+          <p>Treat non-2xx responses as expected and retry with exponential backoff rather than
+          immediately. Individual upstream operations can hit temporary limits, and a route can
+          return a retryable error while an upstream operation is being re-discovered. Media
+          download routes answer with an HTTP redirect rather than JSON, so make sure your client
+          follows redirects.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Is pagination supported?</summary>
+        <div class="faq-a">
+          <p>Yes. List-style endpoints accept a <code>count</code> parameter and return a cursor in
+          the response body for fetching the next page. Cursor values are opaque — pass them back
+          unmodified.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Is this an official X product?</summary>
+        <div class="faq-a">
+          <p>No. Social Pulse API is an independent, unofficial service and is not affiliated with,
+          endorsed by, or sponsored by X Corp. It returns publicly available data. You are
+          responsible for using it in line with applicable terms, privacy law and the rules that
+          apply in your jurisdiction.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Can I cancel?</summary>
+        <div class="faq-a">
+          <p>Yes — billing and cancellation are managed by RapidAPI, from the same dashboard where
+          you subscribed. Cancelling stops the next renewal.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= FINAL CTA ============================= -->
+<section class="section-pad" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <h2 class="h2">Start pulling X data in the next five minutes</h2>
+      <p class="lede">
+        Subscribe on RapidAPI, open any of the <span data-endpoint-count>55</span> endpoints in the
+        playground, and copy the generated snippet into your project.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary btn-lg"
+           href="https://rapidapi.com/mahadxasan0013/api/twitter-x-api8/pricing"
+           data-cta="cta_band">
+          Subscribe on RapidAPI
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+        <a class="btn btn-ghost btn-lg"
+           href="https://rapidapi.com/mahadxasan0013/api/twitter-x-api8"
+           data-cta="cta_band_docs">Read the docs</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================= FOOTER ============================= -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-about">
+        <a href="#top" class="brand">
+          <span class="brand-mark">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 5h4l5 7 5-7h4l-7 9.5V21h-4v-6.5z" fill="#041220"/></svg>
+          </span>
+          Social Pulse API
+        </a>
+        <p>
+          A normalized REST API for public X&nbsp;/&nbsp;Twitter data — profiles, posts, search,
+          timelines, media, trends, communities, lists and jobs. Distributed and billed through
+          RapidAPI.
+        </p>
+      </div>
+
+      <div class="foot-col">
+        <h5>Product</h5>
+        <ul>
+          <li><a href="#endpoints">Endpoints</a></li>
+          <li><a href="#quickstart">Quickstart</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h5>Developers</h5>
+        <ul>
+          <li><a href="https://rapidapi.com/mahadxasan0013/api/twitter-x-api8" data-cta="footer_docs">API documentation</a></li>
+          <li><a href="https://rapidapi.com/mahadxasan0013/api/twitter-x-api8" data-cta="footer_playground">Playground</a></li>
+          <li><a href="https://rapidapi.com/mahadxasan0013/api/twitter-x-api8/pricing" data-cta="footer_pricing">Plans &amp; quotas</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h5>Legal</h5>
+        <ul>
+          <li><a href="privacy.html">Privacy policy</a></li>
+          <li><a href="terms.html">Terms of use</a></li>
+          <li><a href="https://rapidapi.com/mahadxasan0013/api/twitter-x-api8/discussions" data-cta="footer_support">Support</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>&copy; <span data-year>2026</span> Social Pulse API. All rights reserved.</span>
+      <span>Built for developers. Billed by RapidAPI.</span>
+    </div>
+
+    <p class="disclaimer">
+      Social Pulse API is an independent, unofficial service. It is not affiliated with, endorsed
+      by, or sponsored by X Corp. “X” and “Twitter” are trademarks of their respective owners and
+      are used here only to describe the data the service returns. Data availability, completeness
+      and freshness depend on the upstream platform.
+    </p>
+  </div>
+</footer>
+
+<script src="assets/endpoints.js"></script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

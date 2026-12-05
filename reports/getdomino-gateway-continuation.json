@@ -1,0 +1,40 @@
+{
+  "checked_at": "2026-11-10T23:54:36.368Z",
+  "results": [
+    {
+      "route": "/post/details-v2",
+      "status": 200,
+      "latency_ms": 2179,
+      "matching_texts": 1,
+      "full_text_verified": true
+    },
+    {
+      "route": "/posts/details-by-ids-v2",
+      "status": 200,
+      "latency_ms": 496,
+      "matching_texts": 1,
+      "full_text_verified": true
+    },
+    {
+      "route": "/tweet/thread",
+      "status": 200,
+      "latency_ms": 1640,
+      "matching_texts": 2,
+      "full_text_verified": true
+    },
+    {
+      "route": "/search",
+      "check": "continuation",
+      "status": 200,
+      "first_count": 20,
+      "second_count": 20,
+      "new_items": 20
+    },
+    {
+      "route": "/community/member",
+      "check": "known_creator",
+      "status": 200,
+      "member": true
+    }
+  ]
+}

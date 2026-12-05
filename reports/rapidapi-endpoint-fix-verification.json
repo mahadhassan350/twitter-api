@@ -1,0 +1,116 @@
+{
+  "generated_at": "2026-07-28T21:22:59.865Z",
+  "host": "twitter-x-api8.p.rapidapi.com",
+  "mode": "single_pass",
+  "configured_requests_per_second": null,
+  "configured_request_budget": 100,
+  "requests_sent": 2,
+  "quota_exhausted": false,
+  "endpoints_total": 2,
+  "endpoints_with_meaningful_response": 2,
+  "latency_ms": {
+    "count": 2,
+    "min": 264,
+    "p50": 264,
+    "p95": 1554,
+    "p99": 1554,
+    "max": 1554
+  },
+  "endpoint_summary": [
+    {
+      "path": "/user/followers-ids",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 1554,
+      "p95_latency_ms": 1554
+    },
+    {
+      "path": "/jobs/locations",
+      "requests": 1,
+      "meaningful": 1,
+      "errors": 0,
+      "p50_latency_ms": 264,
+      "p95_latency_ms": 264
+    }
+  ],
+  "counts": {
+    "meaningful": 2
+  },
+  "first_pass": [
+    {
+      "request_number": 1,
+      "method": "GET",
+      "path": "/user/followers-ids",
+      "summary": "Get follower IDs",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1554,
+      "evidence": "178 substantive value(s); shape object(ids,users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99822",
+        "reset": "2677361"
+      },
+      "payload_shape": "object(ids,users,source)",
+      "payload_bytes": 14251
+    },
+    {
+      "request_number": 2,
+      "method": "GET",
+      "path": "/jobs/locations",
+      "summary": "Search job locations",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 264,
+      "evidence": "111 substantive value(s); shape object(locations,jobs,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99821",
+        "reset": "2677360"
+      },
+      "payload_shape": "object(locations,jobs,source)",
+      "payload_bytes": 14999
+    }
+  ],
+  "requests": [
+    {
+      "request_number": 1,
+      "method": "GET",
+      "path": "/user/followers-ids",
+      "summary": "Get follower IDs",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 1554,
+      "evidence": "178 substantive value(s); shape object(ids,users,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99822",
+        "reset": "2677361"
+      },
+      "payload_shape": "object(ids,users,source)",
+      "payload_bytes": 14251
+    },
+    {
+      "request_number": 2,
+      "method": "GET",
+      "path": "/jobs/locations",
+      "summary": "Search job locations",
+      "pass": 1,
+      "verdict": "meaningful",
+      "http_status": 200,
+      "latency_ms": 264,
+      "evidence": "111 substantive value(s); shape object(locations,jobs,source).",
+      "quota": {
+        "limit": "100000",
+        "remaining": "99821",
+        "reset": "2677360"
+      },
+      "payload_shape": "object(locations,jobs,source)",
+      "payload_bytes": 14999
+    }
+  ]
+}

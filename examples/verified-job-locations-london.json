@@ -1,0 +1,139 @@
+{
+  "data": {
+    "locations": [
+      {
+        "id": "1720482289317011716",
+        "name": "London, GB",
+        "remote": false
+      },
+      {
+        "id": "1725382823522021562",
+        "name": "London, CA",
+        "remote": false
+      },
+      {
+        "id": "1721731560406413458",
+        "name": "Londonderry, NH",
+        "remote": false
+      },
+      {
+        "id": "1721727434868092989",
+        "name": "New London, CT",
+        "remote": false
+      },
+      {
+        "id": "1723252265975161070",
+        "name": "London, KY",
+        "remote": false
+      },
+      {
+        "id": "1721834467285979358",
+        "name": "London, OH",
+        "remote": false
+      },
+      {
+        "id": "1723288016997732451",
+        "name": "New London, MO",
+        "remote": false
+      },
+      {
+        "id": "1721839807276679499",
+        "name": "New London, NH",
+        "remote": false
+      },
+      {
+        "id": "1721800710269047020",
+        "name": "New London, NC",
+        "remote": false
+      },
+      {
+        "id": "1750663259664081227",
+        "name": "East London, ZA",
+        "remote": false
+      },
+      {
+        "id": "1721721345757851798",
+        "name": "New London, WI",
+        "remote": false
+      },
+      {
+        "id": "1721830690600394764",
+        "name": "New London, OH",
+        "remote": false
+      },
+      {
+        "id": "1725363837455454473",
+        "name": "South Londonderry, VT",
+        "remote": false
+      },
+      {
+        "id": "1723661340512763976",
+        "name": "London, AR",
+        "remote": false
+      },
+      {
+        "id": "1738431899180433888",
+        "name": "New London, MN",
+        "remote": false
+      },
+      {
+        "id": "1767439119976915261",
+        "name": "London Mills, IL",
+        "remote": false
+      },
+      {
+        "id": "1732230675548516674",
+        "name": "Londonderry, OH",
+        "remote": false
+      },
+      {
+        "id": "1726662749273612636",
+        "name": "New London, TX",
+        "remote": false
+      },
+      {
+        "id": "1722465337122103670",
+        "name": "New London, PA",
+        "remote": false
+      },
+      {
+        "id": "1732221656565993485",
+        "name": "New London, IA",
+        "remote": false
+      },
+      {
+        "id": "1735020305641525653",
+        "name": "Londonderry, VT",
+        "remote": false
+      },
+      {
+        "id": "1736235030756966767",
+        "name": "London, TX",
+        "remote": false
+      },
+      {
+        "id": "1755028004554801620",
+        "name": "East London, GB",
+        "remote": false
+      },
+      {
+        "id": "1755322090998370351",
+        "name": "London Colney, GB",
+        "remote": false
+      },
+      {
+        "id": "1723131075466039305",
+        "name": "London, PA",
+        "remote": false
+      }
+    ],
+    "source": "x_graphql"
+  },
+  "meta": {
+    "cache": "hit",
+    "domain": "jobs",
+    "endpoint": "locations",
+    "result_count": 25,
+    "empty": false
+  }
+}

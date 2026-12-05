@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-10-25T23:31:24.976Z",
+  "host": "twitter-x-api8.p.rapidapi.com",
+  "scope": "Live RapidAPI gateway proportional quota proof; no returned IDs or credentials saved.",
+  "baseline": {
+    "path": "/live/capabilities",
+    "status": 200,
+    "quota_remaining": 199442,
+    "latency_ms": 475
+  },
+  "follow_ids": {
+    "path": "/batch/follow-ids",
+    "status": 200,
+    "requested": 10,
+    "returned": 10,
+    "upstream_requests": 1,
+    "billing_units_body": 1,
+    "billing_units_header": 1,
+    "quota_before": 199442,
+    "quota_after": 199441,
+    "quota_deducted": 1,
+    "latency_ms": 934
+  },
+  "relationships": {
+    "path": "/batch/relationships",
+    "status": 200,
+    "requested": 10,
+    "returned": 10,
+    "explicit_boolean_results": true,
+    "upstream_requests": 10,
+    "billing_units_body": 10,
+    "billing_units_header": 10,
+    "quota_before": 199441,
+    "quota_after": 199431,
+    "quota_deducted": 10,
+    "latency_ms": 747
+  },
+  "production_changes": false,
+  "proportional_billing_verified": true
+}

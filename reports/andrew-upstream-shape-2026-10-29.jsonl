@@ -1,0 +1,12 @@
+{"label":"reported","operation":"Followers","root_keys":["data"],"data_keys":["user"],"user_null":false,"user_missing":false,"user_keys":[],"result_keys":[],"errors":[]}
+{"label":"control","operation":"Followers","root_keys":["data"],"data_keys":["user"],"user_null":false,"user_missing":false,"user_keys":["result"],"result_type":"User","result_keys":["__typename","timeline"],"errors":[]}
+{"label":"reported","operation":"FriendshipsLookup","array":true,"records":0,"requested_id_present":false,"errors":[]}
+{"label":"reported","op":"UserByRestId","error_code":"x_operation_rejected","status":503,"upstream_status":403}
+{"label":"control","op":"UserByRestId","error_code":"x_operation_rejected","status":503,"upstream_status":403}
+{"label":"reported","op":"UsersByRestIds","error_code":"x_operation_rejected","status":503,"upstream_status":403}
+{"label":"control","op":"UsersByRestIds","error_code":"x_operation_rejected","status":503,"upstream_status":403}
+{"host":"web","label":"reported","status":403,"requested_identity_verified":false,"error_codes":[],"error_texts":[]}
+{"host":"web","label":"control","status":403,"requested_identity_verified":false,"error_codes":[],"error_texts":[]}
+{"host":"api","label":"reported","status":403,"requested_identity_verified":false,"error_codes":[],"error_texts":[]}
+{"host":"api","label":"control","status":403,"requested_identity_verified":false,"error_codes":[],"error_texts":[]}
+{"operation":"controlled_identity_lookup","array":true,"returned_count":1,"reported_id_present":false,"control_id_present":true,"errors":[]}

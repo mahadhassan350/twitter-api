@@ -1,0 +1,7 @@
+ARG BASE_IMAGE
+FROM ${BASE_IMAGE}
+COPY --chown=node:node src/services/xGraphqlProvider.js /app/src/services/xGraphqlProvider.js
+COPY --chown=node:node src/services/normalizer.js /app/src/services/normalizer.js
+COPY --chown=node:node src/api/readThrough.js /app/src/api/readThrough.js
+COPY --chown=node:node src/api/routes/user.js /app/src/api/routes/user.js
+COPY --chown=node:node src/api/routes/batchX.js /app/src/api/routes/batchX.js

@@ -1,0 +1,94 @@
+{
+  "created_at": "2026-10-31T16:56:01.634Z",
+  "timezone": "Europe/Istanbul",
+  "status": "capacity_shortfall_unresolved",
+  "reported": {
+    "requests": 5370,
+    "errors_503": 2170,
+    "successes": 3200,
+    "error_percent": 40.4,
+    "average_requests_per_second": 1.4916666666666667
+  },
+  "capacity": {
+    "pool_accounts": 16,
+    "observed_limit_per_account": 50,
+    "observed_window_seconds": 900,
+    "theoretical_requests_per_hour": 3200,
+    "required_successful_calls_per_hour_for_customer_alone": 5370,
+    "theoretical_fresh_calls_per_second": 0.8888888888888888,
+    "minimum_independent_quota_buckets_without_headroom": 27,
+    "scope": "Upper-bound model assumes independent healthy quotas; retries, other customers and background work reduce useful capacity. It is not a guarantee or an instruction to bypass upstream limits."
+  },
+  "observed_counters": [
+    {
+      "kind": "response",
+      "route": "/user/timeline",
+      "status": "200",
+      "count": 5174
+    },
+    {
+      "kind": "error",
+      "route": "/user/timeline",
+      "status": "503",
+      "code": "upstream_rate_limited",
+      "count": 180
+    },
+    {
+      "kind": "response",
+      "route": "/user/timeline",
+      "status": "503",
+      "count": 2504
+    },
+    {
+      "kind": "error",
+      "route": "/user/timeline",
+      "status": "503",
+      "code": "account_pool_exhausted",
+      "count": 2324
+    },
+    {
+      "kind": "error",
+      "route": "/user/timeline",
+      "status": "502",
+      "code": "upstream_invalid_user_timeline",
+      "count": 2
+    },
+    {
+      "kind": "response",
+      "route": "/user/timeline",
+      "status": "502",
+      "count": 2
+    }
+  ],
+  "metrics_started_at": "2026-10-30T00:46:25.452Z",
+  "retained_log_bounds": {
+    "earliest": "2026-10-31T14:00:07.309Z",
+    "latest": "2026-10-31T16:31:27.615Z"
+  },
+  "exact_customer_hour_correlated": false,
+  "correlation_scope": "Cumulative since metrics start; does not isolate the reported one-hour window.",
+  "deployed_mitigations": [
+    "Respect zero remaining operation allowance immediately, including a successful final call.",
+    "Preserve 503 failures and expose a safe capacity explanation.",
+    "Supply Retry-After and retry_at when an upstream reset is known."
+  ],
+  "unchanged": [
+    "Response caching remains disabled.",
+    "No subscription quotas, prices or customer request limits changed.",
+    "No upstream rate limits were raised or bypassed."
+  ],
+  "regression_tests_passed": 181,
+  "gateway_smoke": {
+    "type": "summary",
+    "completed_at": "2026-10-31T16:53:17.564Z",
+    "passed": true,
+    "checks": 2,
+    "scope": "Two low-volume fresh gateway reads; not a sustained-capacity test."
+  },
+  "remaining_work": [
+    "Provision an authorized source with enough sustained timeline throughput for this customer plus other traffic and retries.",
+    "Verify the resulting sustained throughput with a controlled plan before confirming resolution.",
+    "Review and clearly document actual supported throughput.",
+    "Improve historical diagnostics; the screenshot hour is no longer in retained origin logs."
+  ]
+}

@@ -1,0 +1,1336 @@
+{
+  "measuredAt": "2026-11-21T19:49:11.212Z",
+  "profile": "D:\\mahad1\\twitter api\\tmp\\fingerprint-audit\\measurement-profile-2",
+  "mode": "local headless Chrome test profile",
+  "productionProfilesUsed": false,
+  "identityOverridesApplied": false,
+  "browserRuntime": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/157.0.8103.79",
+    "revision": "@6dc9bc3bdaea5c35ed6d41fceab2f7a3a2227c4f",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+    "jsVersion": "15.7.112.43"
+  },
+  "httpObservations": [
+    {
+      "path": "/",
+      "method": "GET",
+      "remoteAddress": "127.0.0.1",
+      "headers": {
+        "host": "127.0.0.1:50149",
+        "connection": "keep-alive",
+        "sec-ch-ua": "\"Not-A.Brand\";v=\"99\", \"Google Chrome\";v=\"157\", \"Chromium\";v=\"157\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "sec-fetch-site": "none",
+        "sec-fetch-mode": "navigate",
+        "sec-fetch-user": "?1",
+        "sec-fetch-dest": "document",
+        "accept-encoding": "gzip, deflate, br, zstd",
+        "accept-language": "en-US,en;q=0.9"
+      }
+    },
+    {
+      "path": "/fp.js",
+      "method": "GET",
+      "remoteAddress": "127.0.0.1",
+      "headers": {
+        "host": "127.0.0.1:50149",
+        "connection": "keep-alive",
+        "sec-ch-ua-full-version-list": "\"Not-A.Brand\";v=\"99.0.0.0\", \"Google Chrome\";v=\"157.0.8103.79\", \"Chromium\";v=\"157.0.8103.79\"",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "sec-ch-ua": "\"Not-A.Brand\";v=\"99\", \"Google Chrome\";v=\"157\", \"Chromium\";v=\"157\"",
+        "sec-ch-ua-bitness": "\"64\"",
+        "sec-ch-ua-model": "\"\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-arch": "\"x86\"",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "sec-ch-ua-platform-version": "\"19.0.0\"",
+        "accept": "*/*",
+        "sec-fetch-site": "same-origin",
+        "sec-fetch-mode": "no-cors",
+        "sec-fetch-dest": "script",
+        "referer": "http://127.0.0.1:50149/",
+        "accept-encoding": "gzip, deflate, br, zstd",
+        "accept-language": "en-US,en;q=0.9"
+      }
+    },
+    {
+      "path": "/favicon.ico",
+      "method": "GET",
+      "remoteAddress": "127.0.0.1",
+      "headers": {
+        "host": "127.0.0.1:50149",
+        "connection": "keep-alive",
+        "sec-ch-ua-full-version-list": "\"Not-A.Brand\";v=\"99.0.0.0\", \"Google Chrome\";v=\"157.0.8103.79\", \"Chromium\";v=\"157.0.8103.79\"",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "sec-ch-ua": "\"Not-A.Brand\";v=\"99\", \"Google Chrome\";v=\"157\", \"Chromium\";v=\"157\"",
+        "sec-ch-ua-bitness": "\"64\"",
+        "sec-ch-ua-model": "\"\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-arch": "\"x86\"",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "sec-ch-ua-platform-version": "\"19.0.0\"",
+        "accept": "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "sec-fetch-site": "same-origin",
+        "sec-fetch-mode": "no-cors",
+        "sec-fetch-dest": "image",
+        "referer": "http://127.0.0.1:50149/",
+        "accept-encoding": "gzip, deflate, br, zstd",
+        "accept-language": "en-US,en;q=0.9"
+      }
+    },
+    {
+      "path": "/",
+      "method": "GET",
+      "remoteAddress": "127.0.0.1",
+      "headers": {
+        "host": "127.0.0.1:50149",
+        "connection": "keep-alive",
+        "sec-ch-ua": "\"Not-A.Brand\";v=\"99\", \"Google Chrome\";v=\"157\", \"Chromium\";v=\"157\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-arch": "\"x86\"",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "sec-ch-ua-platform-version": "\"19.0.0\"",
+        "sec-ch-ua-model": "\"\"",
+        "sec-ch-ua-bitness": "\"64\"",
+        "sec-ch-ua-full-version-list": "\"Not-A.Brand\";v=\"99.0.0.0\", \"Google Chrome\";v=\"157.0.8103.79\", \"Chromium\";v=\"157.0.8103.79\"",
+        "upgrade-insecure-requests": "1",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+        "sec-fetch-site": "none",
+        "sec-fetch-mode": "navigate",
+        "sec-fetch-user": "?1",
+        "sec-fetch-dest": "document",
+        "accept-encoding": "gzip, deflate, br, zstd",
+        "accept-language": "en-US,en;q=0.9"
+      }
+    },
+    {
+      "path": "/fp.js",
+      "method": "GET",
+      "remoteAddress": "127.0.0.1",
+      "headers": {
+        "host": "127.0.0.1:50149",
+        "connection": "keep-alive",
+        "sec-ch-ua-full-version-list": "\"Not-A.Brand\";v=\"99.0.0.0\", \"Google Chrome\";v=\"157.0.8103.79\", \"Chromium\";v=\"157.0.8103.79\"",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "sec-ch-ua": "\"Not-A.Brand\";v=\"99\", \"Google Chrome\";v=\"157\", \"Chromium\";v=\"157\"",
+        "sec-ch-ua-bitness": "\"64\"",
+        "sec-ch-ua-model": "\"\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-arch": "\"x86\"",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "sec-ch-ua-platform-version": "\"19.0.0\"",
+        "accept": "*/*",
+        "sec-fetch-site": "same-origin",
+        "sec-fetch-mode": "no-cors",
+        "sec-fetch-dest": "script",
+        "referer": "http://127.0.0.1:50149/",
+        "accept-encoding": "gzip, deflate, br, zstd",
+        "accept-language": "en-US,en;q=0.9"
+      }
+    },
+    {
+      "path": "/favicon.ico",
+      "method": "GET",
+      "remoteAddress": "127.0.0.1",
+      "headers": {
+        "host": "127.0.0.1:50149",
+        "connection": "keep-alive",
+        "sec-ch-ua-full-version-list": "\"Not-A.Brand\";v=\"99.0.0.0\", \"Google Chrome\";v=\"157.0.8103.79\", \"Chromium\";v=\"157.0.8103.79\"",
+        "sec-ch-ua-platform": "\"Windows\"",
+        "sec-ch-ua": "\"Not-A.Brand\";v=\"99\", \"Google Chrome\";v=\"157\", \"Chromium\";v=\"157\"",
+        "sec-ch-ua-bitness": "\"64\"",
+        "sec-ch-ua-model": "\"\"",
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-arch": "\"x86\"",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "sec-ch-ua-platform-version": "\"19.0.0\"",
+        "accept": "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "sec-fetch-site": "same-origin",
+        "sec-fetch-mode": "no-cors",
+        "sec-fetch-dest": "image",
+        "referer": "http://127.0.0.1:50149/",
+        "accept-encoding": "gzip, deflate, br, zstd",
+        "accept-language": "en-US,en;q=0.9"
+      }
+    }
+  ],
+  "limitations": [
+    "This is one local headless test profile, not a production profile.",
+    "Fingerprint identifiers are library-specific and are not X device IDs.",
+    "No external sites were contacted by the measurement pages; remote IP, TLS and HTTP/2 fingerprints were not measured.",
+    "No camera, microphone, geolocation, local-font, or other permission was requested; permission-gated data remains unmeasured.",
+    "No WebRTC peer connection or STUN server was contacted; candidate IP exposure was not tested.",
+    "No account history, cross-site tracking, private platform checks, or behavioral risk scoring can be measured here.",
+    "Canvas/audio digests are measurements, not raw recordings; no login cookies, storage contents, or device IDs are exported.",
+    "Browser reports can be rounded, virtualized or withheld; they are not proof of physical hardware.",
+    "Two page measurements test within-run stability only, not stability across restarts or browser updates."
+  ],
+  "matchingAcrossTwoPages": true,
+  "blockedExternalOrigins": [],
+  "samples": [
+    {
+      "visitorId": "3b8bb701e2045bdf2e2b9e698b00905b",
+      "version": "5.3.0",
+      "browser": {
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "platform": "Win32",
+        "languages": [
+          "en-US",
+          "en"
+        ],
+        "hardwareConcurrency": 12,
+        "deviceMemory": 32,
+        "timezone": "Europe/Istanbul",
+        "screen": {
+          "width": 800,
+          "height": 600,
+          "pixelRatio": 1
+        }
+      },
+      "components": {
+        "userAgentData": {
+          "value": {
+            "brands": [
+              "Google Chrome"
+            ],
+            "mobile": false,
+            "platform": "Windows",
+            "architecture": "x86",
+            "bitness": "64",
+            "model": "",
+            "platformVersion": "19.0.0"
+          }
+        },
+        "fonts": {
+          "value": [
+            "Calibri",
+            "Century",
+            "Century Gothic",
+            "Franklin Gothic",
+            "Leelawadee",
+            "MS Reference Specialty",
+            "MS UI Gothic",
+            "Marlett",
+            "Microsoft Uighur",
+            "Segoe UI Light"
+          ]
+        },
+        "domBlockers": {},
+        "fontPreferences": {
+          "value": {
+            "default": 149.312,
+            "apple": 149.312,
+            "serif": 149.312,
+            "sans": 144.015,
+            "mono": 121.515,
+            "min": 9.343,
+            "system": 147.859
+          }
+        },
+        "audio": {
+          "sha256": "c40eda39b983616b10c8f993187109ac7e1988133371c5b8b86f11f7413a188f"
+        },
+        "screenFrame": {
+          "value": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "canvas": {
+          "sha256": "4471dfc9a6f0dd55c7bb0a5c18bb12fcee8d4410e3c4782659c24b28d319bb48"
+        },
+        "osCpu": {},
+        "languages": {
+          "value": [
+            [
+              "en-US"
+            ]
+          ]
+        },
+        "colorDepth": {
+          "value": 24
+        },
+        "deviceMemory": {
+          "value": 32
+        },
+        "screenResolution": {
+          "value": [
+            800,
+            600
+          ]
+        },
+        "hardwareConcurrency": {
+          "value": 12
+        },
+        "timezone": {
+          "value": "Europe/Istanbul"
+        },
+        "sessionStorage": {
+          "value": true
+        },
+        "localStorage": {
+          "value": true
+        },
+        "indexedDB": {
+          "value": true
+        },
+        "openDatabase": {
+          "value": false
+        },
+        "cpuClass": {},
+        "platform": {
+          "value": "Win32"
+        },
+        "plugins": {
+          "value": [
+            {
+              "name": "PDF Viewer",
+              "description": "Portable Document Format",
+              "mimeTypes": [
+                {
+                  "type": "application/pdf",
+                  "suffixes": "pdf"
+                },
+                {
+                  "type": "text/pdf",
+                  "suffixes": "pdf"
+                }
+              ]
+            },
+            {
+              "name": "Chrome PDF Viewer",
+              "description": "Portable Document Format",
+              "mimeTypes": [
+                {
+                  "type": "application/pdf",
+                  "suffixes": "pdf"
+                },
+                {
+                  "type": "text/pdf",
+                  "suffixes": "pdf"
+                }
+              ]
+            },
+            {
+              "name": "Chromium PDF Viewer",
+              "description": "Portable Document Format",
+              "mimeTypes": [
+                {
+                  "type": "application/pdf",
+                  "suffixes": "pdf"
+                },
+                {
+                  "type": "text/pdf",
+                  "suffixes": "pdf"
+                }
+              ]
+            },
+            {
+              "name": "Microsoft Edge PDF Viewer",
+              "description": "Portable Document Format",
+              "mimeTypes": [
+                {
+                  "type": "application/pdf",
+                  "suffixes": "pdf"
+                },
+                {
+                  "type": "text/pdf",
+                  "suffixes": "pdf"
+                }
+              ]
+            },
+            {
+              "name": "WebKit built-in PDF",
+              "description": "Portable Document Format",
+              "mimeTypes": [
+                {
+                  "type": "application/pdf",
+                  "suffixes": "pdf"
+                },
+                {
+                  "type": "text/pdf",
+                  "suffixes": "pdf"
+                }
+              ]
+            }
+          ]
+        },
+        "touchSupport": {
+          "value": {
+            "maxTouchPoints": 0,
+            "touchEvent": false,
+            "touchStart": false
+          }
+        },
+        "vendor": {
+          "value": "Google Inc."
+        },
+        "vendorFlavors": {
+          "value": [
+            "chrome"
+          ]
+        },
+        "cookiesEnabled": {
+          "value": true
+        },
+        "colorGamut": {
+          "value": "srgb"
+        },
+        "invertedColors": {},
+        "forcedColors": {
+          "value": false
+        },
+        "monochrome": {
+          "value": 0
+        },
+        "contrast": {
+          "value": 0
+        },
+        "reducedMotion": {
+          "value": false
+        },
+        "reducedTransparency": {
+          "value": false
+        },
+        "hdr": {
+          "value": false
+        },
+        "math": {
+          "value": {
+            "acos": 1.4473588658278522,
+            "acosh": 709.889355822726,
+            "acoshPf": 355.291251501643,
+            "asin": 0.12343746096704435,
+            "asinh": 0.881373587019543,
+            "asinhPf": 0.8813735870195429,
+            "atanh": 0.5493061443340549,
+            "atanhPf": 0.5493061443340549,
+            "atan": 0.4636476090008061,
+            "sin": 0.8178819121159085,
+            "sinh": 1.1752011936438014,
+            "sinhPf": 2.534342107873324,
+            "cos": -0.8390715290095377,
+            "cosh": 1.5430806348152437,
+            "coshPf": 1.5430806348152437,
+            "tan": -1.4214488238747245,
+            "tanh": 0.7615941559557649,
+            "tanhPf": 0.7615941559557649,
+            "exp": 2.718281828459045,
+            "expm1": 1.7182818284590453,
+            "expm1Pf": 1.718281828459045,
+            "log1p": 2.3978952727983707,
+            "log1pPf": 2.3978952727983707,
+            "powPI": 1.9275814160560206e-50
+          }
+        },
+        "pdfViewerEnabled": {
+          "value": true
+        },
+        "architecture": {
+          "value": 255
+        },
+        "applePay": {
+          "value": -1
+        },
+        "privateClickMeasurement": {},
+        "audioBaseLatency": {
+          "sha256": "cf3bae39dd692048a8bf961182e6a34dfd323eeb0748e162eaf055107f1cb873"
+        },
+        "dateTimeLocale": {
+          "value": "en-US"
+        },
+        "webGlBasics": {
+          "value": {
+            "version": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "vendor": "WebKit",
+            "vendorUnmasked": "Google Inc. (AMD)",
+            "renderer": "WebKit WebGL",
+            "rendererUnmasked": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "shadingLanguageVersion": "WebGL GLSL ES 1.0 (OpenGL ES GLSL ES 1.0 Chromium)"
+          }
+        },
+        "webGlExtensions": {
+          "sha256": "b30f53ded258c79ddf8beef0d3bd35e77ac20b9c21f4c977ae9e649293a0d526"
+        }
+      },
+      "extended": {
+        "clientHints": {
+          "status": "measured",
+          "value": {
+            "lowEntropy": {
+              "brands": [
+                {
+                  "brand": "Not-A.Brand",
+                  "version": "99"
+                },
+                {
+                  "brand": "Google Chrome",
+                  "version": "157"
+                },
+                {
+                  "brand": "Chromium",
+                  "version": "157"
+                }
+              ],
+              "mobile": false,
+              "platform": "Windows"
+            },
+            "highEntropy": {
+              "architecture": "x86",
+              "bitness": "64",
+              "brands": [
+                {
+                  "brand": "Not-A.Brand",
+                  "version": "99"
+                },
+                {
+                  "brand": "Google Chrome",
+                  "version": "157"
+                },
+                {
+                  "brand": "Chromium",
+                  "version": "157"
+                }
+              ],
+              "fullVersionList": [
+                {
+                  "brand": "Not-A.Brand",
+                  "version": "99.0.0.0"
+                },
+                {
+                  "brand": "Google Chrome",
+                  "version": "157.0.8103.79"
+                },
+                {
+                  "brand": "Chromium",
+                  "version": "157.0.8103.79"
+                }
+              ],
+              "mobile": false,
+              "model": "",
+              "platform": "Windows",
+              "platformVersion": "19.0.0",
+              "wow64": false
+            }
+          }
+        },
+        "permissions": {
+          "geolocation": {
+            "status": "measured",
+            "value": "prompt"
+          },
+          "notifications": {
+            "status": "measured",
+            "value": "prompt"
+          },
+          "camera": {
+            "status": "measured",
+            "value": "prompt"
+          },
+          "microphone": {
+            "status": "measured",
+            "value": "prompt"
+          },
+          "clipboard-read": {
+            "status": "measured",
+            "value": "prompt"
+          },
+          "clipboard-write": {
+            "status": "measured",
+            "value": "granted"
+          },
+          "persistent-storage": {
+            "status": "measured",
+            "value": "prompt"
+          },
+          "midi": {
+            "status": "measured",
+            "value": "prompt"
+          }
+        },
+        "mediaDevices": {
+          "status": "measured",
+          "value": [
+            {
+              "kind": "audioinput",
+              "labelAvailable": false,
+              "identifierExposed": false,
+              "groupExposed": false
+            },
+            {
+              "kind": "videoinput",
+              "labelAvailable": false,
+              "identifierExposed": false,
+              "groupExposed": false
+            },
+            {
+              "kind": "audiooutput",
+              "labelAvailable": false,
+              "identifierExposed": false,
+              "groupExposed": false
+            }
+          ]
+        },
+        "webGpu": {
+          "status": "measured",
+          "value": {
+            "info": {
+              "vendor": "amd",
+              "architecture": "rdna-2",
+              "device": "",
+              "description": ""
+            },
+            "features": [
+              "depth32float-stencil8",
+              "rg11b10ufloat-renderable",
+              "texture-formats-tier1",
+              "bgra8unorm-storage",
+              "texture-compression-bc",
+              "dual-source-blending",
+              "core-features-and-limits",
+              "float32-filterable",
+              "indirect-first-instance",
+              "float32-blendable",
+              "atomic-vec2u-min-max",
+              "subgroup-size-control",
+              "texture-compression-unaligned",
+              "depth-clip-control",
+              "texture-compression-bc-sliced-3d",
+              "shader-f16",
+              "timestamp-query",
+              "texture-formats-tier2",
+              "clip-distances",
+              "primitive-index",
+              "texture-component-swizzle",
+              "subgroups"
+            ]
+          }
+        },
+        "storage": {
+          "estimate": {
+            "status": "measured",
+            "value": {
+              "quota": 10737418240,
+              "usage": 0,
+              "usageDetails": {}
+            }
+          },
+          "persistent": {
+            "status": "measured",
+            "value": false
+          },
+          "localStorageAvailable": {
+            "status": "measured",
+            "value": true
+          },
+          "sessionStorageAvailable": {
+            "status": "measured",
+            "value": true
+          },
+          "indexedDBAvailable": true,
+          "cookiesEnabled": true
+        },
+        "display": {
+          "availableWidth": 800,
+          "availableHeight": 600,
+          "colorDepth": 24,
+          "pixelDepth": 24,
+          "orientation": "portrait-primary",
+          "viewport": {
+            "innerWidth": 800,
+            "innerHeight": 600,
+            "outerWidth": 780,
+            "outerHeight": 580
+          },
+          "visualViewport": {
+            "width": 800,
+            "height": 600,
+            "scale": 1
+          },
+          "mediaQueries": {
+            "(prefers-color-scheme: dark)": true,
+            "(prefers-reduced-motion: reduce)": false,
+            "(forced-colors: active)": false,
+            "(prefers-contrast: more)": false,
+            "(pointer: fine)": true,
+            "(pointer: coarse)": false,
+            "(hover: hover)": true,
+            "(any-pointer: coarse)": false,
+            "(color-gamut: p3)": false,
+            "(dynamic-range: high)": false
+          }
+        },
+        "locale": {
+          "dateTime": {
+            "locale": "en-US",
+            "calendar": "gregory",
+            "numberingSystem": "latn",
+            "timeZone": "Europe/Istanbul",
+            "year": "numeric",
+            "month": "numeric",
+            "day": "numeric"
+          },
+          "numbers": {
+            "locale": "en-US",
+            "numberingSystem": "latn",
+            "style": "decimal",
+            "minimumIntegerDigits": 1,
+            "minimumFractionDigits": 0,
+            "maximumFractionDigits": 3,
+            "useGrouping": "auto",
+            "notation": "standard",
+            "signDisplay": "auto",
+            "roundingIncrement": 1,
+            "roundingMode": "halfExpand",
+            "roundingPriority": "auto",
+            "trailingZeroDisplay": "auto"
+          },
+          "timezoneOffsetMinutes": -180
+        },
+        "capabilities": {
+          "maxTouchPoints": 0,
+          "pdfViewerEnabled": true,
+          "plugins": [
+            {
+              "name": "PDF Viewer",
+              "filename": "internal-pdf-viewer"
+            },
+            {
+              "name": "Chrome PDF Viewer",
+              "filename": "internal-pdf-viewer"
+            },
+            {
+              "name": "Chromium PDF Viewer",
+              "filename": "internal-pdf-viewer"
+            },
+            {
+              "name": "Microsoft Edge PDF Viewer",
+              "filename": "internal-pdf-viewer"
+            },
+            {
+              "name": "WebKit built-in PDF",
+              "filename": "internal-pdf-viewer"
+            }
+          ],
+          "mimeTypes": [
+            "application/pdf",
+            "text/pdf"
+          ],
+          "codecs": {
+            "video/mp4; codecs=\"avc1.42E01E\"": "probably",
+            "video/webm; codecs=\"vp9\"": "probably",
+            "video/mp4; codecs=\"av01.0.05M.08\"": "probably",
+            "audio/mpeg": "probably",
+            "audio/ogg; codecs=\"opus\"": "probably",
+            "audio/mp4; codecs=\"mp4a.40.2\"": "probably"
+          },
+          "serviceWorker": true,
+          "webAssembly": true,
+          "webRTC": true,
+          "crossOriginIsolated": false,
+          "secureContext": true
+        },
+        "network": {
+          "effectiveType": "4g",
+          "downlink": 1.55,
+          "rtt": 100,
+          "saveData": false
+        },
+        "privacy": {
+          "doNotTrack": null,
+          "globalPrivacyControl": null
+        },
+        "automation": {
+          "webdriverReported": true
+        }
+      }
+    },
+    {
+      "visitorId": "3b8bb701e2045bdf2e2b9e698b00905b",
+      "version": "5.3.0",
+      "browser": {
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "platform": "Win32",
+        "languages": [
+          "en-US",
+          "en"
+        ],
+        "hardwareConcurrency": 12,
+        "deviceMemory": 32,
+        "timezone": "Europe/Istanbul",
+        "screen": {
+          "width": 800,
+          "height": 600,
+          "pixelRatio": 1
+        }
+      },
+      "components": {
+        "userAgentData": {
+          "value": {
+            "brands": [
+              "Google Chrome"
+            ],
+            "mobile": false,
+            "platform": "Windows",
+            "architecture": "x86",
+            "bitness": "64",
+            "model": "",
+            "platformVersion": "19.0.0"
+          }
+        },
+        "fonts": {
+          "value": [
+            "Calibri",
+            "Century",
+            "Century Gothic",
+            "Franklin Gothic",
+            "Leelawadee",
+            "MS Reference Specialty",
+            "MS UI Gothic",
+            "Marlett",
+            "Microsoft Uighur",
+            "Segoe UI Light"
+          ]
+        },
+        "domBlockers": {},
+        "fontPreferences": {
+          "value": {
+            "default": 149.312,
+            "apple": 149.312,
+            "serif": 149.312,
+            "sans": 144.015,
+            "mono": 121.515,
+            "min": 9.343,
+            "system": 147.859
+          }
+        },
+        "audio": {
+          "sha256": "c40eda39b983616b10c8f993187109ac7e1988133371c5b8b86f11f7413a188f"
+        },
+        "screenFrame": {
+          "value": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "canvas": {
+          "sha256": "4471dfc9a6f0dd55c7bb0a5c18bb12fcee8d4410e3c4782659c24b28d319bb48"
+        },
+        "osCpu": {},
+        "languages": {
+          "value": [
+            [
+              "en-US"
+            ]
+          ]
+        },
+        "colorDepth": {
+          "value": 24
+        },
+        "deviceMemory": {
+          "value": 32
+        },
+        "screenResolution": {
+          "value": [
+            800,
+            600
+          ]
+        },
+        "hardwareConcurrency": {
+          "value": 12
+        },
+        "timezone": {
+          "value": "Europe/Istanbul"
+        },
+        "sessionStorage": {
+          "value": true
+        },
+        "localStorage": {
+          "value": true
+        },
+        "indexedDB": {
+          "value": true
+        },
+        "openDatabase": {
+          "value": false
+        },
+        "cpuClass": {},
+        "platform": {
+          "value": "Win32"
+        },
+        "plugins": {
+          "value": [
+            {
+              "name": "PDF Viewer",
+              "description": "Portable Document Format",
+              "mimeTypes": [
+                {
+                  "type": "application/pdf",
+                  "suffixes": "pdf"
+                },
+                {
+                  "type": "text/pdf",
+                  "suffixes": "pdf"
+                }
+              ]
+            },
+            {
+              "name": "Chrome PDF Viewer",
+              "description": "Portable Document Format",
+              "mimeTypes": [
+                {
+                  "type": "application/pdf",
+                  "suffixes": "pdf"
+                },
+                {
+                  "type": "text/pdf",
+                  "suffixes": "pdf"
+                }
+              ]
+            },
+            {
+              "name": "Chromium PDF Viewer",
+              "description": "Portable Document Format",
+              "mimeTypes": [
+                {
+                  "type": "application/pdf",
+                  "suffixes": "pdf"
+                },
+                {
+                  "type": "text/pdf",
+                  "suffixes": "pdf"
+                }
+              ]
+            },
+            {
+              "name": "Microsoft Edge PDF Viewer",
+              "description": "Portable Document Format",
+              "mimeTypes": [
+                {
+                  "type": "application/pdf",
+                  "suffixes": "pdf"
+                },
+                {
+                  "type": "text/pdf",
+                  "suffixes": "pdf"
+                }
+              ]
+            },
+            {
+              "name": "WebKit built-in PDF",
+              "description": "Portable Document Format",
+              "mimeTypes": [
+                {
+                  "type": "application/pdf",
+                  "suffixes": "pdf"
+                },
+                {
+                  "type": "text/pdf",
+                  "suffixes": "pdf"
+                }
+              ]
+            }
+          ]
+        },
+        "touchSupport": {
+          "value": {
+            "maxTouchPoints": 0,
+            "touchEvent": false,
+            "touchStart": false
+          }
+        },
+        "vendor": {
+          "value": "Google Inc."
+        },
+        "vendorFlavors": {
+          "value": [
+            "chrome"
+          ]
+        },
+        "cookiesEnabled": {
+          "value": true
+        },
+        "colorGamut": {
+          "value": "srgb"
+        },
+        "invertedColors": {},
+        "forcedColors": {
+          "value": false
+        },
+        "monochrome": {
+          "value": 0
+        },
+        "contrast": {
+          "value": 0
+        },
+        "reducedMotion": {
+          "value": false
+        },
+        "reducedTransparency": {
+          "value": false
+        },
+        "hdr": {
+          "value": false
+        },
+        "math": {
+          "value": {
+            "acos": 1.4473588658278522,
+            "acosh": 709.889355822726,
+            "acoshPf": 355.291251501643,
+            "asin": 0.12343746096704435,
+            "asinh": 0.881373587019543,
+            "asinhPf": 0.8813735870195429,
+            "atanh": 0.5493061443340549,
+            "atanhPf": 0.5493061443340549,
+            "atan": 0.4636476090008061,
+            "sin": 0.8178819121159085,
+            "sinh": 1.1752011936438014,
+            "sinhPf": 2.534342107873324,
+            "cos": -0.8390715290095377,
+            "cosh": 1.5430806348152437,
+            "coshPf": 1.5430806348152437,
+            "tan": -1.4214488238747245,
+            "tanh": 0.7615941559557649,
+            "tanhPf": 0.7615941559557649,
+            "exp": 2.718281828459045,
+            "expm1": 1.7182818284590453,
+            "expm1Pf": 1.718281828459045,
+            "log1p": 2.3978952727983707,
+            "log1pPf": 2.3978952727983707,
+            "powPI": 1.9275814160560206e-50
+          }
+        },
+        "pdfViewerEnabled": {
+          "value": true
+        },
+        "architecture": {
+          "value": 255
+        },
+        "applePay": {
+          "value": -1
+        },
+        "privateClickMeasurement": {},
+        "audioBaseLatency": {
+          "sha256": "cf3bae39dd692048a8bf961182e6a34dfd323eeb0748e162eaf055107f1cb873"
+        },
+        "dateTimeLocale": {
+          "value": "en-US"
+        },
+        "webGlBasics": {
+          "value": {
+            "version": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+            "vendor": "WebKit",
+            "vendorUnmasked": "Google Inc. (AMD)",
+            "renderer": "WebKit WebGL",
+            "rendererUnmasked": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "shadingLanguageVersion": "WebGL GLSL ES 1.0 (OpenGL ES GLSL ES 1.0 Chromium)"
+          }
+        },
+        "webGlExtensions": {
+          "sha256": "b30f53ded258c79ddf8beef0d3bd35e77ac20b9c21f4c977ae9e649293a0d526"
+        }
+      },
+      "extended": {
+        "clientHints": {
+          "status": "measured",
+          "value": {
+            "lowEntropy": {
+              "brands": [
+                {
+                  "brand": "Not-A.Brand",
+                  "version": "99"
+                },
+                {
+                  "brand": "Google Chrome",
+                  "version": "157"
+                },
+                {
+                  "brand": "Chromium",
+                  "version": "157"
+                }
+              ],
+              "mobile": false,
+              "platform": "Windows"
+            },
+            "highEntropy": {
+              "architecture": "x86",
+              "bitness": "64",
+              "brands": [
+                {
+                  "brand": "Not-A.Brand",
+                  "version": "99"
+                },
+                {
+                  "brand": "Google Chrome",
+                  "version": "157"
+                },
+                {
+                  "brand": "Chromium",
+                  "version": "157"
+                }
+              ],
+              "fullVersionList": [
+                {
+                  "brand": "Not-A.Brand",
+                  "version": "99.0.0.0"
+                },
+                {
+                  "brand": "Google Chrome",
+                  "version": "157.0.8103.79"
+                },
+                {
+                  "brand": "Chromium",
+                  "version": "157.0.8103.79"
+                }
+              ],
+              "mobile": false,
+              "model": "",
+              "platform": "Windows",
+              "platformVersion": "19.0.0",
+              "wow64": false
+            }
+          }
+        },
+        "permissions": {
+          "geolocation": {
+            "status": "measured",
+            "value": "prompt"
+          },
+          "notifications": {
+            "status": "measured",
+            "value": "prompt"
+          },
+          "camera": {
+            "status": "measured",
+            "value": "prompt"
+          },
+          "microphone": {
+            "status": "measured",
+            "value": "prompt"
+          },
+          "clipboard-read": {
+            "status": "measured",
+            "value": "prompt"
+          },
+          "clipboard-write": {
+            "status": "measured",
+            "value": "granted"
+          },
+          "persistent-storage": {
+            "status": "measured",
+            "value": "prompt"
+          },
+          "midi": {
+            "status": "measured",
+            "value": "prompt"
+          }
+        },
+        "mediaDevices": {
+          "status": "measured",
+          "value": [
+            {
+              "kind": "audioinput",
+              "labelAvailable": false,
+              "identifierExposed": false,
+              "groupExposed": false
+            },
+            {
+              "kind": "videoinput",
+              "labelAvailable": false,
+              "identifierExposed": false,
+              "groupExposed": false
+            },
+            {
+              "kind": "audiooutput",
+              "labelAvailable": false,
+              "identifierExposed": false,
+              "groupExposed": false
+            }
+          ]
+        },
+        "webGpu": {
+          "status": "measured",
+          "value": {
+            "info": {
+              "vendor": "amd",
+              "architecture": "rdna-2",
+              "device": "",
+              "description": ""
+            },
+            "features": [
+              "depth32float-stencil8",
+              "rg11b10ufloat-renderable",
+              "bgra8unorm-storage",
+              "texture-formats-tier1",
+              "texture-compression-bc",
+              "dual-source-blending",
+              "core-features-and-limits",
+              "float32-filterable",
+              "indirect-first-instance",
+              "float32-blendable",
+              "atomic-vec2u-min-max",
+              "subgroup-size-control",
+              "texture-compression-unaligned",
+              "depth-clip-control",
+              "texture-compression-bc-sliced-3d",
+              "timestamp-query",
+              "clip-distances",
+              "shader-f16",
+              "texture-formats-tier2",
+              "primitive-index",
+              "texture-component-swizzle",
+              "subgroups"
+            ]
+          }
+        },
+        "storage": {
+          "estimate": {
+            "status": "measured",
+            "value": {
+              "quota": 10737418240,
+              "usage": 0,
+              "usageDetails": {}
+            }
+          },
+          "persistent": {
+            "status": "measured",
+            "value": false
+          },
+          "localStorageAvailable": {
+            "status": "measured",
+            "value": true
+          },
+          "sessionStorageAvailable": {
+            "status": "measured",
+            "value": true
+          },
+          "indexedDBAvailable": true,
+          "cookiesEnabled": true
+        },
+        "display": {
+          "availableWidth": 800,
+          "availableHeight": 600,
+          "colorDepth": 24,
+          "pixelDepth": 24,
+          "orientation": "portrait-primary",
+          "viewport": {
+            "innerWidth": 800,
+            "innerHeight": 600,
+            "outerWidth": 780,
+            "outerHeight": 580
+          },
+          "visualViewport": {
+            "width": 800,
+            "height": 600,
+            "scale": 1
+          },
+          "mediaQueries": {
+            "(prefers-color-scheme: dark)": true,
+            "(prefers-reduced-motion: reduce)": false,
+            "(forced-colors: active)": false,
+            "(prefers-contrast: more)": false,
+            "(pointer: fine)": true,
+            "(pointer: coarse)": false,
+            "(hover: hover)": true,
+            "(any-pointer: coarse)": false,
+            "(color-gamut: p3)": false,
+            "(dynamic-range: high)": false
+          }
+        },
+        "locale": {
+          "dateTime": {
+            "locale": "en-US",
+            "calendar": "gregory",
+            "numberingSystem": "latn",
+            "timeZone": "Europe/Istanbul",
+            "year": "numeric",
+            "month": "numeric",
+            "day": "numeric"
+          },
+          "numbers": {
+            "locale": "en-US",
+            "numberingSystem": "latn",
+            "style": "decimal",
+            "minimumIntegerDigits": 1,
+            "minimumFractionDigits": 0,
+            "maximumFractionDigits": 3,
+            "useGrouping": "auto",
+            "notation": "standard",
+            "signDisplay": "auto",
+            "roundingIncrement": 1,
+            "roundingMode": "halfExpand",
+            "roundingPriority": "auto",
+            "trailingZeroDisplay": "auto"
+          },
+          "timezoneOffsetMinutes": -180
+        },
+        "capabilities": {
+          "maxTouchPoints": 0,
+          "pdfViewerEnabled": true,
+          "plugins": [
+            {
+              "name": "PDF Viewer",
+              "filename": "internal-pdf-viewer"
+            },
+            {
+              "name": "Chrome PDF Viewer",
+              "filename": "internal-pdf-viewer"
+            },
+            {
+              "name": "Chromium PDF Viewer",
+              "filename": "internal-pdf-viewer"
+            },
+            {
+              "name": "Microsoft Edge PDF Viewer",
+              "filename": "internal-pdf-viewer"
+            },
+            {
+              "name": "WebKit built-in PDF",
+              "filename": "internal-pdf-viewer"
+            }
+          ],
+          "mimeTypes": [
+            "application/pdf",
+            "text/pdf"
+          ],
+          "codecs": {
+            "video/mp4; codecs=\"avc1.42E01E\"": "probably",
+            "video/webm; codecs=\"vp9\"": "probably",
+            "video/mp4; codecs=\"av01.0.05M.08\"": "probably",
+            "audio/mpeg": "probably",
+            "audio/ogg; codecs=\"opus\"": "probably",
+            "audio/mp4; codecs=\"mp4a.40.2\"": "probably"
+          },
+          "serviceWorker": true,
+          "webAssembly": true,
+          "webRTC": true,
+          "crossOriginIsolated": false,
+          "secureContext": true
+        },
+        "network": {
+          "effectiveType": "4g",
+          "downlink": 1.5,
+          "rtt": 100,
+          "saveData": false
+        },
+        "privacy": {
+          "doNotTrack": null,
+          "globalPrivacyControl": null
+        },
+        "automation": {
+          "webdriverReported": true
+        }
+      }
+    }
+  ]
+}

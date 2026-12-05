@@ -1,0 +1,16 @@
+{
+  "regression_tests_passed": 178,
+  "release": "fresh-responses-20261030-004425",
+  "api": {
+    "response_cache_enabled": false,
+    "materialized_responses_enabled": false,
+    "redis_configured": true
+  },
+  "worker": {
+    "response_cache_enabled": false,
+    "materialized_responses_enabled": false,
+    "redis_configured": true
+  },
+  "verified_at": "2026-10-30T00:48:04.8426607Z",
+  "protected_operational_logic_hashes_matched": true
+}

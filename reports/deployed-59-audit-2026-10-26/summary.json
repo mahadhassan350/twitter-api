@@ -1,0 +1,1842 @@
+{
+  "generated_at": "2026-10-25T23:28:37.836Z",
+  "host": "twitter-x-api8.p.rapidapi.com",
+  "summary": {
+    "endpoints_total": 59,
+    "read_endpoints_passed": 58,
+    "endpoints_with_observed_intermittent_failure": 1,
+    "write_endpoints_not_functionally_verified": 1,
+    "actual_gateway_requests": 63,
+    "production_changes": false
+  },
+  "endpoints": [
+    {
+      "path": "/user/info",
+      "method": "GET",
+      "summary": "Get user info",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/user/info",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199710",
+          "bytes": 674,
+          "verdict": "verified",
+          "records": 1,
+          "kind": "identity_record",
+          "shape": [
+            "user",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 725
+        }
+      ]
+    },
+    {
+      "path": "/user/by-username",
+      "method": "GET",
+      "summary": "Get user info by username",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/user/by-username",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199709",
+          "bytes": 655,
+          "verdict": "verified",
+          "records": 1,
+          "kind": "identity_record",
+          "shape": [
+            "user",
+            "source"
+          ],
+          "response_cache": "hit",
+          "latency_ms": 129
+        }
+      ]
+    },
+    {
+      "path": "/user/about",
+      "method": "GET",
+      "summary": "Get user info about a username",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/user/about",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199708",
+          "bytes": 655,
+          "verdict": "verified",
+          "records": 1,
+          "kind": "identity_record",
+          "shape": [
+            "user",
+            "source"
+          ],
+          "response_cache": "hit",
+          "latency_ms": 161
+        }
+      ]
+    },
+    {
+      "path": "/user/timeline",
+      "method": "GET",
+      "summary": "Get a user's timeline",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/user/timeline",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199707",
+          "bytes": 59404,
+          "verdict": "verified",
+          "records": 42,
+          "kind": "result_collection",
+          "shape": [
+            "items",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 945
+        }
+      ]
+    },
+    {
+      "path": "/user/tweets",
+      "method": "GET",
+      "summary": "Get a user's tweets",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/user/tweets",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199706",
+          "bytes": 59387,
+          "verdict": "verified",
+          "records": 42,
+          "kind": "result_collection",
+          "shape": [
+            "items",
+            "source"
+          ],
+          "response_cache": "hit",
+          "latency_ms": 147
+        }
+      ]
+    },
+    {
+      "path": "/user/followers",
+      "method": "GET",
+      "summary": "Get user followers",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/user/followers",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199705",
+          "bytes": 33636,
+          "verdict": "verified",
+          "records": 70,
+          "kind": "result_collection",
+          "shape": [
+            "users",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 627
+        }
+      ]
+    },
+    {
+      "path": "/user/verified-followers",
+      "method": "GET",
+      "summary": "Get verified followers",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/user/verified-followers",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199704",
+          "bytes": 10075,
+          "verdict": "verified",
+          "records": 20,
+          "kind": "result_collection",
+          "shape": [
+            "users",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 504
+        }
+      ]
+    },
+    {
+      "path": "/user/followers-ids",
+      "method": "GET",
+      "summary": "Get follower IDs",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/user/followers-ids",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199703",
+          "bytes": 14311,
+          "verdict": "verified",
+          "records": 20,
+          "kind": "result_collection",
+          "shape": [
+            "ids",
+            "users",
+            "source"
+          ],
+          "response_cache": "hit",
+          "latency_ms": 281
+        }
+      ]
+    },
+    {
+      "path": "/user/following",
+      "method": "GET",
+      "summary": "Get following list",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/user/following",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199702",
+          "bytes": 43623,
+          "verdict": "verified",
+          "records": 70,
+          "kind": "result_collection",
+          "shape": [
+            "users",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 616
+        }
+      ]
+    },
+    {
+      "path": "/user/followings",
+      "method": "GET",
+      "summary": "Get followings list",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/user/followings",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199701",
+          "bytes": 43604,
+          "verdict": "verified",
+          "records": 70,
+          "kind": "result_collection",
+          "shape": [
+            "users",
+            "source"
+          ],
+          "response_cache": "hit",
+          "latency_ms": 147
+        }
+      ]
+    },
+    {
+      "path": "/user/following-ids",
+      "method": "GET",
+      "summary": "Get following IDs",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/user/following-ids",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199700",
+          "bytes": 14246,
+          "verdict": "verified",
+          "records": 20,
+          "kind": "result_collection",
+          "shape": [
+            "ids",
+            "users",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 627
+        }
+      ]
+    },
+    {
+      "path": "/user/replies",
+      "method": "GET",
+      "summary": "Get user replies",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/user/replies",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199699",
+          "bytes": 55210,
+          "verdict": "verified",
+          "records": 46,
+          "kind": "result_collection",
+          "shape": [
+            "items",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 1416
+        }
+      ]
+    },
+    {
+      "path": "/user/replies-v2",
+      "method": "GET",
+      "summary": "Get user replies v2",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/user/replies-v2",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199698",
+          "bytes": 55193,
+          "verdict": "verified",
+          "records": 46,
+          "kind": "result_collection",
+          "shape": [
+            "items",
+            "source"
+          ],
+          "response_cache": "hit",
+          "latency_ms": 135
+        }
+      ]
+    },
+    {
+      "path": "/user/media",
+      "method": "GET",
+      "summary": "Get user media",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/user/media",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199697",
+          "bytes": 8252,
+          "verdict": "verified",
+          "records": 6,
+          "kind": "result_collection",
+          "shape": [
+            "items",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 492
+        }
+      ]
+    },
+    {
+      "path": "/user/highlights",
+      "method": "GET",
+      "summary": "Get user highlights",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/user/highlights",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199696",
+          "bytes": 31288,
+          "verdict": "verified",
+          "records": 27,
+          "kind": "result_collection",
+          "shape": [
+            "items",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 658
+        }
+      ]
+    },
+    {
+      "path": "/tweet/info",
+      "method": "GET",
+      "summary": "Get tweet details",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/tweet/info",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199695",
+          "bytes": 1141,
+          "verdict": "verified",
+          "records": 1,
+          "kind": "identity_record",
+          "shape": [
+            "tweet",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 1467
+        }
+      ]
+    },
+    {
+      "path": "/post/details-v2",
+      "method": "GET",
+      "summary": "Get tweet details v2",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/post/details-v2",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199694",
+          "bytes": 1122,
+          "verdict": "verified",
+          "records": 1,
+          "kind": "identity_record",
+          "shape": [
+            "tweet",
+            "source"
+          ],
+          "response_cache": "hit",
+          "latency_ms": 109
+        }
+      ]
+    },
+    {
+      "path": "/posts/details-by-ids",
+      "method": "GET",
+      "summary": "Get tweet details by IDs",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/posts/details-by-ids",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199693",
+          "bytes": 2624,
+          "verdict": "verified",
+          "records": 2,
+          "kind": "result_collection",
+          "shape": [
+            "tweets",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 379
+        }
+      ]
+    },
+    {
+      "path": "/posts/details-by-ids-v2",
+      "method": "GET",
+      "summary": "Get tweet details by IDs v2",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/posts/details-by-ids-v2",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199692",
+          "bytes": 2605,
+          "verdict": "verified",
+          "records": 2,
+          "kind": "result_collection",
+          "shape": [
+            "tweets",
+            "source"
+          ],
+          "response_cache": "hit",
+          "latency_ms": 121
+        }
+      ]
+    },
+    {
+      "path": "/tweet/thread",
+      "method": "GET",
+      "summary": "Get tweet thread",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/tweet/thread",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199691",
+          "bytes": 59014,
+          "verdict": "verified",
+          "records": 42,
+          "kind": "identity_record",
+          "shape": [
+            "tweet",
+            "thread",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 1233
+        }
+      ]
+    },
+    {
+      "path": "/post/comments",
+      "method": "GET",
+      "summary": "Get post comments",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/post/comments",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199690",
+          "bytes": 58995,
+          "verdict": "verified",
+          "records": 42,
+          "kind": "identity_record",
+          "shape": [
+            "tweet",
+            "thread",
+            "source"
+          ],
+          "response_cache": "hit",
+          "latency_ms": 200
+        }
+      ]
+    },
+    {
+      "path": "/post/comments-v2",
+      "method": "GET",
+      "summary": "Get post comments v2",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/post/comments-v2",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199689",
+          "bytes": 58995,
+          "verdict": "verified",
+          "records": 42,
+          "kind": "identity_record",
+          "shape": [
+            "tweet",
+            "thread",
+            "source"
+          ],
+          "response_cache": "hit",
+          "latency_ms": 205
+        }
+      ]
+    },
+    {
+      "path": "/post/quotes",
+      "method": "GET",
+      "summary": "Get post quotes",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/post/quotes",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199688",
+          "bytes": 17407,
+          "verdict": "verified",
+          "records": 21,
+          "kind": "result_collection",
+          "shape": [
+            "quotes",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 1940
+        }
+      ]
+    },
+    {
+      "path": "/tweet/retweets",
+      "method": "GET",
+      "summary": "Get retweets",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/tweet/retweets",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199687",
+          "bytes": 12137,
+          "verdict": "verified",
+          "records": 20,
+          "kind": "result_collection",
+          "shape": [
+            "users",
+            "count",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 724
+        }
+      ]
+    },
+    {
+      "path": "/post/retweets",
+      "method": "GET",
+      "summary": "Get post retweets",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/post/retweets",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199686",
+          "bytes": 12118,
+          "verdict": "verified",
+          "records": 20,
+          "kind": "result_collection",
+          "shape": [
+            "users",
+            "count",
+            "source"
+          ],
+          "response_cache": "hit",
+          "latency_ms": 201
+        }
+      ]
+    },
+    {
+      "path": "/tweet/media",
+      "method": "GET",
+      "summary": "Get Tweet Media",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/tweet/media",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199685",
+          "bytes": 1295,
+          "verdict": "verified",
+          "records": 1,
+          "kind": "result_collection",
+          "shape": [
+            "tweet_id",
+            "media"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 1273
+        }
+      ]
+    },
+    {
+      "path": "/posts/media",
+      "method": "GET",
+      "summary": "Get Post Media",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/posts/media",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199684",
+          "bytes": 1276,
+          "verdict": "verified",
+          "records": 1,
+          "kind": "result_collection",
+          "shape": [
+            "tweet_id",
+            "media"
+          ],
+          "response_cache": "hit",
+          "latency_ms": 103
+        }
+      ]
+    },
+    {
+      "path": "/media/download",
+      "method": "GET",
+      "summary": "Redirect to an X media CDN download",
+      "outcome": "passed",
+      "statuses": [
+        302
+      ],
+      "samples": [
+        {
+          "path": "/media/download",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 302,
+          "cache_control": "private, max-age=60",
+          "billing_header": null,
+          "quota_remaining": "199683",
+          "bytes": 0,
+          "verdict": "verified",
+          "kind": "media_redirect",
+          "destination_host": "video.twimg.com",
+          "latency_ms": 141
+        }
+      ]
+    },
+    {
+      "path": "/search",
+      "method": "GET",
+      "summary": "Search",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/search",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": "no-store, max-age=0",
+          "billing_header": null,
+          "quota_remaining": "199682",
+          "bytes": 21897,
+          "verdict": "verified",
+          "records": 19,
+          "kind": "result_collection",
+          "shape": [
+            "items",
+            "source"
+          ],
+          "response_cache": "bypass",
+          "latency_ms": 1042
+        }
+      ]
+    },
+    {
+      "path": "/explore/search-twitter",
+      "method": "GET",
+      "summary": "Search Twitter",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/explore/search-twitter",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": "no-store, max-age=0",
+          "billing_header": null,
+          "quota_remaining": "199681",
+          "bytes": 24147,
+          "verdict": "verified",
+          "records": 20,
+          "kind": "result_collection",
+          "shape": [
+            "items",
+            "source"
+          ],
+          "response_cache": "bypass",
+          "latency_ms": 1153
+        }
+      ]
+    },
+    {
+      "path": "/explore/search-twitter-v2",
+      "method": "GET",
+      "summary": "Search Twitter v2",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/explore/search-twitter-v2",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": "no-store, max-age=0",
+          "billing_header": null,
+          "quota_remaining": "199680",
+          "bytes": 19106,
+          "verdict": "verified",
+          "records": 20,
+          "kind": "result_collection",
+          "shape": [
+            "items",
+            "source"
+          ],
+          "response_cache": "bypass",
+          "latency_ms": 900
+        }
+      ]
+    },
+    {
+      "path": "/explore/search-twitter-v3",
+      "method": "GET",
+      "summary": "Search Twitter v3",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/explore/search-twitter-v3",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": "no-store, max-age=0",
+          "billing_header": null,
+          "quota_remaining": "199679",
+          "bytes": 9470,
+          "verdict": "verified",
+          "records": 20,
+          "kind": "result_collection",
+          "shape": [
+            "items",
+            "source"
+          ],
+          "response_cache": "bypass",
+          "latency_ms": 623
+        }
+      ]
+    },
+    {
+      "path": "/explore/autocomplete",
+      "method": "GET",
+      "summary": "Search autocomplete",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/explore/autocomplete",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": "no-store, max-age=0",
+          "billing_header": null,
+          "quota_remaining": "199678",
+          "bytes": 1738,
+          "verdict": "verified",
+          "records": 8,
+          "kind": "result_collection",
+          "shape": [
+            "items",
+            "source"
+          ],
+          "response_cache": "bypass",
+          "latency_ms": 480
+        }
+      ]
+    },
+    {
+      "path": "/trends",
+      "method": "GET",
+      "summary": "Get trends",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/trends",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199677",
+          "bytes": 1971,
+          "verdict": "verified",
+          "records": 9,
+          "kind": "result_collection",
+          "shape": [
+            "trends",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 859
+        }
+      ]
+    },
+    {
+      "path": "/trends/by-location",
+      "method": "GET",
+      "summary": "Get trends by location",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/trends/by-location",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199676",
+          "bytes": 1973,
+          "verdict": "verified",
+          "records": 9,
+          "kind": "result_collection",
+          "shape": [
+            "trends",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 886
+        }
+      ]
+    },
+    {
+      "path": "/trends/locations",
+      "method": "GET",
+      "summary": "Get trend locations",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/trends/locations",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199675",
+          "bytes": 26301,
+          "verdict": "verified",
+          "records": 471,
+          "kind": "result_collection",
+          "shape": [
+            "locations",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 313
+        }
+      ]
+    },
+    {
+      "path": "/community/explore",
+      "method": "GET",
+      "summary": "Explore communities",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/community/explore",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199674",
+          "bytes": 42679,
+          "verdict": "verified",
+          "records": 42,
+          "kind": "result_collection",
+          "shape": [
+            "items",
+            "users",
+            "communities",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 1529
+        }
+      ]
+    },
+    {
+      "path": "/community/popular",
+      "method": "GET",
+      "summary": "Popular communities",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/community/popular",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199673",
+          "bytes": 42661,
+          "verdict": "verified",
+          "records": 42,
+          "kind": "result_collection",
+          "shape": [
+            "items",
+            "users",
+            "communities",
+            "source"
+          ],
+          "response_cache": "hit",
+          "latency_ms": 293
+        }
+      ]
+    },
+    {
+      "path": "/community/posts",
+      "method": "GET",
+      "summary": "Community posts",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/community/posts",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199672",
+          "bytes": 60957,
+          "verdict": "verified",
+          "records": 52,
+          "kind": "result_collection",
+          "shape": [
+            "items",
+            "users",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 1031
+        }
+      ]
+    },
+    {
+      "path": "/community/timeline",
+      "method": "GET",
+      "summary": "Community timeline",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/community/timeline",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199671",
+          "bytes": 60940,
+          "verdict": "verified",
+          "records": 52,
+          "kind": "result_collection",
+          "shape": [
+            "items",
+            "users",
+            "source"
+          ],
+          "response_cache": "hit",
+          "latency_ms": 231
+        }
+      ]
+    },
+    {
+      "path": "/community/tweets",
+      "method": "GET",
+      "summary": "Community tweets",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/community/tweets",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199670",
+          "bytes": 60940,
+          "verdict": "verified",
+          "records": 52,
+          "kind": "result_collection",
+          "shape": [
+            "items",
+            "users",
+            "source"
+          ],
+          "response_cache": "hit",
+          "latency_ms": 175
+        }
+      ]
+    },
+    {
+      "path": "/community/search",
+      "method": "GET",
+      "summary": "Search communities",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/community/search",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199669",
+          "bytes": 69338,
+          "verdict": "verified",
+          "records": 55,
+          "kind": "result_collection",
+          "shape": [
+            "items",
+            "users",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 905
+        }
+      ]
+    },
+    {
+      "path": "/community/about",
+      "method": "GET",
+      "summary": "Get Community About",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/community/about",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199668",
+          "bytes": 2153,
+          "verdict": "verified",
+          "records": 1,
+          "kind": "identity_record",
+          "shape": [
+            "items",
+            "communities",
+            "community",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 362
+        }
+      ]
+    },
+    {
+      "path": "/community/details",
+      "method": "GET",
+      "summary": "Get Community Details",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/community/details",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199667",
+          "bytes": 2134,
+          "verdict": "verified",
+          "records": 1,
+          "kind": "identity_record",
+          "shape": [
+            "items",
+            "communities",
+            "community",
+            "source"
+          ],
+          "response_cache": "hit",
+          "latency_ms": 168
+        }
+      ]
+    },
+    {
+      "path": "/list/search",
+      "method": "GET",
+      "summary": "Search lists",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/list/search",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199666",
+          "bytes": 45254,
+          "verdict": "verified",
+          "records": 48,
+          "kind": "result_collection",
+          "shape": [
+            "items",
+            "users",
+            "lists",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 926
+        }
+      ]
+    },
+    {
+      "path": "/list/details",
+      "method": "GET",
+      "summary": "Get list details",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/list/details",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199665",
+          "bytes": 2932,
+          "verdict": "verified",
+          "records": 1,
+          "kind": "identity_record",
+          "shape": [
+            "items",
+            "users",
+            "lists",
+            "list",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 604
+        }
+      ]
+    },
+    {
+      "path": "/list/timeline",
+      "method": "GET",
+      "summary": "Get list timeline",
+      "outcome": "passed_with_intermittent_failure",
+      "statuses": [
+        404,
+        200,
+        200
+      ],
+      "samples": [
+        {
+          "path": "/list/timeline",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 404,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199664",
+          "bytes": 159,
+          "verdict": "http_error",
+          "error_code": "bad_request",
+          "gateway_generic_error": false,
+          "latency_ms": 409
+        },
+        {
+          "path": "/list/timeline",
+          "method": "GET",
+          "phase": "fresh_fixture_retest",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199449",
+          "bytes": 373665,
+          "verdict": "verified",
+          "records": 316,
+          "kind": "result_collection",
+          "shape": [
+            "items",
+            "users",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 1521
+        },
+        {
+          "path": "/list/timeline",
+          "method": "GET",
+          "phase": "original_fixture_retest",
+          "http_status": 200,
+          "latency_ms": 2262,
+          "verdict": "verified",
+          "records": 260,
+          "response_cache": "miss",
+          "quota_remaining": "199448"
+        }
+      ]
+    },
+    {
+      "path": "/list/members",
+      "method": "GET",
+      "summary": "Get list members",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/list/members",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199663",
+          "bytes": 23682,
+          "verdict": "verified",
+          "records": 20,
+          "kind": "result_collection",
+          "shape": [
+            "items",
+            "users",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 636
+        }
+      ]
+    },
+    {
+      "path": "/list/followers",
+      "method": "GET",
+      "summary": "Get list followers",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/list/followers",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199662",
+          "bytes": 16064,
+          "verdict": "verified",
+          "records": 17,
+          "kind": "result_collection",
+          "shape": [
+            "items",
+            "users",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 620
+        }
+      ]
+    },
+    {
+      "path": "/explore/page",
+      "method": "GET",
+      "summary": "Explore page",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/explore/page",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199661",
+          "bytes": 8825,
+          "verdict": "verified",
+          "records": 7,
+          "kind": "result_collection",
+          "shape": [
+            "items",
+            "users",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 880
+        }
+      ]
+    },
+    {
+      "path": "/timeline/home",
+      "method": "GET",
+      "summary": "Home timeline",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/timeline/home",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199660",
+          "bytes": 114089,
+          "verdict": "verified",
+          "records": 96,
+          "kind": "result_collection",
+          "shape": [
+            "items",
+            "users",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 2288
+        }
+      ]
+    },
+    {
+      "path": "/jobs/locations",
+      "method": "GET",
+      "summary": "Search job locations",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/jobs/locations",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199659",
+          "bytes": 15017,
+          "verdict": "verified",
+          "records": 18,
+          "kind": "result_collection",
+          "shape": [
+            "locations",
+            "jobs",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 773
+        }
+      ]
+    },
+    {
+      "path": "/jobs/search",
+      "method": "GET",
+      "summary": "Search jobs",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/jobs/search",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199658",
+          "bytes": 9144,
+          "verdict": "verified",
+          "records": 22,
+          "kind": "result_collection",
+          "shape": [
+            "jobs",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 528
+        }
+      ]
+    },
+    {
+      "path": "/jobs/details",
+      "method": "GET",
+      "summary": "Get job details",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/jobs/details",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199657",
+          "bytes": 513,
+          "verdict": "verified",
+          "records": 1,
+          "kind": "identity_record",
+          "shape": [
+            "job",
+            "source"
+          ],
+          "response_cache": "miss",
+          "latency_ms": 315
+        }
+      ]
+    },
+    {
+      "path": "/live/capabilities",
+      "method": "GET",
+      "summary": "List endpoint data-plane strategies",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/live/capabilities",
+          "method": "GET",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": null,
+          "billing_header": null,
+          "quota_remaining": "199656",
+          "bytes": 2798,
+          "verdict": "verified",
+          "records": 41,
+          "kind": "capability_catalog",
+          "latency_ms": 205
+        }
+      ]
+    },
+    {
+      "path": "/batch/follow-ids",
+      "method": "POST",
+      "summary": "Get up to 5,000 follower or following IDs",
+      "outcome": "passed",
+      "statuses": [
+        200,
+        200
+      ],
+      "samples": [
+        {
+          "path": "/batch/follow-ids",
+          "method": "POST",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": "no-store, max-age=0",
+          "billing_header": "104",
+          "quota_remaining": "199552",
+          "bytes": 102042,
+          "verdict": "verified",
+          "records": 5000,
+          "kind": "unique_numeric_ids",
+          "upstream_requests": 104,
+          "billing_units": 104,
+          "latency_ms": 47737
+        },
+        {
+          "path": "/batch/follow-ids",
+          "method": "POST",
+          "phase": "following_variant",
+          "http_status": 200,
+          "latency_ms": 866,
+          "verdict": "verified",
+          "records": 100,
+          "upstream_requests": 2,
+          "billing_units": 2,
+          "quota_remaining": "199444"
+        }
+      ]
+    },
+    {
+      "path": "/batch/users-by-ids",
+      "method": "POST",
+      "summary": "Look up up to 100 X accounts",
+      "outcome": "passed",
+      "statuses": [
+        200,
+        200
+      ],
+      "samples": [
+        {
+          "path": "/batch/users-by-ids",
+          "method": "POST",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": "no-store, max-age=0",
+          "billing_header": "1",
+          "quota_remaining": "199551",
+          "bytes": 107298,
+          "verdict": "verified",
+          "records": 100,
+          "kind": "requested_profiles",
+          "upstream_requests": 0,
+          "billing_units": 1,
+          "latency_ms": 220
+        },
+        {
+          "path": "/batch/users-by-ids",
+          "method": "POST",
+          "phase": "cold_profile_lookup",
+          "http_status": 200,
+          "latency_ms": 534,
+          "verdict": "verified",
+          "records": 2,
+          "upstream_requests": 2,
+          "billing_units": 2,
+          "response_cache": "miss",
+          "quota_remaining": "199446"
+        }
+      ]
+    },
+    {
+      "path": "/batch/relationships",
+      "method": "POST",
+      "summary": "Check up to 100 account relationships",
+      "outcome": "passed",
+      "statuses": [
+        200
+      ],
+      "samples": [
+        {
+          "path": "/batch/relationships",
+          "method": "POST",
+          "phase": "first_pass",
+          "http_status": 200,
+          "cache_control": "no-store, max-age=0",
+          "billing_header": "100",
+          "quota_remaining": "199451",
+          "bytes": 10548,
+          "verdict": "verified",
+          "records": 100,
+          "kind": "explicit_relationship_flags",
+          "upstream_requests": 100,
+          "billing_units": 100,
+          "latency_ms": 6387
+        }
+      ]
+    },
+    {
+      "path": "/account/follow-action",
+      "method": "POST",
+      "summary": "Follow or unfollow an X account",
+      "outcome": "authorization_blocked",
+      "statuses": [
+        409
+      ],
+      "samples": [
+        {
+          "path": "/account/follow-action",
+          "method": "POST",
+          "phase": "authorization_guard",
+          "http_status": 409,
+          "error_code": "x_account_not_connected",
+          "latency_ms": 546,
+          "verdict": "blocked",
+          "guard_passed": true,
+          "reason": "Production customer-X authorization configuration was independently confirmed absent immediately before this check. No customer-authorized write action tested.",
+          "quota_remaining": "199450"
+        }
+      ]
+    }
+  ]
+}

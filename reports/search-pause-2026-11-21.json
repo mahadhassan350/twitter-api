@@ -1,0 +1,1 @@
+{"started_at": "2026-11-21T19:27:01+00:00", "expires_at": "2026-11-21T20:27:01+00:00", "backup": "/opt/twitter-api/backups/search-pause-20261121-192701", "blocked_paths": ["/search", "/explore/search-twitter", "/explore/search-twitter-v2", "/explore/search-twitter-v3", "/explore/autocomplete"], "automatic_expiration": true}

@@ -1,0 +1,9 @@
+[build]
+  publish = "."
+  command = ""
+
+[[redirects]]
+  from = "/go"
+  to = "https://rapidapi.com/mahadxasan0013/api/twitter-x-api8"
+  status = 302
+  force = true

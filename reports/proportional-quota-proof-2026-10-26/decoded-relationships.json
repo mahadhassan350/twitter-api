@@ -1,0 +1,69 @@
+{
+  "source_user_id": "2244994945",
+  "relationships": [
+    {
+      "target_user_id": "236209129",
+      "following": true,
+      "followed_by": true,
+      "relationship": "mutual"
+    },
+    {
+      "target_user_id": "338048283",
+      "following": false,
+      "followed_by": true,
+      "relationship": "followed_by"
+    },
+    {
+      "target_user_id": "156417821",
+      "following": true,
+      "followed_by": true,
+      "relationship": "mutual"
+    },
+    {
+      "target_user_id": "15772978",
+      "following": false,
+      "followed_by": true,
+      "relationship": "followed_by"
+    },
+    {
+      "target_user_id": "6844292",
+      "following": true,
+      "followed_by": true,
+      "relationship": "mutual"
+    },
+    {
+      "target_user_id": "108209516",
+      "following": false,
+      "followed_by": true,
+      "relationship": "followed_by"
+    },
+    {
+      "target_user_id": "360174510",
+      "following": false,
+      "followed_by": true,
+      "relationship": "followed_by"
+    },
+    {
+      "target_user_id": "176425492",
+      "following": true,
+      "followed_by": true,
+      "relationship": "mutual"
+    },
+    {
+      "target_user_id": "857699969263964161",
+      "following": true,
+      "followed_by": true,
+      "relationship": "mutual"
+    },
+    {
+      "target_user_id": "45563099",
+      "following": false,
+      "followed_by": true,
+      "relationship": "followed_by"
+    }
+  ],
+  "count": 10,
+  "upstream_requests": 10,
+  "billing_units": 10,
+  "source": "x_rest"
+}
